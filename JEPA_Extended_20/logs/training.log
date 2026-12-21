@@ -1,0 +1,674 @@
+JEPA Extended 20 — preflight summary
+Initialization: fresh distilbert-base-uncased; no historical full JEPA checkpoint is resumable.
+Dataset: train.parquet only; downstream-validation state hashes excluded from both pretraining splits.
+Clean states: train=80,772, validation=8,956; generated pairs=80,772/8,956.
+Architecture: DistilBERT 768; masked-mean + LayerNorm + L2; EMA target m=0.996; two-layer residual predictor.
+Optimizer: AdamW; encoder LR=3.0e-05; predictor LR=1.0e-04; weight decay=0.01; cosine to 1.0e-06; no warmup.
+Batch=32; max length=256; max epochs=20; patience=4.
+Output: /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20
+Runtime budget: 2h15–2h30 per request; historical telemetry conflicts and actual epoch time will be measured.
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 3433.20it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Device=cuda, batches/epoch=2,525, steps=50,500, trainable parameters=67,548,672
+Epoch 1/20 step 100/2525 loss=0.000251 latent_std=0.0182 pairwise_cosine=0.7085 lr=3.00e-05
+Epoch 1/20 step 200/2525 loss=0.000166 latent_std=0.0245 pairwise_cosine=0.4959 lr=3.00e-05
+Epoch 1/20 step 300/2525 loss=0.000157 latent_std=0.0271 pairwise_cosine=0.3845 lr=3.00e-05
+Epoch 1/20 step 400/2525 loss=0.000139 latent_std=0.0292 pairwise_cosine=0.2901 lr=3.00e-05
+Epoch 1/20 step 500/2525 loss=0.000177 latent_std=0.0302 pairwise_cosine=0.2467 lr=3.00e-05
+Epoch 1/20 step 600/2525 loss=0.000201 latent_std=0.0309 pairwise_cosine=0.2151 lr=3.00e-05
+Epoch 1/20 step 700/2525 loss=0.000207 latent_std=0.0310 pairwise_cosine=0.2079 lr=3.00e-05
+Epoch 1/20 step 800/2525 loss=0.000179 latent_std=0.0322 pairwise_cosine=0.1527 lr=3.00e-05
+Epoch 1/20 step 900/2525 loss=0.000197 latent_std=0.0322 pairwise_cosine=0.1464 lr=3.00e-05
+Epoch 1/20 step 1000/2525 loss=0.000220 latent_std=0.0325 pairwise_cosine=0.1407 lr=3.00e-05
+Epoch 1/20 step 1100/2525 loss=0.000253 latent_std=0.0321 pairwise_cosine=0.1564 lr=3.00e-05
+Epoch 1/20 step 1200/2525 loss=0.000205 latent_std=0.0327 pairwise_cosine=0.1271 lr=3.00e-05
+Epoch 1/20 step 1300/2525 loss=0.000232 latent_std=0.0325 pairwise_cosine=0.1408 lr=3.00e-05
+Epoch 1/20 step 1400/2525 loss=0.000214 latent_std=0.0326 pairwise_cosine=0.1234 lr=2.99e-05
+Epoch 1/20 step 1500/2525 loss=0.000195 latent_std=0.0329 pairwise_cosine=0.1189 lr=2.99e-05
+Epoch 1/20 step 1600/2525 loss=0.000244 latent_std=0.0326 pairwise_cosine=0.1351 lr=2.99e-05
+Epoch 1/20 step 1700/2525 loss=0.000217 latent_std=0.0320 pairwise_cosine=0.1542 lr=2.99e-05
+Epoch 1/20 step 1800/2525 loss=0.000216 latent_std=0.0328 pairwise_cosine=0.1234 lr=2.99e-05
+Epoch 1/20 step 1900/2525 loss=0.000202 latent_std=0.0330 pairwise_cosine=0.1115 lr=2.99e-05
+Epoch 1/20 step 2000/2525 loss=0.000277 latent_std=0.0325 pairwise_cosine=0.1330 lr=2.99e-05
+Epoch 1/20 step 2100/2525 loss=0.000214 latent_std=0.0330 pairwise_cosine=0.1138 lr=2.99e-05
+Epoch 1/20 step 2200/2525 loss=0.000271 latent_std=0.0329 pairwise_cosine=0.1195 lr=2.99e-05
+Epoch 1/20 step 2300/2525 loss=0.000247 latent_std=0.0330 pairwise_cosine=0.1144 lr=2.99e-05
+Epoch 1/20 step 2400/2525 loss=0.000277 latent_std=0.0329 pairwise_cosine=0.1154 lr=2.98e-05
+Epoch 1/20 step 2500/2525 loss=0.000275 latent_std=0.0329 pairwise_cosine=0.1217 lr=2.98e-05
+Epoch 1/20 step 2525/2525 loss=0.000417 latent_std=0.0270 pairwise_cosine=0.1157 lr=2.98e-05
+=== Epoch 1 complete: train=0.000230, validation=0.000205, best_epoch=1, std=0.0329, cosine=0.1453, effective_rank=64.3, duration=328.8s, cumulative=328.8s, peak_vram=2862.6MB ===
+Saved jepa_epoch_01.pt; best checkpoint is epoch 1.
+Epoch 2/20 step 100/2525 loss=0.000248 latent_std=0.0329 pairwise_cosine=0.1175 lr=2.98e-05
+Epoch 2/20 step 200/2525 loss=0.000308 latent_std=0.0328 pairwise_cosine=0.1212 lr=2.98e-05
+Epoch 2/20 step 300/2525 loss=0.000202 latent_std=0.0331 pairwise_cosine=0.1084 lr=2.98e-05
+Epoch 2/20 step 400/2525 loss=0.000258 latent_std=0.0331 pairwise_cosine=0.1077 lr=2.98e-05
+Epoch 2/20 step 500/2525 loss=0.000253 latent_std=0.0329 pairwise_cosine=0.1148 lr=2.97e-05
+Epoch 2/20 step 600/2525 loss=0.000257 latent_std=0.0330 pairwise_cosine=0.1072 lr=2.97e-05
+Epoch 2/20 step 700/2525 loss=0.000283 latent_std=0.0329 pairwise_cosine=0.1181 lr=2.97e-05
+Epoch 2/20 step 800/2525 loss=0.000287 latent_std=0.0330 pairwise_cosine=0.1149 lr=2.97e-05
+Epoch 2/20 step 900/2525 loss=0.000338 latent_std=0.0330 pairwise_cosine=0.1162 lr=2.97e-05
+Epoch 2/20 step 1000/2525 loss=0.000274 latent_std=0.0333 pairwise_cosine=0.0972 lr=2.97e-05
+Epoch 2/20 step 1100/2525 loss=0.000333 latent_std=0.0330 pairwise_cosine=0.1147 lr=2.96e-05
+Epoch 2/20 step 1200/2525 loss=0.000231 latent_std=0.0331 pairwise_cosine=0.1078 lr=2.96e-05
+Epoch 2/20 step 1300/2525 loss=0.000302 latent_std=0.0332 pairwise_cosine=0.1052 lr=2.96e-05
+Epoch 2/20 step 1400/2525 loss=0.000294 latent_std=0.0332 pairwise_cosine=0.1030 lr=2.96e-05
+Epoch 2/20 step 1500/2525 loss=0.000324 latent_std=0.0332 pairwise_cosine=0.1073 lr=2.95e-05
+Epoch 2/20 step 1600/2525 loss=0.000313 latent_std=0.0332 pairwise_cosine=0.1056 lr=2.95e-05
+Epoch 2/20 step 1700/2525 loss=0.000322 latent_std=0.0329 pairwise_cosine=0.1194 lr=2.95e-05
+Epoch 2/20 step 1800/2525 loss=0.000235 latent_std=0.0333 pairwise_cosine=0.0978 lr=2.95e-05
+Epoch 2/20 step 1900/2525 loss=0.000241 latent_std=0.0332 pairwise_cosine=0.0996 lr=2.95e-05
+Epoch 2/20 step 2000/2525 loss=0.000235 latent_std=0.0328 pairwise_cosine=0.1242 lr=2.94e-05
+Epoch 2/20 step 2100/2525 loss=0.000333 latent_std=0.0330 pairwise_cosine=0.1130 lr=2.94e-05
+Epoch 2/20 step 2200/2525 loss=0.000418 latent_std=0.0333 pairwise_cosine=0.1000 lr=2.94e-05
+Epoch 2/20 step 2300/2525 loss=0.000242 latent_std=0.0332 pairwise_cosine=0.1021 lr=2.94e-05
+Epoch 2/20 step 2400/2525 loss=0.000342 latent_std=0.0332 pairwise_cosine=0.1084 lr=2.93e-05
+Epoch 2/20 step 2500/2525 loss=0.000241 latent_std=0.0332 pairwise_cosine=0.1054 lr=2.93e-05
+Epoch 2/20 step 2525/2525 loss=0.000268 latent_std=0.0275 pairwise_cosine=0.0818 lr=2.93e-05
+=== Epoch 2 complete: train=0.000275, validation=0.000215, best_epoch=1, std=0.0333, cosine=0.1304, effective_rank=88.9, duration=326.6s, cumulative=658.9s, peak_vram=2861.1MB ===
+Saved jepa_epoch_02.pt; best checkpoint is epoch 1.
+Epoch 3/20 step 100/2525 loss=0.000257 latent_std=0.0333 pairwise_cosine=0.1025 lr=2.93e-05
+Epoch 3/20 step 200/2525 loss=0.000218 latent_std=0.0333 pairwise_cosine=0.0981 lr=2.92e-05
+Epoch 3/20 step 300/2525 loss=0.000331 latent_std=0.0334 pairwise_cosine=0.0959 lr=2.92e-05
+Epoch 3/20 step 400/2525 loss=0.000258 latent_std=0.0333 pairwise_cosine=0.1027 lr=2.92e-05
+Epoch 3/20 step 500/2525 loss=0.000263 latent_std=0.0332 pairwise_cosine=0.1091 lr=2.91e-05
+Epoch 3/20 step 600/2525 loss=0.000282 latent_std=0.0331 pairwise_cosine=0.1131 lr=2.91e-05
+Epoch 3/20 step 700/2525 loss=0.000223 latent_std=0.0333 pairwise_cosine=0.0966 lr=2.91e-05
+Epoch 3/20 step 800/2525 loss=0.000221 latent_std=0.0331 pairwise_cosine=0.1087 lr=2.91e-05
+Epoch 3/20 step 900/2525 loss=0.000212 latent_std=0.0332 pairwise_cosine=0.1053 lr=2.90e-05
+Epoch 3/20 step 1000/2525 loss=0.000259 latent_std=0.0333 pairwise_cosine=0.1035 lr=2.90e-05
+Epoch 3/20 step 1100/2525 loss=0.000272 latent_std=0.0330 pairwise_cosine=0.1145 lr=2.90e-05
+Epoch 3/20 step 1200/2525 loss=0.000267 latent_std=0.0331 pairwise_cosine=0.1089 lr=2.89e-05
+Epoch 3/20 step 1300/2525 loss=0.000273 latent_std=0.0333 pairwise_cosine=0.1017 lr=2.89e-05
+Epoch 3/20 step 1400/2525 loss=0.000280 latent_std=0.0332 pairwise_cosine=0.1054 lr=2.88e-05
+Epoch 3/20 step 1500/2525 loss=0.000236 latent_std=0.0332 pairwise_cosine=0.1052 lr=2.88e-05
+Epoch 3/20 step 1600/2525 loss=0.000304 latent_std=0.0330 pairwise_cosine=0.1186 lr=2.88e-05
+Epoch 3/20 step 1700/2525 loss=0.000299 latent_std=0.0331 pairwise_cosine=0.1132 lr=2.87e-05
+Epoch 3/20 step 1800/2525 loss=0.000231 latent_std=0.0330 pairwise_cosine=0.1168 lr=2.87e-05
+Epoch 3/20 step 1900/2525 loss=0.000327 latent_std=0.0329 pairwise_cosine=0.1213 lr=2.87e-05
+Epoch 3/20 step 2000/2525 loss=0.000350 latent_std=0.0331 pairwise_cosine=0.1136 lr=2.86e-05
+Epoch 3/20 step 2100/2525 loss=0.000345 latent_std=0.0331 pairwise_cosine=0.1133 lr=2.86e-05
+Epoch 3/20 step 2200/2525 loss=0.000266 latent_std=0.0332 pairwise_cosine=0.1042 lr=2.86e-05
+Epoch 3/20 step 2300/2525 loss=0.000230 latent_std=0.0332 pairwise_cosine=0.1081 lr=2.85e-05
+Epoch 3/20 step 2400/2525 loss=0.000204 latent_std=0.0333 pairwise_cosine=0.1000 lr=2.85e-05
+Epoch 3/20 step 2500/2525 loss=0.000282 latent_std=0.0331 pairwise_cosine=0.1114 lr=2.84e-05
+Epoch 3/20 step 2525/2525 loss=0.000241 latent_std=0.0267 pairwise_cosine=0.1365 lr=2.84e-05
+=== Epoch 3 complete: train=0.000260, validation=0.000202, best_epoch=3, std=0.0332, cosine=0.1384, effective_rank=97.2, duration=326.8s, cumulative=989.1s, peak_vram=2861.1MB ===
+Saved jepa_epoch_03.pt; best checkpoint is epoch 3.
+Epoch 4/20 step 100/2525 loss=0.000270 latent_std=0.0330 pairwise_cosine=0.1155 lr=2.84e-05
+Epoch 4/20 step 200/2525 loss=0.000177 latent_std=0.0333 pairwise_cosine=0.1037 lr=2.83e-05
+Epoch 4/20 step 300/2525 loss=0.000230 latent_std=0.0331 pairwise_cosine=0.1151 lr=2.83e-05
+Epoch 4/20 step 400/2525 loss=0.000188 latent_std=0.0332 pairwise_cosine=0.1057 lr=2.83e-05
+Epoch 4/20 step 500/2525 loss=0.000224 latent_std=0.0330 pairwise_cosine=0.1158 lr=2.82e-05
+Epoch 4/20 step 600/2525 loss=0.000218 latent_std=0.0332 pairwise_cosine=0.1064 lr=2.82e-05
+Epoch 4/20 step 700/2525 loss=0.000193 latent_std=0.0330 pairwise_cosine=0.1156 lr=2.81e-05
+Epoch 4/20 step 800/2525 loss=0.000173 latent_std=0.0328 pairwise_cosine=0.1220 lr=2.81e-05
+Epoch 4/20 step 900/2525 loss=0.000240 latent_std=0.0328 pairwise_cosine=0.1285 lr=2.80e-05
+Epoch 4/20 step 1000/2525 loss=0.000275 latent_std=0.0329 pairwise_cosine=0.1233 lr=2.80e-05
+Epoch 4/20 step 1100/2525 loss=0.000218 latent_std=0.0328 pairwise_cosine=0.1269 lr=2.79e-05
+Epoch 4/20 step 1200/2525 loss=0.000205 latent_std=0.0331 pairwise_cosine=0.1142 lr=2.79e-05
+Epoch 4/20 step 1300/2525 loss=0.000241 latent_std=0.0328 pairwise_cosine=0.1266 lr=2.78e-05
+Epoch 4/20 step 1400/2525 loss=0.000271 latent_std=0.0323 pairwise_cosine=0.1466 lr=2.78e-05
+Epoch 4/20 step 1500/2525 loss=0.000212 latent_std=0.0330 pairwise_cosine=0.1182 lr=2.77e-05
+Epoch 4/20 step 1600/2525 loss=0.000225 latent_std=0.0328 pairwise_cosine=0.1232 lr=2.77e-05
+Epoch 4/20 step 1700/2525 loss=0.000282 latent_std=0.0328 pairwise_cosine=0.1258 lr=2.77e-05
+Epoch 4/20 step 1800/2525 loss=0.000263 latent_std=0.0327 pairwise_cosine=0.1331 lr=2.76e-05
+Epoch 4/20 step 1900/2525 loss=0.000281 latent_std=0.0330 pairwise_cosine=0.1156 lr=2.76e-05
+Epoch 4/20 step 2000/2525 loss=0.000208 latent_std=0.0330 pairwise_cosine=0.1183 lr=2.75e-05
+Epoch 4/20 step 2100/2525 loss=0.000238 latent_std=0.0330 pairwise_cosine=0.1168 lr=2.75e-05
+Epoch 4/20 step 2200/2525 loss=0.000229 latent_std=0.0332 pairwise_cosine=0.1069 lr=2.74e-05
+Epoch 4/20 step 2300/2525 loss=0.000321 latent_std=0.0327 pairwise_cosine=0.1317 lr=2.73e-05
+Epoch 4/20 step 2400/2525 loss=0.000287 latent_std=0.0330 pairwise_cosine=0.1186 lr=2.73e-05
+Epoch 4/20 step 2500/2525 loss=0.000238 latent_std=0.0328 pairwise_cosine=0.1255 lr=2.72e-05
+Epoch 4/20 step 2525/2525 loss=0.000158 latent_std=0.0264 pairwise_cosine=0.1497 lr=2.72e-05
+=== Epoch 4 complete: train=0.000238, validation=0.000193, best_epoch=4, std=0.0332, cosine=0.1412, effective_rank=98.0, duration=326.1s, cumulative=1318.6s, peak_vram=2861.1MB ===
+Saved jepa_epoch_04.pt; best checkpoint is epoch 4.
+Epoch 5/20 step 100/2525 loss=0.000231 latent_std=0.0329 pairwise_cosine=0.1201 lr=2.72e-05
+Epoch 5/20 step 200/2525 loss=0.000289 latent_std=0.0327 pairwise_cosine=0.1301 lr=2.71e-05
+Epoch 5/20 step 300/2525 loss=0.000219 latent_std=0.0329 pairwise_cosine=0.1217 lr=2.71e-05
+Epoch 5/20 step 400/2525 loss=0.000227 latent_std=0.0330 pairwise_cosine=0.1179 lr=2.70e-05
+Epoch 5/20 step 500/2525 loss=0.000205 latent_std=0.0328 pairwise_cosine=0.1270 lr=2.70e-05
+Epoch 5/20 step 600/2525 loss=0.000294 latent_std=0.0326 pairwise_cosine=0.1356 lr=2.69e-05
+Epoch 5/20 step 700/2525 loss=0.000216 latent_std=0.0329 pairwise_cosine=0.1244 lr=2.68e-05
+Epoch 5/20 step 800/2525 loss=0.000204 latent_std=0.0330 pairwise_cosine=0.1197 lr=2.68e-05
+Epoch 5/20 step 900/2525 loss=0.000160 latent_std=0.0332 pairwise_cosine=0.1088 lr=2.67e-05
+Epoch 5/20 step 1000/2525 loss=0.000247 latent_std=0.0331 pairwise_cosine=0.1128 lr=2.67e-05
+Epoch 5/20 step 1100/2525 loss=0.000277 latent_std=0.0328 pairwise_cosine=0.1304 lr=2.66e-05
+Epoch 5/20 step 1200/2525 loss=0.000210 latent_std=0.0329 pairwise_cosine=0.1196 lr=2.66e-05
+Epoch 5/20 step 1300/2525 loss=0.000343 latent_std=0.0328 pairwise_cosine=0.1269 lr=2.65e-05
+Epoch 5/20 step 1400/2525 loss=0.000229 latent_std=0.0326 pairwise_cosine=0.1342 lr=2.64e-05
+Epoch 5/20 step 1500/2525 loss=0.000180 latent_std=0.0331 pairwise_cosine=0.1125 lr=2.64e-05
+Epoch 5/20 step 1600/2525 loss=0.000243 latent_std=0.0332 pairwise_cosine=0.1063 lr=2.63e-05
+Epoch 5/20 step 1700/2525 loss=0.000265 latent_std=0.0327 pairwise_cosine=0.1286 lr=2.63e-05
+Epoch 5/20 step 1800/2525 loss=0.000113 latent_std=0.0333 pairwise_cosine=0.0958 lr=2.62e-05
+Epoch 5/20 step 1900/2525 loss=0.000192 latent_std=0.0328 pairwise_cosine=0.1300 lr=2.61e-05
+Epoch 5/20 step 2000/2525 loss=0.000208 latent_std=0.0329 pairwise_cosine=0.1253 lr=2.61e-05
+Epoch 5/20 step 2100/2525 loss=0.000172 latent_std=0.0333 pairwise_cosine=0.0991 lr=2.60e-05
+Epoch 5/20 step 2200/2525 loss=0.000215 latent_std=0.0327 pairwise_cosine=0.1305 lr=2.60e-05
+Epoch 5/20 step 2300/2525 loss=0.000160 latent_std=0.0331 pairwise_cosine=0.1131 lr=2.59e-05
+Epoch 5/20 step 2400/2525 loss=0.000205 latent_std=0.0328 pairwise_cosine=0.1261 lr=2.58e-05
+Epoch 5/20 step 2500/2525 loss=0.000194 latent_std=0.0330 pairwise_cosine=0.1195 lr=2.58e-05
+Epoch 5/20 step 2525/2525 loss=0.000253 latent_std=0.0270 pairwise_cosine=0.1265 lr=2.58e-05
+=== Epoch 5 complete: train=0.000223, validation=0.000190, best_epoch=5, std=0.0332, cosine=0.1372, effective_rank=103.8, duration=324.9s, cumulative=1647.0s, peak_vram=2861.1MB ===
+Saved jepa_epoch_05.pt; best checkpoint is epoch 5.
+Epoch 6/20 step 100/2525 loss=0.000205 latent_std=0.0332 pairwise_cosine=0.1102 lr=2.57e-05
+Epoch 6/20 step 200/2525 loss=0.000246 latent_std=0.0328 pairwise_cosine=0.1285 lr=2.56e-05
+Epoch 6/20 step 300/2525 loss=0.000173 latent_std=0.0331 pairwise_cosine=0.1088 lr=2.56e-05
+Epoch 6/20 step 400/2525 loss=0.000250 latent_std=0.0329 pairwise_cosine=0.1260 lr=2.55e-05
+Epoch 6/20 step 500/2525 loss=0.000182 latent_std=0.0330 pairwise_cosine=0.1170 lr=2.54e-05
+Epoch 6/20 step 600/2525 loss=0.000161 latent_std=0.0330 pairwise_cosine=0.1138 lr=2.54e-05
+Epoch 6/20 step 700/2525 loss=0.000186 latent_std=0.0330 pairwise_cosine=0.1140 lr=2.53e-05
+Epoch 6/20 step 800/2525 loss=0.000196 latent_std=0.0330 pairwise_cosine=0.1180 lr=2.52e-05
+Epoch 6/20 step 900/2525 loss=0.000207 latent_std=0.0329 pairwise_cosine=0.1223 lr=2.52e-05
+Epoch 6/20 step 1000/2525 loss=0.000213 latent_std=0.0329 pairwise_cosine=0.1222 lr=2.51e-05
+Epoch 6/20 step 1100/2525 loss=0.000183 latent_std=0.0329 pairwise_cosine=0.1183 lr=2.50e-05
+Epoch 6/20 step 1200/2525 loss=0.000203 latent_std=0.0332 pairwise_cosine=0.1103 lr=2.50e-05
+Epoch 6/20 step 1300/2525 loss=0.000171 latent_std=0.0330 pairwise_cosine=0.1143 lr=2.49e-05
+Epoch 6/20 step 1400/2525 loss=0.000214 latent_std=0.0330 pairwise_cosine=0.1163 lr=2.48e-05
+Epoch 6/20 step 1500/2525 loss=0.000232 latent_std=0.0331 pairwise_cosine=0.1111 lr=2.48e-05
+Epoch 6/20 step 1600/2525 loss=0.000268 latent_std=0.0327 pairwise_cosine=0.1331 lr=2.47e-05
+Epoch 6/20 step 1700/2525 loss=0.000245 latent_std=0.0328 pairwise_cosine=0.1283 lr=2.46e-05
+Epoch 6/20 step 1800/2525 loss=0.000260 latent_std=0.0329 pairwise_cosine=0.1243 lr=2.45e-05
+Epoch 6/20 step 1900/2525 loss=0.000239 latent_std=0.0327 pairwise_cosine=0.1339 lr=2.45e-05
+Epoch 6/20 step 2000/2525 loss=0.000193 latent_std=0.0329 pairwise_cosine=0.1218 lr=2.44e-05
+Epoch 6/20 step 2100/2525 loss=0.000203 latent_std=0.0331 pairwise_cosine=0.1112 lr=2.43e-05
+Epoch 6/20 step 2200/2525 loss=0.000204 latent_std=0.0329 pairwise_cosine=0.1249 lr=2.43e-05
+Epoch 6/20 step 2300/2525 loss=0.000190 latent_std=0.0327 pairwise_cosine=0.1314 lr=2.42e-05
+Epoch 6/20 step 2400/2525 loss=0.000178 latent_std=0.0331 pairwise_cosine=0.1133 lr=2.41e-05
+Epoch 6/20 step 2500/2525 loss=0.000196 latent_std=0.0331 pairwise_cosine=0.1056 lr=2.40e-05
+Epoch 6/20 step 2525/2525 loss=0.000222 latent_std=0.0267 pairwise_cosine=0.1379 lr=2.40e-05
+=== Epoch 6 complete: train=0.000214, validation=0.000188, best_epoch=6, std=0.0333, cosine=0.1350, effective_rank=112.4, duration=323.9s, cumulative=1974.4s, peak_vram=2861.1MB ===
+Saved jepa_epoch_06.pt; best checkpoint is epoch 6.
+Epoch 7/20 step 100/2525 loss=0.000208 latent_std=0.0330 pairwise_cosine=0.1145 lr=2.39e-05
+Epoch 7/20 step 200/2525 loss=0.000197 latent_std=0.0330 pairwise_cosine=0.1183 lr=2.39e-05
+Epoch 7/20 step 300/2525 loss=0.000258 latent_std=0.0327 pairwise_cosine=0.1336 lr=2.38e-05
+Epoch 7/20 step 400/2525 loss=0.000249 latent_std=0.0330 pairwise_cosine=0.1182 lr=2.37e-05
+Epoch 7/20 step 500/2525 loss=0.000198 latent_std=0.0327 pairwise_cosine=0.1327 lr=2.37e-05
+Epoch 7/20 step 600/2525 loss=0.000216 latent_std=0.0333 pairwise_cosine=0.1050 lr=2.36e-05
+Epoch 7/20 step 700/2525 loss=0.000190 latent_std=0.0330 pairwise_cosine=0.1153 lr=2.35e-05
+Epoch 7/20 step 800/2525 loss=0.000244 latent_std=0.0329 pairwise_cosine=0.1232 lr=2.34e-05
+Epoch 7/20 step 900/2525 loss=0.000178 latent_std=0.0329 pairwise_cosine=0.1226 lr=2.34e-05
+Epoch 7/20 step 1000/2525 loss=0.000234 latent_std=0.0329 pairwise_cosine=0.1195 lr=2.33e-05
+Epoch 7/20 step 1100/2525 loss=0.000160 latent_std=0.0334 pairwise_cosine=0.0946 lr=2.32e-05
+Epoch 7/20 step 1200/2525 loss=0.000176 latent_std=0.0330 pairwise_cosine=0.1157 lr=2.31e-05
+Epoch 7/20 step 1300/2525 loss=0.000182 latent_std=0.0334 pairwise_cosine=0.0968 lr=2.30e-05
+Epoch 7/20 step 1400/2525 loss=0.000250 latent_std=0.0330 pairwise_cosine=0.1153 lr=2.30e-05
+Epoch 7/20 step 1500/2525 loss=0.000218 latent_std=0.0328 pairwise_cosine=0.1258 lr=2.29e-05
+Epoch 7/20 step 1600/2525 loss=0.000212 latent_std=0.0329 pairwise_cosine=0.1194 lr=2.28e-05
+Epoch 7/20 step 1700/2525 loss=0.000223 latent_std=0.0327 pairwise_cosine=0.1293 lr=2.27e-05
+Epoch 7/20 step 1800/2525 loss=0.000224 latent_std=0.0328 pairwise_cosine=0.1300 lr=2.27e-05
+Epoch 7/20 step 1900/2525 loss=0.000250 latent_std=0.0329 pairwise_cosine=0.1210 lr=2.26e-05
+Epoch 7/20 step 2000/2525 loss=0.000178 latent_std=0.0327 pairwise_cosine=0.1324 lr=2.25e-05
+Epoch 7/20 step 2100/2525 loss=0.000193 latent_std=0.0329 pairwise_cosine=0.1255 lr=2.24e-05
+Epoch 7/20 step 2200/2525 loss=0.000197 latent_std=0.0332 pairwise_cosine=0.1049 lr=2.23e-05
+Epoch 7/20 step 2300/2525 loss=0.000207 latent_std=0.0328 pairwise_cosine=0.1285 lr=2.23e-05
+Epoch 7/20 step 2400/2525 loss=0.000186 latent_std=0.0328 pairwise_cosine=0.1271 lr=2.22e-05
+Epoch 7/20 step 2500/2525 loss=0.000208 latent_std=0.0327 pairwise_cosine=0.1265 lr=2.21e-05
+Epoch 7/20 step 2525/2525 loss=0.000233 latent_std=0.0279 pairwise_cosine=0.0554 lr=2.21e-05
+=== Epoch 7 complete: train=0.000207, validation=0.000189, best_epoch=6, std=0.0333, cosine=0.1353, effective_rank=114.5, duration=326.2s, cumulative=2304.0s, peak_vram=2861.1MB ===
+Saved jepa_epoch_07.pt; best checkpoint is epoch 6.
+Epoch 8/20 step 100/2525 loss=0.000143 latent_std=0.0330 pairwise_cosine=0.1160 lr=2.20e-05
+Epoch 8/20 step 200/2525 loss=0.000207 latent_std=0.0329 pairwise_cosine=0.1195 lr=2.19e-05
+Epoch 8/20 step 300/2525 loss=0.000184 latent_std=0.0330 pairwise_cosine=0.1143 lr=2.18e-05
+Epoch 8/20 step 400/2525 loss=0.000200 latent_std=0.0332 pairwise_cosine=0.1062 lr=2.18e-05
+Epoch 8/20 step 500/2525 loss=0.000253 latent_std=0.0327 pairwise_cosine=0.1317 lr=2.17e-05
+Epoch 8/20 step 600/2525 loss=0.000210 latent_std=0.0327 pairwise_cosine=0.1317 lr=2.16e-05
+Epoch 8/20 step 700/2525 loss=0.000206 latent_std=0.0331 pairwise_cosine=0.1088 lr=2.15e-05
+Epoch 8/20 step 800/2525 loss=0.000190 latent_std=0.0331 pairwise_cosine=0.1117 lr=2.14e-05
+Epoch 8/20 step 900/2525 loss=0.000190 latent_std=0.0329 pairwise_cosine=0.1245 lr=2.13e-05
+Epoch 8/20 step 1000/2525 loss=0.000196 latent_std=0.0331 pairwise_cosine=0.1148 lr=2.13e-05
+Epoch 8/20 step 1100/2525 loss=0.000191 latent_std=0.0330 pairwise_cosine=0.1151 lr=2.12e-05
+Epoch 8/20 step 1200/2525 loss=0.000225 latent_std=0.0329 pairwise_cosine=0.1232 lr=2.11e-05
+Epoch 8/20 step 1300/2525 loss=0.000166 latent_std=0.0333 pairwise_cosine=0.1034 lr=2.10e-05
+Epoch 8/20 step 1400/2525 loss=0.000213 latent_std=0.0330 pairwise_cosine=0.1199 lr=2.09e-05
+Epoch 8/20 step 1500/2525 loss=0.000144 latent_std=0.0331 pairwise_cosine=0.1113 lr=2.09e-05
+Epoch 8/20 step 1600/2525 loss=0.000184 latent_std=0.0329 pairwise_cosine=0.1202 lr=2.08e-05
+Epoch 8/20 step 1700/2525 loss=0.000168 latent_std=0.0333 pairwise_cosine=0.1012 lr=2.07e-05
+Epoch 8/20 step 1800/2525 loss=0.000251 latent_std=0.0325 pairwise_cosine=0.1472 lr=2.06e-05
+Epoch 8/20 step 1900/2525 loss=0.000245 latent_std=0.0329 pairwise_cosine=0.1248 lr=2.05e-05
+Epoch 8/20 step 2000/2525 loss=0.000189 latent_std=0.0329 pairwise_cosine=0.1225 lr=2.04e-05
+Epoch 8/20 step 2100/2525 loss=0.000170 latent_std=0.0332 pairwise_cosine=0.1015 lr=2.03e-05
+Epoch 8/20 step 2200/2525 loss=0.000206 latent_std=0.0328 pairwise_cosine=0.1283 lr=2.03e-05
+Epoch 8/20 step 2300/2525 loss=0.000262 latent_std=0.0329 pairwise_cosine=0.1226 lr=2.02e-05
+Epoch 8/20 step 2400/2525 loss=0.000182 latent_std=0.0330 pairwise_cosine=0.1175 lr=2.01e-05
+Epoch 8/20 step 2500/2525 loss=0.000163 latent_std=0.0330 pairwise_cosine=0.1192 lr=2.00e-05
+Epoch 8/20 step 2525/2525 loss=0.000059 latent_std=0.0277 pairwise_cosine=0.0699 lr=2.00e-05
+=== Epoch 8 complete: train=0.000201, validation=0.000189, best_epoch=6, std=0.0333, cosine=0.1341, effective_rank=114.5, duration=325.2s, cumulative=2632.7s, peak_vram=2861.1MB ===
+Saved jepa_epoch_08.pt; best checkpoint is epoch 6.
+Epoch 9/20 step 100/2525 loss=0.000250 latent_std=0.0331 pairwise_cosine=0.1116 lr=1.99e-05
+Epoch 9/20 step 200/2525 loss=0.000202 latent_std=0.0331 pairwise_cosine=0.1115 lr=1.98e-05
+Epoch 9/20 step 300/2525 loss=0.000198 latent_std=0.0329 pairwise_cosine=0.1204 lr=1.97e-05
+Epoch 9/20 step 400/2525 loss=0.000188 latent_std=0.0328 pairwise_cosine=0.1253 lr=1.96e-05
+Epoch 9/20 step 500/2525 loss=0.000176 latent_std=0.0329 pairwise_cosine=0.1199 lr=1.95e-05
+Epoch 9/20 step 600/2525 loss=0.000177 latent_std=0.0332 pairwise_cosine=0.1069 lr=1.95e-05
+Epoch 9/20 step 700/2525 loss=0.000218 latent_std=0.0333 pairwise_cosine=0.1062 lr=1.94e-05
+Epoch 9/20 step 800/2525 loss=0.000217 latent_std=0.0327 pairwise_cosine=0.1314 lr=1.93e-05
+Epoch 9/20 step 900/2525 loss=0.000183 latent_std=0.0330 pairwise_cosine=0.1179 lr=1.92e-05
+Epoch 9/20 step 1000/2525 loss=0.000184 latent_std=0.0327 pairwise_cosine=0.1320 lr=1.91e-05
+Epoch 9/20 step 1100/2525 loss=0.000180 latent_std=0.0328 pairwise_cosine=0.1279 lr=1.90e-05
+Epoch 9/20 step 1200/2525 loss=0.000185 latent_std=0.0328 pairwise_cosine=0.1290 lr=1.89e-05
+Epoch 9/20 step 1300/2525 loss=0.000223 latent_std=0.0329 pairwise_cosine=0.1225 lr=1.89e-05
+Epoch 9/20 step 1400/2525 loss=0.000193 latent_std=0.0331 pairwise_cosine=0.1108 lr=1.88e-05
+Epoch 9/20 step 1500/2525 loss=0.000223 latent_std=0.0329 pairwise_cosine=0.1223 lr=1.87e-05
+Epoch 9/20 step 1600/2525 loss=0.000186 latent_std=0.0332 pairwise_cosine=0.1026 lr=1.86e-05
+Epoch 9/20 step 1700/2525 loss=0.000193 latent_std=0.0331 pairwise_cosine=0.1133 lr=1.85e-05
+Epoch 9/20 step 1800/2525 loss=0.000197 latent_std=0.0334 pairwise_cosine=0.0987 lr=1.84e-05
+Epoch 9/20 step 1900/2525 loss=0.000202 latent_std=0.0329 pairwise_cosine=0.1185 lr=1.83e-05
+Epoch 9/20 step 2000/2525 loss=0.000214 latent_std=0.0331 pairwise_cosine=0.1137 lr=1.82e-05
+Epoch 9/20 step 2100/2525 loss=0.000212 latent_std=0.0331 pairwise_cosine=0.1148 lr=1.81e-05
+Epoch 9/20 step 2200/2525 loss=0.000202 latent_std=0.0328 pairwise_cosine=0.1243 lr=1.81e-05
+Epoch 9/20 step 2300/2525 loss=0.000244 latent_std=0.0328 pairwise_cosine=0.1261 lr=1.80e-05
+Epoch 9/20 step 2400/2525 loss=0.000202 latent_std=0.0330 pairwise_cosine=0.1157 lr=1.79e-05
+Epoch 9/20 step 2500/2525 loss=0.000167 latent_std=0.0330 pairwise_cosine=0.1196 lr=1.78e-05
+Epoch 9/20 step 2525/2525 loss=0.000251 latent_std=0.0266 pairwise_cosine=0.1503 lr=1.78e-05
+=== Epoch 9 complete: train=0.000196, validation=0.000191, best_epoch=6, std=0.0334, cosine=0.1321, effective_rank=115.8, duration=325.0s, cumulative=2961.2s, peak_vram=2861.1MB ===
+Saved jepa_epoch_09.pt; best checkpoint is epoch 6.
+Epoch 10/20 step 100/2525 loss=0.000154 latent_std=0.0332 pairwise_cosine=0.1051 lr=1.77e-05
+Epoch 10/20 step 200/2525 loss=0.000207 latent_std=0.0323 pairwise_cosine=0.1539 lr=1.76e-05
+Epoch 10/20 step 300/2525 loss=0.000160 latent_std=0.0332 pairwise_cosine=0.1067 lr=1.75e-05
+Epoch 10/20 step 400/2525 loss=0.000172 latent_std=0.0329 pairwise_cosine=0.1227 lr=1.74e-05
+Epoch 10/20 step 500/2525 loss=0.000159 latent_std=0.0331 pairwise_cosine=0.1145 lr=1.73e-05
+Epoch 10/20 step 600/2525 loss=0.000222 latent_std=0.0325 pairwise_cosine=0.1453 lr=1.72e-05
+Epoch 10/20 step 700/2525 loss=0.000199 latent_std=0.0330 pairwise_cosine=0.1145 lr=1.71e-05
+Epoch 10/20 step 800/2525 loss=0.000201 latent_std=0.0328 pairwise_cosine=0.1302 lr=1.71e-05
+Epoch 10/20 step 900/2525 loss=0.000275 latent_std=0.0328 pairwise_cosine=0.1273 lr=1.70e-05
+Epoch 10/20 step 1000/2525 loss=0.000236 latent_std=0.0333 pairwise_cosine=0.1020 lr=1.69e-05
+Epoch 10/20 step 1100/2525 loss=0.000240 latent_std=0.0326 pairwise_cosine=0.1366 lr=1.68e-05
+Epoch 10/20 step 1200/2525 loss=0.000209 latent_std=0.0330 pairwise_cosine=0.1134 lr=1.67e-05
+Epoch 10/20 step 1300/2525 loss=0.000182 latent_std=0.0329 pairwise_cosine=0.1249 lr=1.66e-05
+Epoch 10/20 step 1400/2525 loss=0.000181 latent_std=0.0332 pairwise_cosine=0.1090 lr=1.65e-05
+Epoch 10/20 step 1500/2525 loss=0.000213 latent_std=0.0327 pairwise_cosine=0.1328 lr=1.64e-05
+Epoch 10/20 step 1600/2525 loss=0.000235 latent_std=0.0326 pairwise_cosine=0.1389 lr=1.63e-05
+Epoch 10/20 step 1700/2525 loss=0.000140 latent_std=0.0332 pairwise_cosine=0.1084 lr=1.62e-05
+Epoch 10/20 step 1800/2525 loss=0.000242 latent_std=0.0327 pairwise_cosine=0.1317 lr=1.62e-05
+Epoch 10/20 step 1900/2525 loss=0.000247 latent_std=0.0332 pairwise_cosine=0.1080 lr=1.61e-05
+Epoch 10/20 step 2000/2525 loss=0.000153 latent_std=0.0331 pairwise_cosine=0.1156 lr=1.60e-05
+Epoch 10/20 step 2100/2525 loss=0.000150 latent_std=0.0335 pairwise_cosine=0.0888 lr=1.59e-05
+Epoch 10/20 step 2200/2525 loss=0.000199 latent_std=0.0332 pairwise_cosine=0.1080 lr=1.58e-05
+Epoch 10/20 step 2300/2525 loss=0.000169 latent_std=0.0330 pairwise_cosine=0.1152 lr=1.57e-05
+Epoch 10/20 step 2400/2525 loss=0.000227 latent_std=0.0328 pairwise_cosine=0.1246 lr=1.56e-05
+Epoch 10/20 step 2500/2525 loss=0.000210 latent_std=0.0331 pairwise_cosine=0.1151 lr=1.55e-05
+Epoch 10/20 step 2525/2525 loss=0.000165 latent_std=0.0277 pairwise_cosine=0.0699 lr=1.55e-05
+=== Epoch 10 complete: train=0.000191, validation=0.000190, best_epoch=6, std=0.0334, cosine=0.1295, effective_rank=115.9, duration=322.8s, cumulative=3287.5s, peak_vram=2861.1MB ===
+Saved jepa_epoch_10.pt; best checkpoint is epoch 6.
+Early stopping after 4 epochs without validation-loss improvement.
+Training finished:
+{
+  "status": "completed",
+  "actual_epochs_completed": 10,
+  "last_epoch": 10,
+  "best_epoch": 6,
+  "best_val_loss": 0.00018799922660006768,
+  "total_training_duration_sec": 3290.972137593001,
+  "total_wall_duration_sec": 3326.936642662,
+  "global_optimizer_steps": 25250,
+  "checkpoint_best": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/checkpoints/jepa_best.pt",
+  "checkpoint_last": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/checkpoints/jepa_last.pt",
+  "early_stopped": true,
+  "official_test_read_or_evaluated": false,
+  "dataset_manifest": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/dataset_info/dataset_manifest.json"
+}
+JEPA Extended 20 — preflight summary
+Initialization: fresh distilbert-base-uncased; no historical full JEPA checkpoint is resumable.
+Dataset: train.parquet only; downstream-validation state hashes excluded from both pretraining splits.
+Clean states: train=80,772, validation=8,956; generated pairs=80,772/8,956.
+Architecture: DistilBERT 768; masked-mean + LayerNorm + L2; EMA target m=0.996; two-layer residual predictor.
+Optimizer: AdamW; encoder LR=3.0e-05; predictor LR=1.0e-04; weight decay=0.01; cosine to 1.0e-06; no warmup.
+Batch=32; max length=256; max epochs=20; patience=4.
+Output: /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20
+Runtime budget: 2h15–2h30 per request; historical telemetry conflicts and actual epoch time will be measured.
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 2267.08it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Traceback (most recent call last):
+  File "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/scripts/train.py", line 894, in <module>
+    main()
+  File "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/scripts/train.py", line 890, in main
+    train(cfg, args.resume_checkpoint, args.disable_early_stopping)
+  File "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/scripts/train.py", line 707, in train
+    restore_rng_state(state["rng_state"], loader_generator)
+  File "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/scripts/train.py", line 421, in restore_rng_state
+    torch.set_rng_state(state["torch_cpu"])
+  File "/home/mml_project/Desktop/ATDL Project/JEPA/.venv/lib/python3.12/site-packages/torch/random.py", line 19, in set_rng_state
+    default_generator.set_state(new_state)
+TypeError: RNG state must be a torch.ByteTensor
+JEPA Extended 20 — preflight summary
+Initialization: fresh distilbert-base-uncased; no historical full JEPA checkpoint is resumable.
+Dataset: train.parquet only; downstream-validation state hashes excluded from both pretraining splits.
+Clean states: train=80,772, validation=8,956; generated pairs=80,772/8,956.
+Architecture: DistilBERT 768; masked-mean + LayerNorm + L2; EMA target m=0.996; two-layer residual predictor.
+Optimizer: AdamW; encoder LR=3.0e-05; predictor LR=1.0e-04; weight decay=0.01; cosine to 1.0e-06; no warmup.
+Batch=32; max length=256; max epochs=20; patience=4.
+Output: /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20
+Runtime budget: 2h15–2h30 per request; historical telemetry conflicts and actual epoch time will be measured.
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 4325.01it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Device=cuda, batches/epoch=2,525, steps=50,500, trainable parameters=67,548,672
+Early stopping disabled for this explicitly requested continuation; training will continue through epoch 20.
+Epoch 11/20 step 100/2525 loss=0.000150 latent_std=0.0334 pairwise_cosine=0.1010 lr=1.54e-05
+Epoch 11/20 step 200/2525 loss=0.000216 latent_std=0.0330 pairwise_cosine=0.1204 lr=1.53e-05
+Epoch 11/20 step 300/2525 loss=0.000175 latent_std=0.0334 pairwise_cosine=0.0975 lr=1.52e-05
+Epoch 11/20 step 400/2525 loss=0.000215 latent_std=0.0329 pairwise_cosine=0.1254 lr=1.51e-05
+Epoch 11/20 step 500/2525 loss=0.000160 latent_std=0.0332 pairwise_cosine=0.1064 lr=1.50e-05
+Epoch 11/20 step 600/2525 loss=0.000225 latent_std=0.0327 pairwise_cosine=0.1326 lr=1.50e-05
+Epoch 11/20 step 700/2525 loss=0.000158 latent_std=0.0332 pairwise_cosine=0.1065 lr=1.49e-05
+Epoch 11/20 step 800/2525 loss=0.000189 latent_std=0.0329 pairwise_cosine=0.1265 lr=1.48e-05
+Epoch 11/20 step 900/2525 loss=0.000174 latent_std=0.0331 pairwise_cosine=0.1093 lr=1.47e-05
+Epoch 11/20 step 1000/2525 loss=0.000145 latent_std=0.0334 pairwise_cosine=0.0943 lr=1.46e-05
+Epoch 11/20 step 1100/2525 loss=0.000186 latent_std=0.0330 pairwise_cosine=0.1210 lr=1.45e-05
+Epoch 11/20 step 1200/2525 loss=0.000157 latent_std=0.0334 pairwise_cosine=0.0943 lr=1.44e-05
+Epoch 11/20 step 1300/2525 loss=0.000196 latent_std=0.0330 pairwise_cosine=0.1195 lr=1.43e-05
+Epoch 11/20 step 1400/2525 loss=0.000161 latent_std=0.0330 pairwise_cosine=0.1188 lr=1.42e-05
+Epoch 11/20 step 1500/2525 loss=0.000281 latent_std=0.0327 pairwise_cosine=0.1364 lr=1.41e-05
+Epoch 11/20 step 1600/2525 loss=0.000181 latent_std=0.0330 pairwise_cosine=0.1177 lr=1.41e-05
+Epoch 11/20 step 1700/2525 loss=0.000205 latent_std=0.0326 pairwise_cosine=0.1412 lr=1.40e-05
+Epoch 11/20 step 1800/2525 loss=0.000186 latent_std=0.0335 pairwise_cosine=0.0917 lr=1.39e-05
+Epoch 11/20 step 1900/2525 loss=0.000198 latent_std=0.0329 pairwise_cosine=0.1222 lr=1.38e-05
+Epoch 11/20 step 2000/2525 loss=0.000126 latent_std=0.0337 pairwise_cosine=0.0800 lr=1.37e-05
+Epoch 11/20 step 2100/2525 loss=0.000153 latent_std=0.0333 pairwise_cosine=0.0963 lr=1.36e-05
+Epoch 11/20 step 2200/2525 loss=0.000189 latent_std=0.0328 pairwise_cosine=0.1286 lr=1.35e-05
+Epoch 11/20 step 2300/2525 loss=0.000148 latent_std=0.0330 pairwise_cosine=0.1184 lr=1.34e-05
+Epoch 11/20 step 2400/2525 loss=0.000195 latent_std=0.0330 pairwise_cosine=0.1167 lr=1.33e-05
+Epoch 11/20 step 2500/2525 loss=0.000180 latent_std=0.0331 pairwise_cosine=0.1109 lr=1.33e-05
+Epoch 11/20 step 2525/2525 loss=0.000120 latent_std=0.0263 pairwise_cosine=0.1444 lr=1.32e-05
+=== Epoch 11 complete: train=0.000187, validation=0.000188, best_epoch=11, std=0.0334, cosine=0.1275, effective_rank=115.5, duration=344.8s, cumulative=3632.3s, peak_vram=3370.0MB ===
+Saved jepa_epoch_11.pt; best checkpoint is epoch 11.
+Epoch 12/20 step 100/2525 loss=0.000136 latent_std=0.0333 pairwise_cosine=0.0972 lr=1.31e-05
+Epoch 12/20 step 200/2525 loss=0.000175 latent_std=0.0329 pairwise_cosine=0.1234 lr=1.31e-05
+Epoch 12/20 step 300/2525 loss=0.000216 latent_std=0.0330 pairwise_cosine=0.1160 lr=1.30e-05
+Epoch 12/20 step 400/2525 loss=0.000184 latent_std=0.0328 pairwise_cosine=0.1240 lr=1.29e-05
+Epoch 12/20 step 500/2525 loss=0.000155 latent_std=0.0330 pairwise_cosine=0.1152 lr=1.28e-05
+Epoch 12/20 step 600/2525 loss=0.000174 latent_std=0.0325 pairwise_cosine=0.1417 lr=1.27e-05
+Epoch 12/20 step 700/2525 loss=0.000133 latent_std=0.0333 pairwise_cosine=0.0957 lr=1.26e-05
+Epoch 12/20 step 800/2525 loss=0.000166 latent_std=0.0328 pairwise_cosine=0.1222 lr=1.25e-05
+Epoch 12/20 step 900/2525 loss=0.000158 latent_std=0.0334 pairwise_cosine=0.1016 lr=1.24e-05
+Epoch 12/20 step 1000/2525 loss=0.000215 latent_std=0.0332 pairwise_cosine=0.1036 lr=1.23e-05
+Epoch 12/20 step 1100/2525 loss=0.000172 latent_std=0.0328 pairwise_cosine=0.1287 lr=1.23e-05
+Epoch 12/20 step 1200/2525 loss=0.000164 latent_std=0.0331 pairwise_cosine=0.1078 lr=1.22e-05
+Epoch 12/20 step 1300/2525 loss=0.000196 latent_std=0.0330 pairwise_cosine=0.1179 lr=1.21e-05
+Epoch 12/20 step 1400/2525 loss=0.000189 latent_std=0.0328 pairwise_cosine=0.1310 lr=1.20e-05
+Epoch 12/20 step 1500/2525 loss=0.000148 latent_std=0.0332 pairwise_cosine=0.1073 lr=1.19e-05
+Epoch 12/20 step 1600/2525 loss=0.000167 latent_std=0.0333 pairwise_cosine=0.0996 lr=1.18e-05
+Epoch 12/20 step 1700/2525 loss=0.000185 latent_std=0.0329 pairwise_cosine=0.1210 lr=1.17e-05
+Epoch 12/20 step 1800/2525 loss=0.000179 latent_std=0.0328 pairwise_cosine=0.1277 lr=1.16e-05
+Epoch 12/20 step 1900/2525 loss=0.000168 latent_std=0.0332 pairwise_cosine=0.1080 lr=1.16e-05
+Epoch 12/20 step 2000/2525 loss=0.000134 latent_std=0.0332 pairwise_cosine=0.1071 lr=1.15e-05
+Epoch 12/20 step 2100/2525 loss=0.000178 latent_std=0.0332 pairwise_cosine=0.1083 lr=1.14e-05
+Epoch 12/20 step 2200/2525 loss=0.000159 latent_std=0.0332 pairwise_cosine=0.1051 lr=1.13e-05
+Epoch 12/20 step 2300/2525 loss=0.000153 latent_std=0.0331 pairwise_cosine=0.1147 lr=1.12e-05
+Epoch 12/20 step 2400/2525 loss=0.000171 latent_std=0.0332 pairwise_cosine=0.1030 lr=1.11e-05
+Epoch 12/20 step 2500/2525 loss=0.000145 latent_std=0.0331 pairwise_cosine=0.1099 lr=1.10e-05
+Epoch 12/20 step 2525/2525 loss=0.000114 latent_std=0.0276 pairwise_cosine=0.0706 lr=1.10e-05
+=== Epoch 12 complete: train=0.000182, validation=0.000187, best_epoch=12, std=0.0334, cosine=0.1278, effective_rank=114.6, duration=343.8s, cumulative=3979.6s, peak_vram=2856.0MB ===
+Saved jepa_epoch_12.pt; best checkpoint is epoch 12.
+Epoch 13/20 step 100/2525 loss=0.000295 latent_std=0.0323 pairwise_cosine=0.1571 lr=1.09e-05
+Epoch 13/20 step 200/2525 loss=0.000174 latent_std=0.0329 pairwise_cosine=0.1211 lr=1.08e-05
+Epoch 13/20 step 300/2525 loss=0.000192 latent_std=0.0332 pairwise_cosine=0.1048 lr=1.08e-05
+Epoch 13/20 step 400/2525 loss=0.000204 latent_std=0.0327 pairwise_cosine=0.1308 lr=1.07e-05
+Epoch 13/20 step 500/2525 loss=0.000219 latent_std=0.0329 pairwise_cosine=0.1210 lr=1.06e-05
+Epoch 13/20 step 600/2525 loss=0.000122 latent_std=0.0334 pairwise_cosine=0.0927 lr=1.05e-05
+Epoch 13/20 step 700/2525 loss=0.000162 latent_std=0.0335 pairwise_cosine=0.0944 lr=1.04e-05
+Epoch 13/20 step 800/2525 loss=0.000131 latent_std=0.0334 pairwise_cosine=0.0931 lr=1.03e-05
+Epoch 13/20 step 900/2525 loss=0.000189 latent_std=0.0331 pairwise_cosine=0.1115 lr=1.03e-05
+Epoch 13/20 step 1000/2525 loss=0.000161 latent_std=0.0327 pairwise_cosine=0.1351 lr=1.02e-05
+Epoch 13/20 step 1100/2525 loss=0.000163 latent_std=0.0332 pairwise_cosine=0.1029 lr=1.01e-05
+Epoch 13/20 step 1200/2525 loss=0.000144 latent_std=0.0331 pairwise_cosine=0.1121 lr=1.00e-05
+Epoch 13/20 step 1300/2525 loss=0.000194 latent_std=0.0328 pairwise_cosine=0.1267 lr=9.92e-06
+Epoch 13/20 step 1400/2525 loss=0.000158 latent_std=0.0328 pairwise_cosine=0.1244 lr=9.84e-06
+Epoch 13/20 step 1500/2525 loss=0.000149 latent_std=0.0332 pairwise_cosine=0.1034 lr=9.75e-06
+Epoch 13/20 step 1600/2525 loss=0.000187 latent_std=0.0331 pairwise_cosine=0.1154 lr=9.67e-06
+Epoch 13/20 step 1700/2525 loss=0.000158 latent_std=0.0329 pairwise_cosine=0.1221 lr=9.59e-06
+Epoch 13/20 step 1800/2525 loss=0.000184 latent_std=0.0333 pairwise_cosine=0.0992 lr=9.51e-06
+Epoch 13/20 step 1900/2525 loss=0.000122 latent_std=0.0334 pairwise_cosine=0.0951 lr=9.42e-06
+Epoch 13/20 step 2000/2525 loss=0.000223 latent_std=0.0323 pairwise_cosine=0.1536 lr=9.34e-06
+Epoch 13/20 step 2100/2525 loss=0.000206 latent_std=0.0330 pairwise_cosine=0.1172 lr=9.26e-06
+Epoch 13/20 step 2200/2525 loss=0.000155 latent_std=0.0331 pairwise_cosine=0.1116 lr=9.18e-06
+Epoch 13/20 step 2300/2525 loss=0.000176 latent_std=0.0326 pairwise_cosine=0.1344 lr=9.10e-06
+Epoch 13/20 step 2400/2525 loss=0.000184 latent_std=0.0330 pairwise_cosine=0.1081 lr=9.02e-06
+Epoch 13/20 step 2500/2525 loss=0.000163 latent_std=0.0331 pairwise_cosine=0.1049 lr=8.94e-06
+Epoch 13/20 step 2525/2525 loss=0.000098 latent_std=0.0283 pairwise_cosine=0.0369 lr=8.92e-06
+=== Epoch 13 complete: train=0.000179, validation=0.000186, best_epoch=13, std=0.0334, cosine=0.1286, effective_rank=116.2, duration=343.2s, cumulative=4326.4s, peak_vram=2856.0MB ===
+Saved jepa_epoch_13.pt; best checkpoint is epoch 13.
+Epoch 14/20 step 100/2525 loss=0.000183 latent_std=0.0329 pairwise_cosine=0.1199 lr=8.84e-06
+Epoch 14/20 step 200/2525 loss=0.000115 latent_std=0.0332 pairwise_cosine=0.1044 lr=8.76e-06
+Epoch 14/20 step 300/2525 loss=0.000176 latent_std=0.0331 pairwise_cosine=0.1149 lr=8.68e-06
+Epoch 14/20 step 400/2525 loss=0.000153 latent_std=0.0333 pairwise_cosine=0.1061 lr=8.60e-06
+Epoch 14/20 step 500/2525 loss=0.000244 latent_std=0.0330 pairwise_cosine=0.1156 lr=8.52e-06
+Epoch 14/20 step 600/2525 loss=0.000196 latent_std=0.0334 pairwise_cosine=0.0942 lr=8.44e-06
+Epoch 14/20 step 700/2525 loss=0.000143 latent_std=0.0329 pairwise_cosine=0.1193 lr=8.36e-06
+Epoch 14/20 step 800/2525 loss=0.000202 latent_std=0.0325 pairwise_cosine=0.1441 lr=8.28e-06
+Epoch 14/20 step 900/2525 loss=0.000150 latent_std=0.0332 pairwise_cosine=0.1045 lr=8.20e-06
+Epoch 14/20 step 1000/2525 loss=0.000130 latent_std=0.0334 pairwise_cosine=0.0865 lr=8.13e-06
+Epoch 14/20 step 1100/2525 loss=0.000172 latent_std=0.0331 pairwise_cosine=0.1132 lr=8.05e-06
+Epoch 14/20 step 1200/2525 loss=0.000144 latent_std=0.0331 pairwise_cosine=0.1135 lr=7.97e-06
+Epoch 14/20 step 1300/2525 loss=0.000166 latent_std=0.0330 pairwise_cosine=0.1165 lr=7.89e-06
+Epoch 14/20 step 1400/2525 loss=0.000190 latent_std=0.0332 pairwise_cosine=0.1122 lr=7.82e-06
+Epoch 14/20 step 1500/2525 loss=0.000147 latent_std=0.0330 pairwise_cosine=0.1147 lr=7.74e-06
+Epoch 14/20 step 1600/2525 loss=0.000164 latent_std=0.0328 pairwise_cosine=0.1252 lr=7.67e-06
+Epoch 14/20 step 1700/2525 loss=0.000192 latent_std=0.0330 pairwise_cosine=0.1162 lr=7.59e-06
+Epoch 14/20 step 1800/2525 loss=0.000230 latent_std=0.0330 pairwise_cosine=0.1149 lr=7.51e-06
+Epoch 14/20 step 1900/2525 loss=0.000133 latent_std=0.0332 pairwise_cosine=0.1046 lr=7.44e-06
+Epoch 14/20 step 2000/2525 loss=0.000153 latent_std=0.0331 pairwise_cosine=0.1106 lr=7.36e-06
+Epoch 14/20 step 2100/2525 loss=0.000166 latent_std=0.0329 pairwise_cosine=0.1225 lr=7.29e-06
+Epoch 14/20 step 2200/2525 loss=0.000145 latent_std=0.0330 pairwise_cosine=0.1175 lr=7.22e-06
+Epoch 14/20 step 2300/2525 loss=0.000145 latent_std=0.0330 pairwise_cosine=0.1196 lr=7.14e-06
+Epoch 14/20 step 2400/2525 loss=0.000150 latent_std=0.0331 pairwise_cosine=0.1042 lr=7.07e-06
+Epoch 14/20 step 2500/2525 loss=0.000166 latent_std=0.0331 pairwise_cosine=0.1140 lr=7.00e-06
+Epoch 14/20 step 2525/2525 loss=0.000188 latent_std=0.0279 pairwise_cosine=0.0637 lr=6.98e-06
+=== Epoch 14 complete: train=0.000176, validation=0.000182, best_epoch=14, std=0.0334, cosine=0.1310, effective_rank=114.6, duration=342.2s, cumulative=4672.2s, peak_vram=2856.0MB ===
+Saved jepa_epoch_14.pt; best checkpoint is epoch 14.
+Epoch 15/20 step 100/2525 loss=0.000201 latent_std=0.0328 pairwise_cosine=0.1291 lr=6.90e-06
+Epoch 15/20 step 200/2525 loss=0.000161 latent_std=0.0326 pairwise_cosine=0.1415 lr=6.83e-06
+Epoch 15/20 step 300/2525 loss=0.000148 latent_std=0.0330 pairwise_cosine=0.1132 lr=6.76e-06
+Epoch 15/20 step 400/2525 loss=0.000200 latent_std=0.0328 pairwise_cosine=0.1325 lr=6.69e-06
+Epoch 15/20 step 500/2525 loss=0.000133 latent_std=0.0331 pairwise_cosine=0.1138 lr=6.62e-06
+Epoch 15/20 step 600/2525 loss=0.000187 latent_std=0.0327 pairwise_cosine=0.1346 lr=6.55e-06
+Epoch 15/20 step 700/2525 loss=0.000176 latent_std=0.0331 pairwise_cosine=0.1138 lr=6.47e-06
+Epoch 15/20 step 800/2525 loss=0.000210 latent_std=0.0328 pairwise_cosine=0.1289 lr=6.40e-06
+Epoch 15/20 step 900/2525 loss=0.000160 latent_std=0.0330 pairwise_cosine=0.1158 lr=6.33e-06
+Epoch 15/20 step 1000/2525 loss=0.000163 latent_std=0.0331 pairwise_cosine=0.1097 lr=6.26e-06
+Epoch 15/20 step 1100/2525 loss=0.000134 latent_std=0.0332 pairwise_cosine=0.1020 lr=6.19e-06
+Epoch 15/20 step 1200/2525 loss=0.000231 latent_std=0.0323 pairwise_cosine=0.1547 lr=6.13e-06
+Epoch 15/20 step 1300/2525 loss=0.000196 latent_std=0.0329 pairwise_cosine=0.1254 lr=6.06e-06
+Epoch 15/20 step 1400/2525 loss=0.000153 latent_std=0.0329 pairwise_cosine=0.1188 lr=5.99e-06
+Epoch 15/20 step 1500/2525 loss=0.000177 latent_std=0.0325 pairwise_cosine=0.1411 lr=5.92e-06
+Epoch 15/20 step 1600/2525 loss=0.000133 latent_std=0.0332 pairwise_cosine=0.1047 lr=5.85e-06
+Epoch 15/20 step 1700/2525 loss=0.000187 latent_std=0.0329 pairwise_cosine=0.1150 lr=5.79e-06
+Epoch 15/20 step 1800/2525 loss=0.000195 latent_std=0.0329 pairwise_cosine=0.1261 lr=5.72e-06
+Epoch 15/20 step 1900/2525 loss=0.000194 latent_std=0.0333 pairwise_cosine=0.1019 lr=5.65e-06
+Epoch 15/20 step 2000/2525 loss=0.000156 latent_std=0.0330 pairwise_cosine=0.1149 lr=5.59e-06
+Epoch 15/20 step 2100/2525 loss=0.000184 latent_std=0.0329 pairwise_cosine=0.1227 lr=5.52e-06
+Epoch 15/20 step 2200/2525 loss=0.000164 latent_std=0.0331 pairwise_cosine=0.1138 lr=5.46e-06
+Epoch 15/20 step 2300/2525 loss=0.000120 latent_std=0.0334 pairwise_cosine=0.1001 lr=5.39e-06
+Epoch 15/20 step 2400/2525 loss=0.000182 latent_std=0.0327 pairwise_cosine=0.1347 lr=5.33e-06
+Epoch 15/20 step 2500/2525 loss=0.000174 latent_std=0.0332 pairwise_cosine=0.1026 lr=5.26e-06
+Epoch 15/20 step 2525/2525 loss=0.000213 latent_std=0.0259 pairwise_cosine=0.1768 lr=5.25e-06
+=== Epoch 15 complete: train=0.000172, validation=0.000180, best_epoch=15, std=0.0333, cosine=0.1344, effective_rank=110.5, duration=342.8s, cumulative=5018.4s, peak_vram=2856.0MB ===
+Saved jepa_epoch_15.pt; best checkpoint is epoch 15.
+Epoch 16/20 step 100/2525 loss=0.000155 latent_std=0.0330 pairwise_cosine=0.1182 lr=5.18e-06
+Epoch 16/20 step 200/2525 loss=0.000158 latent_std=0.0328 pairwise_cosine=0.1294 lr=5.12e-06
+Epoch 16/20 step 300/2525 loss=0.000147 latent_std=0.0334 pairwise_cosine=0.0952 lr=5.06e-06
+Epoch 16/20 step 400/2525 loss=0.000170 latent_std=0.0331 pairwise_cosine=0.1130 lr=5.00e-06
+Epoch 16/20 step 500/2525 loss=0.000195 latent_std=0.0326 pairwise_cosine=0.1417 lr=4.93e-06
+Epoch 16/20 step 600/2525 loss=0.000167 latent_std=0.0328 pairwise_cosine=0.1310 lr=4.87e-06
+Epoch 16/20 step 700/2525 loss=0.000173 latent_std=0.0328 pairwise_cosine=0.1290 lr=4.81e-06
+Epoch 16/20 step 800/2525 loss=0.000178 latent_std=0.0324 pairwise_cosine=0.1513 lr=4.75e-06
+Epoch 16/20 step 900/2525 loss=0.000127 latent_std=0.0331 pairwise_cosine=0.1076 lr=4.69e-06
+Epoch 16/20 step 1000/2525 loss=0.000203 latent_std=0.0325 pairwise_cosine=0.1440 lr=4.63e-06
+Epoch 16/20 step 1100/2525 loss=0.000200 latent_std=0.0328 pairwise_cosine=0.1282 lr=4.57e-06
+Epoch 16/20 step 1200/2525 loss=0.000199 latent_std=0.0327 pairwise_cosine=0.1358 lr=4.51e-06
+Epoch 16/20 step 1300/2525 loss=0.000168 latent_std=0.0330 pairwise_cosine=0.1169 lr=4.45e-06
+Epoch 16/20 step 1400/2525 loss=0.000165 latent_std=0.0330 pairwise_cosine=0.1166 lr=4.39e-06
+Epoch 16/20 step 1500/2525 loss=0.000169 latent_std=0.0328 pairwise_cosine=0.1257 lr=4.34e-06
+Epoch 16/20 step 1600/2525 loss=0.000151 latent_std=0.0329 pairwise_cosine=0.1210 lr=4.28e-06
+Epoch 16/20 step 1700/2525 loss=0.000162 latent_std=0.0331 pairwise_cosine=0.1150 lr=4.22e-06
+Epoch 16/20 step 1800/2525 loss=0.000175 latent_std=0.0327 pairwise_cosine=0.1341 lr=4.17e-06
+Epoch 16/20 step 1900/2525 loss=0.000145 latent_std=0.0329 pairwise_cosine=0.1218 lr=4.11e-06
+Epoch 16/20 step 2000/2525 loss=0.000156 latent_std=0.0329 pairwise_cosine=0.1204 lr=4.05e-06
+Epoch 16/20 step 2100/2525 loss=0.000154 latent_std=0.0328 pairwise_cosine=0.1238 lr=4.00e-06
+Epoch 16/20 step 2200/2525 loss=0.000170 latent_std=0.0328 pairwise_cosine=0.1233 lr=3.94e-06
+Epoch 16/20 step 2300/2525 loss=0.000186 latent_std=0.0330 pairwise_cosine=0.1162 lr=3.89e-06
+Epoch 16/20 step 2400/2525 loss=0.000158 latent_std=0.0331 pairwise_cosine=0.1094 lr=3.84e-06
+Epoch 16/20 step 2500/2525 loss=0.000188 latent_std=0.0330 pairwise_cosine=0.1172 lr=3.78e-06
+Epoch 16/20 step 2525/2525 loss=0.000151 latent_std=0.0268 pairwise_cosine=0.1160 lr=3.77e-06
+=== Epoch 16 complete: train=0.000169, validation=0.000178, best_epoch=16, std=0.0332, cosine=0.1374, effective_rank=108.3, duration=343.6s, cumulative=5365.6s, peak_vram=2856.0MB ===
+Saved jepa_epoch_16.pt; best checkpoint is epoch 16.
+Epoch 17/20 step 100/2525 loss=0.000220 latent_std=0.0329 pairwise_cosine=0.1281 lr=3.72e-06
+Epoch 17/20 step 200/2525 loss=0.000161 latent_std=0.0327 pairwise_cosine=0.1303 lr=3.66e-06
+Epoch 17/20 step 300/2525 loss=0.000149 latent_std=0.0326 pairwise_cosine=0.1391 lr=3.61e-06
+Epoch 17/20 step 400/2525 loss=0.000166 latent_std=0.0326 pairwise_cosine=0.1392 lr=3.56e-06
+Epoch 17/20 step 500/2525 loss=0.000132 latent_std=0.0329 pairwise_cosine=0.1150 lr=3.51e-06
+Epoch 17/20 step 600/2525 loss=0.000159 latent_std=0.0329 pairwise_cosine=0.1213 lr=3.46e-06
+Epoch 17/20 step 700/2525 loss=0.000180 latent_std=0.0324 pairwise_cosine=0.1422 lr=3.41e-06
+Epoch 17/20 step 800/2525 loss=0.000138 latent_std=0.0328 pairwise_cosine=0.1235 lr=3.36e-06
+Epoch 17/20 step 900/2525 loss=0.000154 latent_std=0.0331 pairwise_cosine=0.1096 lr=3.31e-06
+Epoch 17/20 step 1000/2525 loss=0.000136 latent_std=0.0334 pairwise_cosine=0.0925 lr=3.26e-06
+Epoch 17/20 step 1100/2525 loss=0.000172 latent_std=0.0325 pairwise_cosine=0.1453 lr=3.21e-06
+Epoch 17/20 step 1200/2525 loss=0.000180 latent_std=0.0329 pairwise_cosine=0.1216 lr=3.17e-06
+Epoch 17/20 step 1300/2525 loss=0.000183 latent_std=0.0328 pairwise_cosine=0.1315 lr=3.12e-06
+Epoch 17/20 step 1400/2525 loss=0.000107 latent_std=0.0332 pairwise_cosine=0.1033 lr=3.07e-06
+Epoch 17/20 step 1500/2525 loss=0.000154 latent_std=0.0330 pairwise_cosine=0.1165 lr=3.03e-06
+Epoch 17/20 step 1600/2525 loss=0.000196 latent_std=0.0326 pairwise_cosine=0.1366 lr=2.98e-06
+Epoch 17/20 step 1700/2525 loss=0.000179 latent_std=0.0331 pairwise_cosine=0.1139 lr=2.94e-06
+Epoch 17/20 step 1800/2525 loss=0.000164 latent_std=0.0326 pairwise_cosine=0.1388 lr=2.89e-06
+Epoch 17/20 step 1900/2525 loss=0.000124 latent_std=0.0331 pairwise_cosine=0.1086 lr=2.85e-06
+Epoch 17/20 step 2000/2525 loss=0.000146 latent_std=0.0328 pairwise_cosine=0.1322 lr=2.80e-06
+Epoch 17/20 step 2100/2525 loss=0.000149 latent_std=0.0327 pairwise_cosine=0.1322 lr=2.76e-06
+Epoch 17/20 step 2200/2525 loss=0.000153 latent_std=0.0330 pairwise_cosine=0.1162 lr=2.72e-06
+Epoch 17/20 step 2300/2525 loss=0.000145 latent_std=0.0327 pairwise_cosine=0.1307 lr=2.67e-06
+Epoch 17/20 step 2400/2525 loss=0.000149 latent_std=0.0331 pairwise_cosine=0.1116 lr=2.63e-06
+Epoch 17/20 step 2500/2525 loss=0.000127 latent_std=0.0332 pairwise_cosine=0.1045 lr=2.59e-06
+Epoch 17/20 step 2525/2525 loss=0.000110 latent_std=0.0280 pairwise_cosine=0.0578 lr=2.58e-06
+=== Epoch 17 complete: train=0.000167, validation=0.000176, best_epoch=17, std=0.0331, cosine=0.1427, effective_rank=105.0, duration=342.5s, cumulative=5711.7s, peak_vram=2856.0MB ===
+Saved jepa_epoch_17.pt; best checkpoint is epoch 17.
+Epoch 18/20 step 100/2525 loss=0.000165 latent_std=0.0326 pairwise_cosine=0.1387 lr=2.54e-06
+Epoch 18/20 step 200/2525 loss=0.000158 latent_std=0.0334 pairwise_cosine=0.0964 lr=2.50e-06
+Epoch 18/20 step 300/2525 loss=0.000161 latent_std=0.0331 pairwise_cosine=0.1081 lr=2.46e-06
+Epoch 18/20 step 400/2525 loss=0.000213 latent_std=0.0330 pairwise_cosine=0.1182 lr=2.42e-06
+Epoch 18/20 step 500/2525 loss=0.000147 latent_std=0.0333 pairwise_cosine=0.1024 lr=2.38e-06
+Epoch 18/20 step 600/2525 loss=0.000148 latent_std=0.0327 pairwise_cosine=0.1277 lr=2.34e-06
+Epoch 18/20 step 700/2525 loss=0.000211 latent_std=0.0326 pairwise_cosine=0.1378 lr=2.31e-06
+Epoch 18/20 step 800/2525 loss=0.000141 latent_std=0.0331 pairwise_cosine=0.1074 lr=2.27e-06
+Epoch 18/20 step 900/2525 loss=0.000168 latent_std=0.0330 pairwise_cosine=0.1171 lr=2.23e-06
+Epoch 18/20 step 1000/2525 loss=0.000177 latent_std=0.0330 pairwise_cosine=0.1134 lr=2.20e-06
+Epoch 18/20 step 1100/2525 loss=0.000135 latent_std=0.0330 pairwise_cosine=0.1168 lr=2.16e-06
+Epoch 18/20 step 1200/2525 loss=0.000166 latent_std=0.0326 pairwise_cosine=0.1384 lr=2.13e-06
+Epoch 18/20 step 1300/2525 loss=0.000174 latent_std=0.0325 pairwise_cosine=0.1477 lr=2.09e-06
+Epoch 18/20 step 1400/2525 loss=0.000154 latent_std=0.0330 pairwise_cosine=0.1148 lr=2.06e-06
+Epoch 18/20 step 1500/2525 loss=0.000166 latent_std=0.0325 pairwise_cosine=0.1410 lr=2.02e-06
+Epoch 18/20 step 1600/2525 loss=0.000209 latent_std=0.0325 pairwise_cosine=0.1389 lr=1.99e-06
+Epoch 18/20 step 1700/2525 loss=0.000159 latent_std=0.0327 pairwise_cosine=0.1315 lr=1.96e-06
+Epoch 18/20 step 1800/2525 loss=0.000206 latent_std=0.0322 pairwise_cosine=0.1608 lr=1.93e-06
+Epoch 18/20 step 1900/2525 loss=0.000161 latent_std=0.0328 pairwise_cosine=0.1303 lr=1.89e-06
+Epoch 18/20 step 2000/2525 loss=0.000177 latent_std=0.0325 pairwise_cosine=0.1428 lr=1.86e-06
+Epoch 18/20 step 2100/2525 loss=0.000231 latent_std=0.0328 pairwise_cosine=0.1181 lr=1.83e-06
+Epoch 18/20 step 2200/2525 loss=0.000152 latent_std=0.0330 pairwise_cosine=0.1200 lr=1.80e-06
+Epoch 18/20 step 2300/2525 loss=0.000181 latent_std=0.0326 pairwise_cosine=0.1393 lr=1.77e-06
+Epoch 18/20 step 2400/2525 loss=0.000180 latent_std=0.0327 pairwise_cosine=0.1366 lr=1.74e-06
+Epoch 18/20 step 2500/2525 loss=0.000165 latent_std=0.0330 pairwise_cosine=0.1158 lr=1.72e-06
+Epoch 18/20 step 2525/2525 loss=0.000088 latent_std=0.0269 pairwise_cosine=0.1133 lr=1.71e-06
+=== Epoch 18 complete: train=0.000164, validation=0.000173, best_epoch=18, std=0.0330, cosine=0.1503, effective_rank=100.5, duration=341.9s, cumulative=6057.1s, peak_vram=2856.0MB ===
+Saved jepa_epoch_18.pt; best checkpoint is epoch 18.
+Epoch 19/20 step 100/2525 loss=0.000142 latent_std=0.0328 pairwise_cosine=0.1234 lr=1.68e-06
+Epoch 19/20 step 200/2525 loss=0.000218 latent_std=0.0326 pairwise_cosine=0.1387 lr=1.66e-06
+Epoch 19/20 step 300/2525 loss=0.000210 latent_std=0.0320 pairwise_cosine=0.1710 lr=1.63e-06
+Epoch 19/20 step 400/2525 loss=0.000143 latent_std=0.0327 pairwise_cosine=0.1327 lr=1.60e-06
+Epoch 19/20 step 500/2525 loss=0.000114 latent_std=0.0332 pairwise_cosine=0.1040 lr=1.58e-06
+Epoch 19/20 step 600/2525 loss=0.000157 latent_std=0.0328 pairwise_cosine=0.1221 lr=1.55e-06
+Epoch 19/20 step 700/2525 loss=0.000144 latent_std=0.0329 pairwise_cosine=0.1148 lr=1.53e-06
+Epoch 19/20 step 800/2525 loss=0.000137 latent_std=0.0332 pairwise_cosine=0.0997 lr=1.50e-06
+Epoch 19/20 step 900/2525 loss=0.000204 latent_std=0.0327 pairwise_cosine=0.1333 lr=1.48e-06
+Epoch 19/20 step 1000/2525 loss=0.000152 latent_std=0.0326 pairwise_cosine=0.1364 lr=1.46e-06
+Epoch 19/20 step 1100/2525 loss=0.000153 latent_std=0.0328 pairwise_cosine=0.1263 lr=1.44e-06
+Epoch 19/20 step 1200/2525 loss=0.000168 latent_std=0.0326 pairwise_cosine=0.1394 lr=1.41e-06
+Epoch 19/20 step 1300/2525 loss=0.000159 latent_std=0.0326 pairwise_cosine=0.1334 lr=1.39e-06
+Epoch 19/20 step 1400/2525 loss=0.000148 latent_std=0.0327 pairwise_cosine=0.1319 lr=1.37e-06
+Epoch 19/20 step 1500/2525 loss=0.000209 latent_std=0.0326 pairwise_cosine=0.1406 lr=1.35e-06
+Epoch 19/20 step 1600/2525 loss=0.000176 latent_std=0.0327 pairwise_cosine=0.1321 lr=1.33e-06
+Epoch 19/20 step 1700/2525 loss=0.000166 latent_std=0.0329 pairwise_cosine=0.1211 lr=1.31e-06
+Epoch 19/20 step 1800/2525 loss=0.000181 latent_std=0.0322 pairwise_cosine=0.1609 lr=1.30e-06
+Epoch 19/20 step 1900/2525 loss=0.000154 latent_std=0.0324 pairwise_cosine=0.1439 lr=1.28e-06
+Epoch 19/20 step 2000/2525 loss=0.000172 latent_std=0.0327 pairwise_cosine=0.1337 lr=1.26e-06
+Epoch 19/20 step 2100/2525 loss=0.000202 latent_std=0.0320 pairwise_cosine=0.1631 lr=1.24e-06
+Epoch 19/20 step 2200/2525 loss=0.000139 latent_std=0.0329 pairwise_cosine=0.1206 lr=1.23e-06
+Epoch 19/20 step 2300/2525 loss=0.000187 latent_std=0.0318 pairwise_cosine=0.1809 lr=1.21e-06
+Epoch 19/20 step 2400/2525 loss=0.000148 latent_std=0.0334 pairwise_cosine=0.0855 lr=1.20e-06
+Epoch 19/20 step 2500/2525 loss=0.000140 latent_std=0.0329 pairwise_cosine=0.1204 lr=1.18e-06
+Epoch 19/20 step 2525/2525 loss=0.000185 latent_std=0.0222 pairwise_cosine=0.3557 lr=1.18e-06
+=== Epoch 19 complete: train=0.000163, validation=0.000172, best_epoch=19, std=0.0328, cosine=0.1578, effective_rank=95.7, duration=342.9s, cumulative=6403.5s, peak_vram=2856.0MB ===
+Saved jepa_epoch_19.pt; best checkpoint is epoch 19.
+Epoch 20/20 step 100/2525 loss=0.000183 latent_std=0.0324 pairwise_cosine=0.1497 lr=1.16e-06
+Epoch 20/20 step 200/2525 loss=0.000161 latent_std=0.0324 pairwise_cosine=0.1467 lr=1.15e-06
+Epoch 20/20 step 300/2525 loss=0.000207 latent_std=0.0327 pairwise_cosine=0.1336 lr=1.14e-06
+Epoch 20/20 step 400/2525 loss=0.000177 latent_std=0.0324 pairwise_cosine=0.1452 lr=1.13e-06
+Epoch 20/20 step 500/2525 loss=0.000166 latent_std=0.0321 pairwise_cosine=0.1636 lr=1.11e-06
+Epoch 20/20 step 600/2525 loss=0.000151 latent_std=0.0323 pairwise_cosine=0.1519 lr=1.10e-06
+Epoch 20/20 step 700/2525 loss=0.000138 latent_std=0.0330 pairwise_cosine=0.1148 lr=1.09e-06
+Epoch 20/20 step 800/2525 loss=0.000203 latent_std=0.0318 pairwise_cosine=0.1809 lr=1.08e-06
+Epoch 20/20 step 900/2525 loss=0.000166 latent_std=0.0325 pairwise_cosine=0.1419 lr=1.07e-06
+Epoch 20/20 step 1000/2525 loss=0.000152 latent_std=0.0326 pairwise_cosine=0.1358 lr=1.07e-06
+Epoch 20/20 step 1100/2525 loss=0.000178 latent_std=0.0324 pairwise_cosine=0.1502 lr=1.06e-06
+Epoch 20/20 step 1200/2525 loss=0.000144 latent_std=0.0328 pairwise_cosine=0.1271 lr=1.05e-06
+Epoch 20/20 step 1300/2525 loss=0.000140 latent_std=0.0329 pairwise_cosine=0.1235 lr=1.04e-06
+Epoch 20/20 step 1400/2525 loss=0.000191 latent_std=0.0327 pairwise_cosine=0.1306 lr=1.04e-06
+Epoch 20/20 step 1500/2525 loss=0.000170 latent_std=0.0328 pairwise_cosine=0.1289 lr=1.03e-06
+Epoch 20/20 step 1600/2525 loss=0.000168 latent_std=0.0328 pairwise_cosine=0.1268 lr=1.02e-06
+Epoch 20/20 step 1700/2525 loss=0.000155 latent_std=0.0329 pairwise_cosine=0.1264 lr=1.02e-06
+Epoch 20/20 step 1800/2525 loss=0.000213 latent_std=0.0322 pairwise_cosine=0.1601 lr=1.01e-06
+Epoch 20/20 step 1900/2525 loss=0.000159 latent_std=0.0321 pairwise_cosine=0.1609 lr=1.01e-06
+Epoch 20/20 step 2000/2525 loss=0.000156 latent_std=0.0327 pairwise_cosine=0.1340 lr=1.01e-06
+Epoch 20/20 step 2100/2525 loss=0.000183 latent_std=0.0320 pairwise_cosine=0.1729 lr=1.01e-06
+Epoch 20/20 step 2200/2525 loss=0.000142 latent_std=0.0326 pairwise_cosine=0.1427 lr=1.00e-06
+Epoch 20/20 step 2300/2525 loss=0.000159 latent_std=0.0326 pairwise_cosine=0.1366 lr=1.00e-06
+Epoch 20/20 step 2400/2525 loss=0.000172 latent_std=0.0326 pairwise_cosine=0.1357 lr=1.00e-06
+Epoch 20/20 step 2500/2525 loss=0.000185 latent_std=0.0325 pairwise_cosine=0.1448 lr=1.00e-06
+Epoch 20/20 step 2525/2525 loss=0.000183 latent_std=0.0267 pairwise_cosine=0.1394 lr=1.00e-06
+=== Epoch 20 complete: train=0.000162, validation=0.000169, best_epoch=20, std=0.0326, cosine=0.1686, effective_rank=89.7, duration=342.7s, cumulative=6749.8s, peak_vram=2856.0MB ===
+Saved jepa_epoch_20.pt; best checkpoint is epoch 20.
+Training finished:
+{
+  "status": "completed",
+  "actual_epochs_completed": 20,
+  "last_epoch": 20,
+  "best_epoch": 20,
+  "best_val_loss": 0.00016861473428660543,
+  "total_training_duration_sec": 6753.367947939001,
+  "continuation_wall_duration_sec": 3503.1147764039997,
+  "resumed_from_checkpoint": "JEPA_Extended_20/checkpoints/jepa_last.pt",
+  "early_stopping_disabled_for_continuation": true,
+  "total_wall_duration_sec": 3503.114764401,
+  "global_optimizer_steps": 50500,
+  "checkpoint_best": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/checkpoints/jepa_best.pt",
+  "checkpoint_last": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/checkpoints/jepa_last.pt",
+  "early_stopped": false,
+  "official_test_read_or_evaluated": false,
+  "dataset_manifest": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/dataset_info/dataset_manifest.json"
+}

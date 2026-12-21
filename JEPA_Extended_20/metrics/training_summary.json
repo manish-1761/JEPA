@@ -1,0 +1,18 @@
+{
+  "actual_epochs_completed": 20,
+  "best_epoch": 20,
+  "best_val_loss": 0.00016861473428660543,
+  "checkpoint_best": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/checkpoints/jepa_best.pt",
+  "checkpoint_last": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/checkpoints/jepa_last.pt",
+  "continuation_wall_duration_sec": 3503.1147764039997,
+  "dataset_manifest": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/dataset_info/dataset_manifest.json",
+  "early_stopped": false,
+  "early_stopping_disabled_for_continuation": true,
+  "global_optimizer_steps": 50500,
+  "last_epoch": 20,
+  "official_test_read_or_evaluated": false,
+  "resumed_from_checkpoint": "JEPA_Extended_20/checkpoints/jepa_last.pt",
+  "status": "completed",
+  "total_training_duration_sec": 6753.367947939001,
+  "total_wall_duration_sec": 3503.114764401
+}

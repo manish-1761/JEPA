@@ -1,0 +1,763 @@
+{
+  "confirmation_seeds": [
+    123,
+    2026
+  ],
+  "n_confirmation_seeds": 2,
+  "official_test_used": false,
+  "paired_runs": [
+    {
+      "seed": 123,
+      "path": "/tmp/atdl_remaining_work/confirmation_seed123_retry1",
+      "config": {
+        "improvement": "data2vec-inspired average of individually layer-normalized top-four target hidden states",
+        "control": "original normalized pooled final-layer EMA target",
+        "seed": 123,
+        "pretraining_train_state_groups": 800,
+        "pretraining_validation_state_groups": 128,
+        "downstream_train_examples": 851,
+        "downstream_validation_examples": 402,
+        "max_sequence_length": 128,
+        "pretraining_epochs": 1,
+        "downstream_epochs": 3,
+        "pretraining_encoder_lr": 3e-06,
+        "predictor_lr": 1e-05,
+        "downstream_lr": 3e-05,
+        "ema_momentum": 0.996,
+        "official_test_used": false,
+        "source_encoder": "/home/mml_project/Desktop/ATDL Project/JEPA/experiments/phase2_seed123_2026/backups/pretrained_encoders/jepa"
+      },
+      "setup": {
+        "seed": 123,
+        "device": "NVIDIA RTX 4000 Ada Generation",
+        "encoder_initialization": "/home/mml_project/Desktop/ATDL Project/JEPA/experiments/phase2_seed123_2026/backups/pretrained_encoders/jepa",
+        "pretraining_train_states": 800,
+        "pretraining_state_groups": 800,
+        "pretraining_validation_states": 128,
+        "downstream_train_examples": 851,
+        "downstream_train_state_groups": 409,
+        "downstream_validation_examples": 402,
+        "downstream_validation_state_groups": 168,
+        "task_counts_train": {
+          "choice": 314,
+          "score": 158,
+          "noul": 379
+        },
+        "task_counts_validation": {
+          "choice": 133,
+          "noul": 177,
+          "score": 92
+        },
+        "official_test_used": false,
+        "pretraining_epochs": 1,
+        "downstream_epochs": 3,
+        "top_k_teacher_layers": 4,
+        "max_sequence_length": 128,
+        "downstream_train_state_group_sha256": "033672d4b2934979735024f9d92e45eee2bab311569c857479031a733ad7426c",
+        "downstream_validation_state_group_sha256": "ebd17b3cd3e9e98166cffe00dd9af2532f97cf3b980dc7a5613e43520e822c1c",
+        "pretraining_train_state_group_sha256": "178cd3a56ff984e1eebe976a2df875c63dd3871aca18ef2dcc2491b6e77abda4",
+        "pretraining_validation_state_group_sha256": "93155fa43398ee8c94befdcfa114ded2f3f394562c7a75be65bbe1f5123d5464",
+        "overall_peak_vram_mb": 2155.97314453125
+      },
+      "metrics": {
+        "last_layer_control": {
+          "overall_accuracy": 0.5199004975124378,
+          "overall_macro_f1": 0.23993881684312698,
+          "choice_macro_f1": 0.16250136418203645,
+          "noul_macro_f1": 0.4290322580645161,
+          "score_macro_f1": 0.12828282828282828,
+          "downstream_validation_loss": 1.3955223880597014,
+          "pretraining_train_loss": 0.002350741890259087,
+          "pretraining_validation_loss": 0.002155144262360409,
+          "effective_rank": 72.78690484708427,
+          "mean_dimension_std": 0.03248761594295502,
+          "pretraining_peak_vram_mb": 1586.56591796875,
+          "downstream_peak_vram_mb": 1317.240234375,
+          "total_peak_vram_mb": 1586.56591796875,
+          "pretraining_runtime_sec": 6.997488511000029,
+          "downstream_runtime_sec": 16.829414115999953,
+          "total_runtime_sec": 25.50756762600031,
+          "task_counts": {
+            "choice": 133,
+            "noul": 177,
+            "score": 92
+          }
+        },
+        "top4_layer_target": {
+          "overall_accuracy": 0.5174129353233831,
+          "overall_macro_f1": 0.23909649338175587,
+          "choice_macro_f1": 0.16250136418203645,
+          "noul_macro_f1": 0.4290322580645161,
+          "score_macro_f1": 0.12575585789871505,
+          "downstream_validation_loss": 1.396824471393035,
+          "pretraining_train_loss": 0.0023549012932926414,
+          "pretraining_validation_loss": 0.002090975729515776,
+          "effective_rank": 72.69299289991311,
+          "mean_dimension_std": 0.03242760896682739,
+          "pretraining_peak_vram_mb": 2155.97314453125,
+          "downstream_peak_vram_mb": 1833.84423828125,
+          "total_peak_vram_mb": 2155.97314453125,
+          "pretraining_runtime_sec": 6.313022284999988,
+          "downstream_runtime_sec": 16.691268274999857,
+          "total_runtime_sec": 24.138818979000007,
+          "task_counts": {
+            "choice": 133,
+            "noul": 177,
+            "score": 92
+          }
+        }
+      },
+      "paired_deltas": {
+        "delta_total_accuracy": -0.0024875621890547706,
+        "delta_macro_f1_mean_of_tasks": -0.0008423234613711139,
+        "per_task_deltas": {
+          "choice": {
+            "accuracy": 0.0,
+            "macro_f1": 0.0
+          },
+          "noul": {
+            "accuracy": 0.0,
+            "macro_f1": 0.0
+          },
+          "score": {
+            "accuracy": -0.010869565217391297,
+            "macro_f1": -0.0025269703841132307
+          }
+        }
+      }
+    },
+    {
+      "seed": 2026,
+      "path": "/tmp/atdl_remaining_work/confirmation_seed2026",
+      "config": {
+        "improvement": "data2vec-inspired average of individually layer-normalized top-four target hidden states",
+        "control": "original normalized pooled final-layer EMA target",
+        "seed": 2026,
+        "pretraining_train_state_groups": 800,
+        "pretraining_validation_state_groups": 128,
+        "downstream_train_examples": 850,
+        "downstream_validation_examples": 405,
+        "max_sequence_length": 128,
+        "pretraining_epochs": 1,
+        "downstream_epochs": 3,
+        "pretraining_encoder_lr": 3e-06,
+        "predictor_lr": 1e-05,
+        "downstream_lr": 3e-05,
+        "ema_momentum": 0.996,
+        "official_test_used": false,
+        "source_encoder": "/home/mml_project/Desktop/ATDL Project/JEPA/experiments/phase2_seed123_2026/backups/pretrained_encoders/jepa"
+      },
+      "setup": {
+        "seed": 2026,
+        "device": "NVIDIA RTX 4000 Ada Generation",
+        "encoder_initialization": "/home/mml_project/Desktop/ATDL Project/JEPA/experiments/phase2_seed123_2026/backups/pretrained_encoders/jepa",
+        "pretraining_train_states": 800,
+        "pretraining_state_groups": 800,
+        "pretraining_validation_states": 128,
+        "downstream_train_examples": 850,
+        "downstream_train_state_groups": 358,
+        "downstream_validation_examples": 405,
+        "downstream_validation_state_groups": 182,
+        "task_counts_train": {
+          "choice": 294,
+          "noul": 375,
+          "score": 181
+        },
+        "task_counts_validation": {
+          "choice": 197,
+          "noul": 145,
+          "score": 63
+        },
+        "official_test_used": false,
+        "pretraining_epochs": 1,
+        "downstream_epochs": 3,
+        "top_k_teacher_layers": 4,
+        "max_sequence_length": 128,
+        "downstream_train_state_group_sha256": "5f7e97299a4fa90c671127273ae29db26c8accc382721b921488ed6a4d0306f3",
+        "downstream_validation_state_group_sha256": "f8b9aba84b5cdbb6eb4d85bdfe0c56a0e1c9d431ca0daf10b11199d2f27ce573",
+        "pretraining_train_state_group_sha256": "d3224d0cc336a9149adcbb92df7870ffa0844cc15d19cb8382c8cf71826649c3",
+        "pretraining_validation_state_group_sha256": "577dcb05a559471a0794da8ee4b71d254ee06dc16c800ef6e8f3fde20f4f34eb",
+        "overall_peak_vram_mb": 2153.15771484375
+      },
+      "metrics": {
+        "last_layer_control": {
+          "overall_accuracy": 0.48641975308641977,
+          "overall_macro_f1": 0.28627262379201823,
+          "choice_macro_f1": 0.11797093837535014,
+          "noul_macro_f1": 0.5486700622524052,
+          "score_macro_f1": 0.19217687074829934,
+          "downstream_validation_loss": 1.5423755798810794,
+          "pretraining_train_loss": 0.0023887877818197013,
+          "pretraining_validation_loss": 0.0022206015419214964,
+          "effective_rank": 71.37597946067956,
+          "mean_dimension_std": 0.0326974093914032,
+          "pretraining_peak_vram_mb": 1586.56591796875,
+          "downstream_peak_vram_mb": 1317.240234375,
+          "total_peak_vram_mb": 1586.56591796875,
+          "pretraining_runtime_sec": 7.313535851999859,
+          "downstream_runtime_sec": 16.801156359999823,
+          "total_runtime_sec": 25.81312575899983,
+          "task_counts": {
+            "choice": 197,
+            "noul": 145,
+            "score": 63
+          }
+        },
+        "top4_layer_target": {
+          "overall_accuracy": 0.4691358024691358,
+          "overall_macro_f1": 0.2638894971671341,
+          "choice_macro_f1": 0.09060915185971978,
+          "noul_macro_f1": 0.5486700622524052,
+          "score_macro_f1": 0.1523892773892774,
+          "downstream_validation_loss": 1.543045911082515,
+          "pretraining_train_loss": 0.0023552022967487573,
+          "pretraining_validation_loss": 0.002098650496918708,
+          "effective_rank": 71.35600131586288,
+          "mean_dimension_std": 0.03257592022418976,
+          "pretraining_peak_vram_mb": 2153.15771484375,
+          "downstream_peak_vram_mb": 1839.28173828125,
+          "total_peak_vram_mb": 2153.15771484375,
+          "pretraining_runtime_sec": 6.663007214999652,
+          "downstream_runtime_sec": 16.61193120100006,
+          "total_runtime_sec": 24.385890052000377,
+          "task_counts": {
+            "choice": 197,
+            "noul": 145,
+            "score": 63
+          }
+        }
+      },
+      "paired_deltas": {
+        "delta_total_accuracy": -0.017283950617283994,
+        "delta_macro_f1_mean_of_tasks": -0.02238312662488412,
+        "per_task_deltas": {
+          "choice": {
+            "accuracy": -0.02030456852791873,
+            "macro_f1": -0.027361786515630357
+          },
+          "noul": {
+            "accuracy": 0.0,
+            "macro_f1": 0.0
+          },
+          "score": {
+            "accuracy": -0.047619047619047616,
+            "macro_f1": -0.03978759335902193
+          }
+        }
+      }
+    }
+  ],
+  "combined_confirmation": {
+    "last_layer_control": {
+      "overall_accuracy": {
+        "mean": 0.5031601252994288,
+        "sample_sd": 0.023674461422811075,
+        "per_seed": [
+          0.5199004975124378,
+          0.48641975308641977
+        ]
+      },
+      "overall_macro_f1": {
+        "mean": 0.2631057203175726,
+        "sample_sd": 0.03276294909174938,
+        "per_seed": [
+          0.23993881684312698,
+          0.28627262379201823
+        ]
+      },
+      "choice_macro_f1": {
+        "mean": 0.1402361512786933,
+        "sample_sd": 0.03148776605703233,
+        "per_seed": [
+          0.16250136418203645,
+          0.11797093837535014
+        ]
+      },
+      "noul_macro_f1": {
+        "mean": 0.48885116015846064,
+        "sample_sd": 0.08459670262752472,
+        "per_seed": [
+          0.4290322580645161,
+          0.5486700622524052
+        ]
+      },
+      "score_macro_f1": {
+        "mean": 0.1602298495155638,
+        "sample_sd": 0.04517991070475582,
+        "per_seed": [
+          0.12828282828282828,
+          0.19217687074829934
+        ]
+      },
+      "downstream_validation_loss": {
+        "mean": 1.4689489839703904,
+        "sample_sd": 0.10384088777578523,
+        "per_seed": [
+          1.3955223880597014,
+          1.5423755798810794
+        ]
+      },
+      "pretraining_train_loss": {
+        "mean": 0.002369764836039394,
+        "sample_sd": 2.6902507918798486e-05,
+        "per_seed": [
+          0.002350741890259087,
+          0.0023887877818197013
+        ]
+      },
+      "pretraining_validation_loss": {
+        "mean": 0.0021878729021409526,
+        "sample_sd": 4.628528625566856e-05,
+        "per_seed": [
+          0.002155144262360409,
+          0.0022206015419214964
+        ]
+      },
+      "effective_rank": {
+        "mean": 72.08144215388191,
+        "sample_sd": 0.9976749084750226,
+        "per_seed": [
+          72.78690484708427,
+          71.37597946067956
+        ]
+      },
+      "mean_dimension_std": {
+        "mean": 0.03259251266717911,
+        "sample_sd": 0.00014834637004621927,
+        "per_seed": [
+          0.03248761594295502,
+          0.0326974093914032
+        ]
+      },
+      "pretraining_peak_vram_mb": {
+        "mean": 1586.56591796875,
+        "sample_sd": 0.0,
+        "per_seed": [
+          1586.56591796875,
+          1586.56591796875
+        ]
+      },
+      "downstream_peak_vram_mb": {
+        "mean": 1317.240234375,
+        "sample_sd": 0.0,
+        "per_seed": [
+          1317.240234375,
+          1317.240234375
+        ]
+      },
+      "total_peak_vram_mb": {
+        "mean": 1586.56591796875,
+        "sample_sd": 0.0,
+        "per_seed": [
+          1586.56591796875,
+          1586.56591796875
+        ]
+      },
+      "pretraining_runtime_sec": {
+        "mean": 7.155512181499944,
+        "sample_sd": 0.2234792179969572,
+        "per_seed": [
+          6.997488511000029,
+          7.313535851999859
+        ]
+      },
+      "downstream_runtime_sec": {
+        "mean": 16.815285237999888,
+        "sample_sd": 0.019981250888806795,
+        "per_seed": [
+          16.829414115999953,
+          16.801156359999823
+        ]
+      },
+      "total_runtime_sec": {
+        "mean": 25.66034669250007,
+        "sample_sd": 0.21606222789066304,
+        "per_seed": [
+          25.50756762600031,
+          25.81312575899983
+        ]
+      }
+    },
+    "top4_layer_target": {
+      "overall_accuracy": {
+        "mean": 0.4932743688962594,
+        "sample_sd": 0.034137088017482116,
+        "per_seed": [
+          0.5174129353233831,
+          0.4691358024691358
+        ]
+      },
+      "overall_macro_f1": {
+        "mean": 0.251492995274445,
+        "sample_sd": 0.017531301102624696,
+        "per_seed": [
+          0.23909649338175587,
+          0.2638894971671341
+        ]
+      },
+      "choice_macro_f1": {
+        "mean": 0.1265552580208781,
+        "sample_sd": 0.05083547084761319,
+        "per_seed": [
+          0.16250136418203645,
+          0.09060915185971978
+        ]
+      },
+      "noul_macro_f1": {
+        "mean": 0.48885116015846064,
+        "sample_sd": 0.08459670262752472,
+        "per_seed": [
+          0.4290322580645161,
+          0.5486700622524052
+        ]
+      },
+      "score_macro_f1": {
+        "mean": 0.13907256764399623,
+        "sample_sd": 0.01883267152796261,
+        "per_seed": [
+          0.12575585789871505,
+          0.1523892773892774
+        ]
+      },
+      "downstream_validation_loss": {
+        "mean": 1.469935191237775,
+        "sample_sd": 0.10339417155929116,
+        "per_seed": [
+          1.396824471393035,
+          1.543045911082515
+        ]
+      },
+      "pretraining_train_loss": {
+        "mean": 0.0023550517950206994,
+        "sample_sd": 2.1284158498013753e-07,
+        "per_seed": [
+          0.0023549012932926414,
+          0.0023552022967487573
+        ]
+      },
+      "pretraining_validation_loss": {
+        "mean": 0.002094813113217242,
+        "sample_sd": 5.426880074642719e-06,
+        "per_seed": [
+          0.002090975729515776,
+          0.002098650496918708
+        ]
+      },
+      "effective_rank": {
+        "mean": 72.024497107888,
+        "sample_sd": 0.9453958154712576,
+        "per_seed": [
+          72.69299289991311,
+          71.35600131586288
+        ]
+      },
+      "mean_dimension_std": {
+        "mean": 0.032501764595508575,
+        "sample_sd": 0.00010487189580723207,
+        "per_seed": [
+          0.03242760896682739,
+          0.03257592022418976
+        ]
+      },
+      "pretraining_peak_vram_mb": {
+        "mean": 2154.5654296875,
+        "sample_sd": 1.9908094239851724,
+        "per_seed": [
+          2155.97314453125,
+          2153.15771484375
+        ]
+      },
+      "downstream_peak_vram_mb": {
+        "mean": 1836.56298828125,
+        "sample_sd": 3.844893122701852,
+        "per_seed": [
+          1833.84423828125,
+          1839.28173828125
+        ]
+      },
+      "total_peak_vram_mb": {
+        "mean": 2154.5654296875,
+        "sample_sd": 1.9908094239851724,
+        "per_seed": [
+          2155.97314453125,
+          2153.15771484375
+        ]
+      },
+      "pretraining_runtime_sec": {
+        "mean": 6.48801474999982,
+        "sample_sd": 0.24747671731586157,
+        "per_seed": [
+          6.313022284999988,
+          6.663007214999652
+        ]
+      },
+      "downstream_runtime_sec": {
+        "mean": 16.65159973799996,
+        "sample_sd": 0.05609978302475425,
+        "per_seed": [
+          16.691268274999857,
+          16.61193120100006
+        ]
+      },
+      "total_runtime_sec": {
+        "mean": 24.262354515500192,
+        "sample_sd": 0.1747056311535983,
+        "per_seed": [
+          24.138818979000007,
+          24.385890052000377
+        ]
+      }
+    }
+  },
+  "paired_delta_summary": {
+    "overall_accuracy": {
+      "mean": -0.009885756403169382,
+      "sample_sd": 0.010462626594671046,
+      "per_seed": [
+        -0.0024875621890547706,
+        -0.017283950617283994
+      ]
+    },
+    "overall_macro_f1": {
+      "mean": -0.011612725043127617,
+      "sample_sd": 0.015231647989124682,
+      "per_seed": [
+        -0.0008423234613711139,
+        -0.02238312662488412
+      ]
+    },
+    "choice_macro_f1": {
+      "mean": -0.013680893257815178,
+      "sample_sd": 0.01934770479058086,
+      "per_seed": [
+        0.0,
+        -0.027361786515630357
+      ]
+    },
+    "noul_macro_f1": {
+      "mean": 0.0,
+      "sample_sd": 0.0,
+      "per_seed": [
+        0.0,
+        0.0
+      ]
+    },
+    "score_macro_f1": {
+      "mean": -0.021157281871567582,
+      "sample_sd": 0.026347239176793213,
+      "per_seed": [
+        -0.0025269703841132307,
+        -0.03978759335902193
+      ]
+    },
+    "downstream_validation_loss": {
+      "mean": 0.0009862072673845201,
+      "sample_sd": 0.00044671621649407917,
+      "per_seed": [
+        0.0013020833333334814,
+        0.0006703312014355589
+      ]
+    },
+    "pretraining_train_loss": {
+      "mean": -1.47130410186947e-05,
+      "sample_sd": 2.6689666333818348e-05,
+      "per_seed": [
+        4.159403033554554e-06,
+        -3.3585485070943954e-05
+      ]
+    },
+    "pretraining_validation_loss": {
+      "mean": -9.305978892371058e-05,
+      "sample_sd": 4.085840618102584e-05,
+      "per_seed": [
+        -6.416853284463286e-05,
+        -0.0001219510450027883
+      ]
+    },
+    "effective_rank": {
+      "mean": -0.05694504599392047,
+      "sample_sd": 0.052279093003765015,
+      "per_seed": [
+        -0.09391194717116491,
+        -0.019978144816676036
+      ]
+    },
+    "mean_dimension_std": {
+      "mean": -9.074807167053223e-05,
+      "sample_sd": 4.3474474238987196e-05,
+      "per_seed": [
+        -6.000697612762451e-05,
+        -0.00012148916721343994
+      ]
+    },
+    "pretraining_peak_vram_mb": {
+      "mean": 567.99951171875,
+      "sample_sd": 1.9908094239851724,
+      "per_seed": [
+        569.4072265625,
+        566.591796875
+      ]
+    },
+    "downstream_peak_vram_mb": {
+      "mean": 519.32275390625,
+      "sample_sd": 3.844893122701852,
+      "per_seed": [
+        516.60400390625,
+        522.04150390625
+      ]
+    },
+    "total_peak_vram_mb": {
+      "mean": 567.99951171875,
+      "sample_sd": 1.9908094239851724,
+      "per_seed": [
+        569.4072265625,
+        566.591796875
+      ]
+    },
+    "pretraining_runtime_sec": {
+      "mean": -0.6674974315001236,
+      "sample_sd": 0.023997499318904374,
+      "per_seed": [
+        -0.6844662260000405,
+        -0.6505286370002068
+      ]
+    },
+    "downstream_runtime_sec": {
+      "mean": -0.16368549999992865,
+      "sample_sd": 0.036118532135947456,
+      "per_seed": [
+        -0.13814584100009597,
+        -0.18922515899976133
+      ]
+    },
+    "total_runtime_sec": {
+      "mean": -1.3979921769998782,
+      "sample_sd": 0.041356596737064724,
+      "per_seed": [
+        -1.3687486470003023,
+        -1.4272357069994541
+      ]
+    },
+    "choice_accuracy": {
+      "mean": -0.010152284263959366,
+      "sample_sd": 0.01435749809515829,
+      "per_seed": [
+        0.0,
+        -0.02030456852791873
+      ]
+    },
+    "noul_accuracy": {
+      "mean": 0.0,
+      "sample_sd": 0.0,
+      "per_seed": [
+        0.0,
+        0.0
+      ]
+    },
+    "score_accuracy": {
+      "mean": -0.029244306418219457,
+      "sample_sd": 0.025985808211306874,
+      "per_seed": [
+        -0.010869565217391297,
+        -0.047619047619047616
+      ]
+    }
+  },
+  "preliminary_seed42": {
+    "setup": {
+      "seed": 42,
+      "device": "NVIDIA RTX 4000 Ada Generation",
+      "encoder_initialization": "/home/mml_project/Desktop/ATDL Project/JEPA/experiments/phase2_seed123_2026/backups/pretrained_encoders/jepa",
+      "pretraining_train_states": 800,
+      "pretraining_state_groups": 800,
+      "pretraining_validation_states": 128,
+      "downstream_train_examples": 852,
+      "downstream_train_state_groups": 361,
+      "downstream_validation_examples": 400,
+      "downstream_validation_state_groups": 184,
+      "task_counts_train": {
+        "score": 147,
+        "noul": 322,
+        "choice": 383
+      },
+      "task_counts_validation": {
+        "score": 78,
+        "noul": 175,
+        "choice": 147
+      },
+      "official_test_used": false,
+      "pretraining_epochs": 1,
+      "downstream_epochs": 3,
+      "top_k_teacher_layers": 4,
+      "max_sequence_length": 128,
+      "overall_peak_vram_mb": 2151.72802734375
+    },
+    "metrics": {
+      "last_layer_control": {
+        "overall_accuracy": 0.485,
+        "overall_macro_f1": 0.21322105420017853,
+        "choice_macro_f1": 0.12074865986250341,
+        "noul_macro_f1": 0.40878378378378377,
+        "score_macro_f1": 0.11013071895424836,
+        "downstream_validation_loss": 1.415029296875,
+        "pretraining_train_loss": 0.0023684384813532234,
+        "pretraining_validation_loss": 0.0021759582741651684,
+        "effective_rank": 70.42771893780498,
+        "mean_dimension_std": 0.03271566703915596,
+        "pretraining_peak_vram_mb": 1587.06591796875,
+        "downstream_peak_vram_mb": null,
+        "total_peak_vram_mb": null,
+        "pretraining_runtime_sec": 8.263208263999786,
+        "downstream_runtime_sec": 17.433743981000134,
+        "total_runtime_sec": 25.696955133999836,
+        "task_counts": {
+          "choice": 147,
+          "noul": 175,
+          "score": 78
+        }
+      },
+      "top4_layer_target": {
+        "overall_accuracy": 0.4875,
+        "overall_macro_f1": 0.21691787581917868,
+        "choice_macro_f1": 0.13183912471950393,
+        "noul_macro_f1": 0.40878378378378377,
+        "score_macro_f1": 0.11013071895424836,
+        "downstream_validation_loss": 1.4150683641433717,
+        "pretraining_train_loss": 0.0023081719921901824,
+        "pretraining_validation_loss": 0.0020534481736831367,
+        "effective_rank": 70.68159817499377,
+        "mean_dimension_std": 0.032513875514268875,
+        "pretraining_peak_vram_mb": 2151.72802734375,
+        "downstream_peak_vram_mb": null,
+        "total_peak_vram_mb": null,
+        "pretraining_runtime_sec": 6.511672394000016,
+        "downstream_runtime_sec": 17.107891782000024,
+        "total_runtime_sec": 23.619566631999987,
+        "task_counts": {
+          "choice": 147,
+          "noul": 175,
+          "score": 78
+        }
+      }
+    },
+    "paired_deltas": {
+      "delta_total_accuracy": 0.0025000000000000022,
+      "delta_macro_f1_mean_of_tasks": 0.0036968216190001457,
+      "per_task_deltas": {
+        "choice": {
+          "accuracy": 0.006802721088435382,
+          "macro_f1": 0.01109046485700052
+        },
+        "noul": {
+          "accuracy": 0.0,
+          "macro_f1": 0.0
+        },
+        "score": {
+          "accuracy": 0.0,
+          "macro_f1": 0.0
+        }
+      }
+    },
+    "memory_note": "The original pilot recorded pretraining peak GPU memory but not downstream-stage peak memory; it is not comparable to the corrected confirmation measurements."
+  }
+}

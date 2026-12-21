@@ -1,0 +1,1168 @@
+======================================================================
+STARTING COMPREHENSIVE LABEL-EFFICIENCY EXPERIMENT SUITE
+Models: ['supervised', 'jepa', 'mlm']
+Fractions: ['10%', '25%', '50%', '100%']
+Seeds: [123, 2026]
+Epochs per run: 3 (Early Stopping Patience: 2)
+======================================================================
+
+############################################################
+RUN [1/24]: Model=SUPERVISED | Fraction=10% | Seed=123
+############################################################
+============================================================
+DOWNSTREAM TRAINING: Model=SUPERVISED | Frac=10% | Seed=123
+============================================================
+Active training instances: 21,359 (Validation: 26,607)
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 4924.11it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.4226 | Val Loss: 1.4042 | Val Acc: 52.74% | Score MAE: 1.139
+Epoch 2/3 | Train Loss: 1.3241 | Val Loss: 1.3499 | Val Acc: 53.24% | Score MAE: 1.161
+Epoch 3/3 | Train Loss: 1.2850 | Val Loss: 1.3355 | Val Acc: 53.73% | Score MAE: 1.132
+Finished SUPERVISED frac=10% in 227.9s | Best Val Acc: 53.73%
+Saved run metrics to /tmp/atdl_phase2_remaining/robustness/seed123_2026/runs/supervised_frac10_seed123/metrics/supervised_frac10_seed123_train_metrics.json
+============================================================
+OFFICIAL TEST SPLIT EVALUATION: supervised_frac10_seed123_best.pt
+============================================================
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 4399.22it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Overall Test Accuracy: 52.39% | Overall Macro-F1: 38.01%
+  - NOUL: Acc=74.78%, Macro-F1=68.57% (Count: 16,175)
+  - CHOICE: Acc=39.62%, Macro-F1=13.62% (Count: 18,554)
+  - SCORE: Acc=39.10%, Macro-F1=31.85% (Count: 9,433)
+  - SCORE MAE: 1.142
+  - Evaluation Throughput: 1298.6 samples/s (34.01s)
+
+############################################################
+RUN [2/24]: Model=JEPA | Fraction=10% | Seed=123
+############################################################
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=10% | Seed=123
+============================================================
+Active training instances: 21,359 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /tmp/jepa_phase1_full_run_20261030_1227/checkpoints/reusable_encoder
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 4928.56it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.4182 | Val Loss: 1.3955 | Val Acc: 52.76% | Score MAE: 1.174
+Epoch 2/3 | Train Loss: 1.3127 | Val Loss: 1.3295 | Val Acc: 54.57% | Score MAE: 1.164
+Epoch 3/3 | Train Loss: 1.2613 | Val Loss: 1.3145 | Val Acc: 55.86% | Score MAE: 1.074
+Finished JEPA frac=10% in 228.2s | Best Val Acc: 55.86%
+Saved run metrics to /tmp/atdl_phase2_remaining/robustness/seed123_2026/runs/jepa_frac10_seed123/metrics/jepa_frac10_seed123_train_metrics.json
+============================================================
+OFFICIAL TEST SPLIT EVALUATION: jepa_frac10_seed123_best.pt
+============================================================
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 3879.66it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Overall Test Accuracy: 54.88% | Overall Macro-F1: 42.36%
+  - NOUL: Acc=76.34%, Macro-F1=72.37% (Count: 16,175)
+  - CHOICE: Acc=43.14%, Macro-F1=20.64% (Count: 18,554)
+  - SCORE: Acc=41.20%, Macro-F1=34.08% (Count: 9,433)
+  - SCORE MAE: 1.090
+  - Evaluation Throughput: 1284.3 samples/s (34.39s)
+
+############################################################
+RUN [3/24]: Model=MLM | Fraction=10% | Seed=123
+############################################################
+============================================================
+DOWNSTREAM TRAINING: Model=MLM | Frac=10% | Seed=123
+============================================================
+Active training instances: 21,359 (Validation: 26,607)
+Loading MLM pretrained encoder from: /tmp/mlm_full_run_20261030_134221/checkpoints/reusable_encoder
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 4225.32it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.4187 | Val Loss: 1.3978 | Val Acc: 52.91% | Score MAE: 1.115
+Epoch 2/3 | Train Loss: 1.3194 | Val Loss: 1.3426 | Val Acc: 54.03% | Score MAE: 1.156
+Epoch 3/3 | Train Loss: 1.2775 | Val Loss: 1.3278 | Val Acc: 55.06% | Score MAE: 1.128
+Finished MLM frac=10% in 228.1s | Best Val Acc: 55.06%
+Saved run metrics to /tmp/atdl_phase2_remaining/robustness/seed123_2026/runs/mlm_frac10_seed123/metrics/mlm_frac10_seed123_train_metrics.json
+============================================================
+OFFICIAL TEST SPLIT EVALUATION: mlm_frac10_seed123_best.pt
+============================================================
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 4306.31it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Overall Test Accuracy: 53.91% | Overall Macro-F1: 40.01%
+  - NOUL: Acc=74.47%, Macro-F1=67.84% (Count: 16,175)
+  - CHOICE: Acc=43.00%, Macro-F1=19.92% (Count: 18,554)
+  - SCORE: Acc=40.10%, Macro-F1=32.25% (Count: 9,433)
+  - SCORE MAE: 1.135
+  - Evaluation Throughput: 1304.8 samples/s (33.85s)
+
+############################################################
+RUN [4/24]: Model=SUPERVISED | Fraction=25% | Seed=123
+############################################################
+============================================================
+DOWNSTREAM TRAINING: Model=SUPERVISED | Frac=25% | Seed=123
+============================================================
+Active training instances: 53,601 (Validation: 26,607)
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 4224.04it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.3506 | Val Loss: 1.2683 | Val Acc: 54.84% | Score MAE: 1.074
+Epoch 2/3 | Train Loss: 1.1624 | Val Loss: 1.1557 | Val Acc: 58.90% | Score MAE: 0.873
+Epoch 3/3 | Train Loss: 1.0905 | Val Loss: 1.1339 | Val Acc: 59.35% | Score MAE: 0.866
+Finished SUPERVISED frac=25% in 484.1s | Best Val Acc: 59.35%
+Saved run metrics to /tmp/atdl_phase2_remaining/robustness/seed123_2026/runs/supervised_frac25_seed123/metrics/supervised_frac25_seed123_train_metrics.json
+============================================================
+OFFICIAL TEST SPLIT EVALUATION: supervised_frac25_seed123_best.pt
+============================================================
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 3874.29it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Overall Test Accuracy: 58.94% | Overall Macro-F1: 49.99%
+  - NOUL: Acc=82.37%, Macro-F1=80.16% (Count: 16,175)
+  - CHOICE: Acc=43.57%, Macro-F1=28.46% (Count: 18,554)
+  - SCORE: Acc=49.01%, Macro-F1=41.37% (Count: 9,433)
+  - SCORE MAE: 0.879
+  - Evaluation Throughput: 1287.7 samples/s (34.30s)
+
+############################################################
+RUN [5/24]: Model=JEPA | Fraction=25% | Seed=123
+############################################################
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=25% | Seed=123
+============================================================
+Active training instances: 53,601 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /tmp/jepa_phase1_full_run_20261030_1227/checkpoints/reusable_encoder
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 3986.53it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.3426 | Val Loss: 1.2515 | Val Acc: 56.55% | Score MAE: 1.002
+Epoch 2/3 | Train Loss: 1.1587 | Val Loss: 1.1565 | Val Acc: 58.69% | Score MAE: 0.902
+Epoch 3/3 | Train Loss: 1.0947 | Val Loss: 1.1402 | Val Acc: 58.84% | Score MAE: 0.903
+Finished JEPA frac=25% in 484.1s | Best Val Acc: 58.84%
+Saved run metrics to /tmp/atdl_phase2_remaining/robustness/seed123_2026/runs/jepa_frac25_seed123/metrics/jepa_frac25_seed123_train_metrics.json
+============================================================
+OFFICIAL TEST SPLIT EVALUATION: jepa_frac25_seed123_best.pt
+============================================================
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 4343.01it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Overall Test Accuracy: 58.41% | Overall Macro-F1: 47.30%
+  - NOUL: Acc=80.47%, Macro-F1=77.40% (Count: 16,175)
+  - CHOICE: Acc=45.10%, Macro-F1=25.35% (Count: 18,554)
+  - SCORE: Acc=46.79%, Macro-F1=39.14% (Count: 9,433)
+  - SCORE MAE: 0.923
+  - Evaluation Throughput: 1313.9 samples/s (33.61s)
+
+############################################################
+RUN [6/24]: Model=MLM | Fraction=25% | Seed=123
+############################################################
+============================================================
+DOWNSTREAM TRAINING: Model=MLM | Frac=25% | Seed=123
+============================================================
+Active training instances: 53,601 (Validation: 26,607)
+Loading MLM pretrained encoder from: /tmp/mlm_full_run_20261030_134221/checkpoints/reusable_encoder
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 4114.16it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.3454 | Val Loss: 1.2550 | Val Acc: 57.80% | Score MAE: 1.024
+Epoch 2/3 | Train Loss: 1.1400 | Val Loss: 1.1294 | Val Acc: 64.11% | Score MAE: 0.856
+Epoch 3/3 | Train Loss: 1.0592 | Val Loss: 1.1072 | Val Acc: 64.55% | Score MAE: 0.829
+Finished MLM frac=25% in 484.3s | Best Val Acc: 64.55%
+Saved run metrics to /tmp/atdl_phase2_remaining/robustness/seed123_2026/runs/mlm_frac25_seed123/metrics/mlm_frac25_seed123_train_metrics.json
+============================================================
+OFFICIAL TEST SPLIT EVALUATION: mlm_frac25_seed123_best.pt
+============================================================
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 3938.17it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Overall Test Accuracy: 63.98% | Overall Macro-F1: 53.24%
+  - NOUL: Acc=82.26%, Macro-F1=79.44% (Count: 16,175)
+  - CHOICE: Acc=55.21%, Macro-F1=37.84% (Count: 18,554)
+  - SCORE: Acc=49.88%, Macro-F1=42.43% (Count: 9,433)
+  - SCORE MAE: 0.855
+  - Evaluation Throughput: 1284.2 samples/s (34.39s)
+
+############################################################
+RUN [7/24]: Model=SUPERVISED | Fraction=50% | Seed=123
+############################################################
+============================================================
+DOWNSTREAM TRAINING: Model=SUPERVISED | Frac=50% | Seed=123
+============================================================
+Active training instances: 105,991 (Validation: 26,607)
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 3912.20it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.2461 | Val Loss: 1.1093 | Val Acc: 59.45% | Score MAE: 0.844
+Epoch 2/3 | Train Loss: 1.0118 | Val Loss: 0.9946 | Val Acc: 63.23% | Score MAE: 0.763
+Epoch 3/3 | Train Loss: 0.9263 | Val Loss: 0.9700 | Val Acc: 64.46% | Score MAE: 0.745
+Finished SUPERVISED frac=50% in 899.8s | Best Val Acc: 64.46%
+Saved run metrics to /tmp/atdl_phase2_remaining/robustness/seed123_2026/runs/supervised_frac50_seed123/metrics/supervised_frac50_seed123_train_metrics.json
+============================================================
+OFFICIAL TEST SPLIT EVALUATION: supervised_frac50_seed123_best.pt
+============================================================
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 4680.10it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Overall Test Accuracy: 63.92% | Overall Macro-F1: 55.37%
+  - NOUL: Acc=83.36%, Macro-F1=80.70% (Count: 16,175)
+  - CHOICE: Acc=52.39%, Macro-F1=38.25% (Count: 18,554)
+  - SCORE: Acc=53.26%, Macro-F1=47.17% (Count: 9,433)
+  - SCORE MAE: 0.799
+  - Evaluation Throughput: 1287.8 samples/s (34.29s)
+
+############################################################
+RUN [8/24]: Model=JEPA | Fraction=50% | Seed=123
+############################################################
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=50% | Seed=123
+============================================================
+Active training instances: 105,991 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /tmp/jepa_phase1_full_run_20261030_1227/checkpoints/reusable_encoder
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 3397.24it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.2458 | Val Loss: 1.1120 | Val Acc: 59.06% | Score MAE: 0.910
+Epoch 2/3 | Train Loss: 1.0141 | Val Loss: 0.9959 | Val Acc: 62.02% | Score MAE: 0.803
+Epoch 3/3 | Train Loss: 0.9327 | Val Loss: 0.9734 | Val Acc: 63.05% | Score MAE: 0.817
+Finished JEPA frac=50% in 899.7s | Best Val Acc: 63.05%
+Saved run metrics to /tmp/atdl_phase2_remaining/robustness/seed123_2026/runs/jepa_frac50_seed123/metrics/jepa_frac50_seed123_train_metrics.json
+============================================================
+OFFICIAL TEST SPLIT EVALUATION: jepa_frac50_seed123_best.pt
+============================================================
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 3517.41it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Overall Test Accuracy: 62.76% | Overall Macro-F1: 54.74%
+  - NOUL: Acc=83.21%, Macro-F1=80.76% (Count: 16,175)
+  - CHOICE: Acc=50.26%, Macro-F1=38.91% (Count: 18,554)
+  - SCORE: Acc=52.26%, Macro-F1=44.55% (Count: 9,433)
+  - SCORE MAE: 0.837
+  - Evaluation Throughput: 1286.8 samples/s (34.32s)
+
+############################################################
+RUN [9/24]: Model=MLM | Fraction=50% | Seed=123
+############################################################
+============================================================
+DOWNSTREAM TRAINING: Model=MLM | Frac=50% | Seed=123
+============================================================
+Active training instances: 105,991 (Validation: 26,607)
+Loading MLM pretrained encoder from: /tmp/mlm_full_run_20261030_134221/checkpoints/reusable_encoder
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 4823.20it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.2321 | Val Loss: 1.0784 | Val Acc: 64.54% | Score MAE: 0.875
+Epoch 2/3 | Train Loss: 0.9768 | Val Loss: 0.9597 | Val Acc: 66.79% | Score MAE: 0.777
+Epoch 3/3 | Train Loss: 0.8909 | Val Loss: 0.9344 | Val Acc: 67.72% | Score MAE: 0.759
+Finished MLM frac=50% in 900.5s | Best Val Acc: 67.72%
+Saved run metrics to /tmp/atdl_phase2_remaining/robustness/seed123_2026/runs/mlm_frac50_seed123/metrics/mlm_frac50_seed123_train_metrics.json
+============================================================
+OFFICIAL TEST SPLIT EVALUATION: mlm_frac50_seed123_best.pt
+============================================================
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 3827.97it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Overall Test Accuracy: 67.00% | Overall Macro-F1: 62.46%
+  - NOUL: Acc=84.36%, Macro-F1=81.80% (Count: 16,175)
+  - CHOICE: Acc=58.90%, Macro-F1=59.09% (Count: 18,554)
+  - SCORE: Acc=53.16%, Macro-F1=46.48% (Count: 9,433)
+  - SCORE MAE: 0.804
+  - Evaluation Throughput: 1291.0 samples/s (34.21s)
+
+############################################################
+RUN [10/24]: Model=SUPERVISED | Fraction=100% | Seed=123
+############################################################
+============================================================
+DOWNSTREAM TRAINING: Model=SUPERVISED | Frac=100% | Seed=123
+============================================================
+Active training instances: 213,140 (Validation: 26,607)
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 3100.81it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.1178 | Val Loss: 0.9433 | Val Acc: 63.95% | Score MAE: 0.819
+Epoch 2/3 | Train Loss: 0.8373 | Val Loss: 0.8163 | Val Acc: 67.94% | Score MAE: 0.733
+Epoch 3/3 | Train Loss: 0.7440 | Val Loss: 0.7897 | Val Acc: 69.06% | Score MAE: 0.725
+Finished SUPERVISED frac=100% in 1751.6s | Best Val Acc: 69.06%
+Saved run metrics to /tmp/atdl_phase2_remaining/robustness/seed123_2026/runs/supervised_frac100_seed123/metrics/supervised_frac100_seed123_train_metrics.json
+============================================================
+OFFICIAL TEST SPLIT EVALUATION: supervised_frac100_seed123_best.pt
+============================================================
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 3935.91it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Overall Test Accuracy: 69.10% | Overall Macro-F1: 62.92%
+  - NOUL: Acc=84.98%, Macro-F1=82.82% (Count: 16,175)
+  - CHOICE: Acc=61.77%, Macro-F1=56.71% (Count: 18,554)
+  - SCORE: Acc=56.30%, Macro-F1=49.23% (Count: 9,433)
+  - SCORE MAE: 0.763
+  - Evaluation Throughput: 1305.6 samples/s (33.83s)
+
+############################################################
+RUN [11/24]: Model=JEPA | Fraction=100% | Seed=123
+############################################################
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=100% | Seed=123
+============================================================
+Active training instances: 213,140 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /tmp/jepa_phase1_full_run_20261030_1227/checkpoints/reusable_encoder
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 4445.94it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.1175 | Val Loss: 0.9486 | Val Acc: 62.31% | Score MAE: 0.794
+Epoch 2/3 | Train Loss: 0.8413 | Val Loss: 0.8172 | Val Acc: 67.50% | Score MAE: 0.744
+Epoch 3/3 | Train Loss: 0.7440 | Val Loss: 0.7926 | Val Acc: 68.35% | Score MAE: 0.734
+Finished JEPA frac=100% in 1751.1s | Best Val Acc: 68.35%
+Saved run metrics to /tmp/atdl_phase2_remaining/robustness/seed123_2026/runs/jepa_frac100_seed123/metrics/jepa_frac100_seed123_train_metrics.json
+============================================================
+OFFICIAL TEST SPLIT EVALUATION: jepa_frac100_seed123_best.pt
+============================================================
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 3827.83it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Overall Test Accuracy: 68.30% | Overall Macro-F1: 63.09%
+  - NOUL: Acc=84.38%, Macro-F1=82.55% (Count: 16,175)
+  - CHOICE: Acc=60.98%, Macro-F1=59.57% (Count: 18,554)
+  - SCORE: Acc=55.10%, Macro-F1=47.16% (Count: 9,433)
+  - SCORE MAE: 0.784
+  - Evaluation Throughput: 1304.3 samples/s (33.86s)
+
+############################################################
+RUN [12/24]: Model=MLM | Fraction=100% | Seed=123
+############################################################
+============================================================
+DOWNSTREAM TRAINING: Model=MLM | Frac=100% | Seed=123
+============================================================
+Active training instances: 213,140 (Validation: 26,607)
+Loading MLM pretrained encoder from: /tmp/mlm_full_run_20261030_134221/checkpoints/reusable_encoder
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 3336.36it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.0938 | Val Loss: 0.9066 | Val Acc: 66.83% | Score MAE: 0.838
+Epoch 2/3 | Train Loss: 0.7992 | Val Loss: 0.7779 | Val Acc: 70.49% | Score MAE: 0.713
+Epoch 3/3 | Train Loss: 0.7074 | Val Loss: 0.7598 | Val Acc: 70.86% | Score MAE: 0.713
+Finished MLM frac=100% in 1751.3s | Best Val Acc: 70.86%
+Saved run metrics to /tmp/atdl_phase2_remaining/robustness/seed123_2026/runs/mlm_frac100_seed123/metrics/mlm_frac100_seed123_train_metrics.json
+============================================================
+OFFICIAL TEST SPLIT EVALUATION: mlm_frac100_seed123_best.pt
+============================================================
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 3850.03it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Overall Test Accuracy: 70.04% | Overall Macro-F1: 65.74%
+  - NOUL: Acc=85.84%, Macro-F1=84.10% (Count: 16,175)
+  - CHOICE: Acc=63.17%, Macro-F1=62.37% (Count: 18,554)
+  - SCORE: Acc=56.44%, Macro-F1=50.76% (Count: 9,433)
+  - SCORE MAE: 0.751
+  - Evaluation Throughput: 1303.0 samples/s (33.89s)
+
+############################################################
+RUN [13/24]: Model=SUPERVISED | Fraction=10% | Seed=2026
+############################################################
+============================================================
+DOWNSTREAM TRAINING: Model=SUPERVISED | Frac=10% | Seed=2026
+============================================================
+Active training instances: 21,356 (Validation: 26,607)
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 4289.18it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.4239 | Val Loss: 1.4076 | Val Acc: 52.21% | Score MAE: 1.176
+Epoch 2/3 | Train Loss: 1.3200 | Val Loss: 1.3387 | Val Acc: 54.06% | Score MAE: 1.078
+Could not reach the Hub ([Errno -3] Temporary failure in name resolution). Using cached commit hash for 'distilbert-base-uncased'.
+Epoch 3/3 | Train Loss: 1.2702 | Val Loss: 1.3248 | Val Acc: 54.81% | Score MAE: 1.031
+Finished SUPERVISED frac=10% in 228.4s | Best Val Acc: 54.81%
+Saved run metrics to /tmp/atdl_phase2_remaining/robustness/seed123_2026/runs/supervised_frac10_seed2026/metrics/supervised_frac10_seed2026_train_metrics.json
+============================================================
+OFFICIAL TEST SPLIT EVALUATION: supervised_frac10_seed2026_best.pt
+============================================================
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 4707.57it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Overall Test Accuracy: 53.63% | Overall Macro-F1: 39.74%
+  - NOUL: Acc=78.02%, Macro-F1=75.46% (Count: 16,175)
+  - CHOICE: Acc=39.19%, Macro-F1=12.42% (Count: 18,554)
+  - SCORE: Acc=40.22%, Macro-F1=31.36% (Count: 9,433)
+  - SCORE MAE: 1.069
+  - Evaluation Throughput: 1306.3 samples/s (33.81s)
+
+############################################################
+RUN [14/24]: Model=JEPA | Fraction=10% | Seed=2026
+############################################################
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=10% | Seed=2026
+============================================================
+Active training instances: 21,356 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /tmp/jepa_phase1_full_run_20261030_1227/checkpoints/reusable_encoder
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 4439.73it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.4195 | Val Loss: 1.3976 | Val Acc: 53.92% | Score MAE: 1.140
+Epoch 2/3 | Train Loss: 1.3098 | Val Loss: 1.3339 | Val Acc: 55.49% | Score MAE: 1.100
+Epoch 3/3 | Train Loss: 1.2676 | Val Loss: 1.3202 | Val Acc: 55.49% | Score MAE: 1.094
+Finished JEPA frac=10% in 228.4s | Best Val Acc: 55.49%
+Saved run metrics to /tmp/atdl_phase2_remaining/robustness/seed123_2026/runs/jepa_frac10_seed2026/metrics/jepa_frac10_seed2026_train_metrics.json
+============================================================
+OFFICIAL TEST SPLIT EVALUATION: jepa_frac10_seed2026_best.pt
+============================================================
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 3892.05it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Overall Test Accuracy: 54.58% | Overall Macro-F1: 41.33%
+  - NOUL: Acc=75.93%, Macro-F1=72.35% (Count: 16,175)
+  - CHOICE: Acc=43.16%, Macro-F1=20.42% (Count: 18,554)
+  - SCORE: Acc=40.43%, Macro-F1=31.24% (Count: 9,433)
+  - SCORE MAE: 1.112
+  - Evaluation Throughput: 1304.6 samples/s (33.85s)
+
+############################################################
+RUN [15/24]: Model=MLM | Fraction=10% | Seed=2026
+############################################################
+============================================================
+DOWNSTREAM TRAINING: Model=MLM | Frac=10% | Seed=2026
+============================================================
+Active training instances: 21,356 (Validation: 26,607)
+Loading MLM pretrained encoder from: /tmp/mlm_full_run_20261030_134221/checkpoints/reusable_encoder
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 3887.57it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.4227 | Val Loss: 1.4074 | Val Acc: 52.55% | Score MAE: 1.166
+Epoch 2/3 | Train Loss: 1.3169 | Val Loss: 1.3361 | Val Acc: 55.34% | Score MAE: 1.098
+Epoch 3/3 | Train Loss: 1.2638 | Val Loss: 1.3198 | Val Acc: 55.70% | Score MAE: 1.039
+Finished MLM frac=10% in 228.4s | Best Val Acc: 55.70%
+Saved run metrics to /tmp/atdl_phase2_remaining/robustness/seed123_2026/runs/mlm_frac10_seed2026/metrics/mlm_frac10_seed2026_train_metrics.json
+============================================================
+OFFICIAL TEST SPLIT EVALUATION: mlm_frac10_seed2026_best.pt
+============================================================
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 3920.68it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Overall Test Accuracy: 54.35% | Overall Macro-F1: 40.23%
+  - NOUL: Acc=78.47%, Macro-F1=75.00% (Count: 16,175)
+  - CHOICE: Acc=40.17%, Macro-F1=14.14% (Count: 18,554)
+  - SCORE: Acc=40.88%, Macro-F1=31.56% (Count: 9,433)
+  - SCORE MAE: 1.060
+  - Evaluation Throughput: 1302.7 samples/s (33.90s)
+
+############################################################
+RUN [16/24]: Model=SUPERVISED | Fraction=25% | Seed=2026
+############################################################
+============================================================
+DOWNSTREAM TRAINING: Model=SUPERVISED | Frac=25% | Seed=2026
+============================================================
+Active training instances: 53,401 (Validation: 26,607)
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 4074.71it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.3418 | Val Loss: 1.2586 | Val Acc: 56.11% | Score MAE: 1.087
+Epoch 2/3 | Train Loss: 1.1615 | Val Loss: 1.1579 | Val Acc: 59.19% | Score MAE: 0.836
+Epoch 3/3 | Train Loss: 1.0879 | Val Loss: 1.1333 | Val Acc: 60.19% | Score MAE: 0.852
+Finished SUPERVISED frac=25% in 483.1s | Best Val Acc: 60.19%
+Saved run metrics to /tmp/atdl_phase2_remaining/robustness/seed123_2026/runs/supervised_frac25_seed2026/metrics/supervised_frac25_seed2026_train_metrics.json
+============================================================
+OFFICIAL TEST SPLIT EVALUATION: supervised_frac25_seed2026_best.pt
+============================================================
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 3630.65it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Overall Test Accuracy: 59.11% | Overall Macro-F1: 48.61%
+  - NOUL: Acc=82.17%, Macro-F1=79.63% (Count: 16,175)
+  - CHOICE: Acc=44.16%, Macro-F1=23.10% (Count: 18,554)
+  - SCORE: Acc=48.98%, Macro-F1=43.10% (Count: 9,433)
+  - SCORE MAE: 0.896
+  - Evaluation Throughput: 1305.1 samples/s (33.84s)
+
+############################################################
+RUN [17/24]: Model=JEPA | Fraction=25% | Seed=2026
+############################################################
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=25% | Seed=2026
+============================================================
+Active training instances: 53,401 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /tmp/jepa_phase1_full_run_20261030_1227/checkpoints/reusable_encoder
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 3866.43it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.3328 | Val Loss: 1.2467 | Val Acc: 57.92% | Score MAE: 0.993
+Epoch 2/3 | Train Loss: 1.1507 | Val Loss: 1.1543 | Val Acc: 58.77% | Score MAE: 0.880
+Epoch 3/3 | Train Loss: 1.0869 | Val Loss: 1.1370 | Val Acc: 59.05% | Score MAE: 0.891
+Finished JEPA frac=25% in 482.9s | Best Val Acc: 59.05%
+Saved run metrics to /tmp/atdl_phase2_remaining/robustness/seed123_2026/runs/jepa_frac25_seed2026/metrics/jepa_frac25_seed2026_train_metrics.json
+============================================================
+OFFICIAL TEST SPLIT EVALUATION: jepa_frac25_seed2026_best.pt
+============================================================
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 3761.67it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Overall Test Accuracy: 58.74% | Overall Macro-F1: 47.07%
+  - NOUL: Acc=80.51%, Macro-F1=77.42% (Count: 16,175)
+  - CHOICE: Acc=45.31%, Macro-F1=22.98% (Count: 18,554)
+  - SCORE: Acc=47.83%, Macro-F1=40.81% (Count: 9,433)
+  - SCORE MAE: 0.927
+  - Evaluation Throughput: 1302.8 samples/s (33.90s)
+
+############################################################
+RUN [18/24]: Model=MLM | Fraction=25% | Seed=2026
+############################################################
+============================================================
+DOWNSTREAM TRAINING: Model=MLM | Frac=25% | Seed=2026
+============================================================
+Active training instances: 53,401 (Validation: 26,607)
+Loading MLM pretrained encoder from: /tmp/mlm_full_run_20261030_134221/checkpoints/reusable_encoder
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 3773.28it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.3414 | Val Loss: 1.2595 | Val Acc: 57.00% | Score MAE: 1.023
+Epoch 2/3 | Train Loss: 1.1591 | Val Loss: 1.1553 | Val Acc: 60.05% | Score MAE: 0.828
+Epoch 3/3 | Train Loss: 1.0843 | Val Loss: 1.1342 | Val Acc: 60.96% | Score MAE: 0.884
+Finished MLM frac=25% in 483.2s | Best Val Acc: 60.96%
+Saved run metrics to /tmp/atdl_phase2_remaining/robustness/seed123_2026/runs/mlm_frac25_seed2026/metrics/mlm_frac25_seed2026_train_metrics.json
+============================================================
+OFFICIAL TEST SPLIT EVALUATION: mlm_frac25_seed2026_best.pt
+============================================================
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 3528.36it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Overall Test Accuracy: 60.16% | Overall Macro-F1: 48.70%
+  - NOUL: Acc=82.22%, Macro-F1=79.50% (Count: 16,175)
+  - CHOICE: Acc=46.73%, Macro-F1=25.58% (Count: 18,554)
+  - SCORE: Acc=48.72%, Macro-F1=41.01% (Count: 9,433)
+  - SCORE MAE: 0.915
+  - Evaluation Throughput: 1302.5 samples/s (33.91s)
+
+############################################################
+RUN [19/24]: Model=SUPERVISED | Fraction=50% | Seed=2026
+############################################################
+============================================================
+DOWNSTREAM TRAINING: Model=SUPERVISED | Frac=50% | Seed=2026
+============================================================
+Active training instances: 106,984 (Validation: 26,607)
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 4047.89it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.2352 | Val Loss: 1.1038 | Val Acc: 58.63% | Score MAE: 0.929
+Epoch 2/3 | Train Loss: 0.9971 | Val Loss: 0.9878 | Val Acc: 63.69% | Score MAE: 0.694
+Epoch 3/3 | Train Loss: 0.9112 | Val Loss: 0.9627 | Val Acc: 65.20% | Score MAE: 0.778
+Finished SUPERVISED frac=50% in 908.5s | Best Val Acc: 65.20%
+Saved run metrics to /tmp/atdl_phase2_remaining/robustness/seed123_2026/runs/supervised_frac50_seed2026/metrics/supervised_frac50_seed2026_train_metrics.json
+============================================================
+OFFICIAL TEST SPLIT EVALUATION: supervised_frac50_seed2026_best.pt
+============================================================
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 4706.62it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Overall Test Accuracy: 64.84% | Overall Macro-F1: 53.84%
+  - NOUL: Acc=84.31%, Macro-F1=82.52% (Count: 16,175)
+  - CHOICE: Acc=53.55%, Macro-F1=32.59% (Count: 18,554)
+  - SCORE: Acc=53.65%, Macro-F1=46.42% (Count: 9,433)
+  - SCORE MAE: 0.803
+  - Evaluation Throughput: 1304.5 samples/s (33.85s)
+
+############################################################
+RUN [20/24]: Model=JEPA | Fraction=50% | Seed=2026
+############################################################
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=50% | Seed=2026
+============================================================
+Active training instances: 106,984 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /tmp/jepa_phase1_full_run_20261030_1227/checkpoints/reusable_encoder
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 3964.60it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.2332 | Val Loss: 1.1138 | Val Acc: 57.88% | Score MAE: 0.984
+Epoch 2/3 | Train Loss: 1.0167 | Val Loss: 1.0105 | Val Acc: 60.60% | Score MAE: 0.782
+Epoch 3/3 | Train Loss: 0.9414 | Val Loss: 0.9885 | Val Acc: 61.45% | Score MAE: 0.818
+Finished JEPA frac=50% in 908.5s | Best Val Acc: 61.45%
+Saved run metrics to /tmp/atdl_phase2_remaining/robustness/seed123_2026/runs/jepa_frac50_seed2026/metrics/jepa_frac50_seed2026_train_metrics.json
+============================================================
+OFFICIAL TEST SPLIT EVALUATION: jepa_frac50_seed2026_best.pt
+============================================================
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 4420.08it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Overall Test Accuracy: 61.19% | Overall Macro-F1: 52.82%
+  - NOUL: Acc=82.77%, Macro-F1=80.37% (Count: 16,175)
+  - CHOICE: Acc=48.07%, Macro-F1=36.30% (Count: 18,554)
+  - SCORE: Acc=49.99%, Macro-F1=41.78% (Count: 9,433)
+  - SCORE MAE: 0.859
+  - Evaluation Throughput: 1301.0 samples/s (33.95s)
+
+############################################################
+RUN [21/24]: Model=MLM | Fraction=50% | Seed=2026
+############################################################
+============================================================
+DOWNSTREAM TRAINING: Model=MLM | Frac=50% | Seed=2026
+============================================================
+Active training instances: 106,984 (Validation: 26,607)
+Loading MLM pretrained encoder from: /tmp/mlm_full_run_20261030_134221/checkpoints/reusable_encoder
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 3587.39it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.2312 | Val Loss: 1.0961 | Val Acc: 60.91% | Score MAE: 0.959
+Epoch 2/3 | Train Loss: 0.9804 | Val Loss: 0.9670 | Val Acc: 66.46% | Score MAE: 0.714
+Epoch 3/3 | Train Loss: 0.8922 | Val Loss: 0.9437 | Val Acc: 66.97% | Score MAE: 0.793
+Finished MLM frac=50% in 908.8s | Best Val Acc: 66.97%
+Saved run metrics to /tmp/atdl_phase2_remaining/robustness/seed123_2026/runs/mlm_frac50_seed2026/metrics/mlm_frac50_seed2026_train_metrics.json
+============================================================
+OFFICIAL TEST SPLIT EVALUATION: mlm_frac50_seed2026_best.pt
+============================================================
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 4952.77it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Overall Test Accuracy: 66.43% | Overall Macro-F1: 53.43%
+  - NOUL: Acc=84.38%, Macro-F1=82.45% (Count: 16,175)
+  - CHOICE: Acc=57.92%, Macro-F1=35.90% (Count: 18,554)
+  - SCORE: Acc=52.39%, Macro-F1=41.95% (Count: 9,433)
+  - SCORE MAE: 0.841
+  - Evaluation Throughput: 1305.8 samples/s (33.82s)
+
+############################################################
+RUN [22/24]: Model=SUPERVISED | Fraction=100% | Seed=2026
+############################################################
+============================================================
+DOWNSTREAM TRAINING: Model=SUPERVISED | Frac=100% | Seed=2026
+============================================================
+Active training instances: 213,140 (Validation: 26,607)
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 3099.73it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.1137 | Val Loss: 0.9275 | Val Acc: 66.29% | Score MAE: 0.757
+Epoch 2/3 | Train Loss: 0.8194 | Val Loss: 0.7967 | Val Acc: 70.17% | Score MAE: 0.717
+Epoch 3/3 | Train Loss: 0.7265 | Val Loss: 0.7746 | Val Acc: 70.07% | Score MAE: 0.741
+Finished SUPERVISED frac=100% in 1750.7s | Best Val Acc: 70.07%
+Saved run metrics to /tmp/atdl_phase2_remaining/robustness/seed123_2026/runs/supervised_frac100_seed2026/metrics/supervised_frac100_seed2026_train_metrics.json
+============================================================
+OFFICIAL TEST SPLIT EVALUATION: supervised_frac100_seed2026_best.pt
+============================================================
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 5186.73it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Overall Test Accuracy: 69.42% | Overall Macro-F1: 59.96%
+  - NOUL: Acc=85.35%, Macro-F1=83.66% (Count: 16,175)
+  - CHOICE: Acc=62.49%, Macro-F1=47.67% (Count: 18,554)
+  - SCORE: Acc=55.72%, Macro-F1=48.56% (Count: 9,433)
+  - SCORE MAE: 0.780
+  - Evaluation Throughput: 1304.2 samples/s (33.86s)
+
+############################################################
+RUN [23/24]: Model=JEPA | Fraction=100% | Seed=2026
+############################################################
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=100% | Seed=2026
+============================================================
+Active training instances: 213,140 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /tmp/jepa_phase1_full_run_20261030_1227/checkpoints/reusable_encoder
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 4872.34it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.1183 | Val Loss: 0.9520 | Val Acc: 62.47% | Score MAE: 0.744
+Epoch 2/3 | Train Loss: 0.8538 | Val Loss: 0.8403 | Val Acc: 65.41% | Score MAE: 0.732
+Epoch 3/3 | Train Loss: 0.7640 | Val Loss: 0.8109 | Val Acc: 67.07% | Score MAE: 0.757
+Finished JEPA frac=100% in 1751.0s | Best Val Acc: 67.07%
+Saved run metrics to /tmp/atdl_phase2_remaining/robustness/seed123_2026/runs/jepa_frac100_seed2026/metrics/jepa_frac100_seed2026_train_metrics.json
+============================================================
+OFFICIAL TEST SPLIT EVALUATION: jepa_frac100_seed2026_best.pt
+============================================================
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 5645.85it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Overall Test Accuracy: 67.44% | Overall Macro-F1: 62.68%
+  - NOUL: Acc=84.43%, Macro-F1=82.64% (Count: 16,175)
+  - CHOICE: Acc=58.56%, Macro-F1=56.73% (Count: 18,554)
+  - SCORE: Acc=55.79%, Macro-F1=48.65% (Count: 9,433)
+  - SCORE MAE: 0.759
+  - Evaluation Throughput: 1306.2 samples/s (33.81s)
+
+############################################################
+RUN [24/24]: Model=MLM | Fraction=100% | Seed=2026
+############################################################
+============================================================
+DOWNSTREAM TRAINING: Model=MLM | Frac=100% | Seed=2026
+============================================================
+Active training instances: 213,140 (Validation: 26,607)
+Loading MLM pretrained encoder from: /tmp/mlm_full_run_20261030_134221/checkpoints/reusable_encoder
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 4771.73it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.1022 | Val Loss: 0.9185 | Val Acc: 66.81% | Score MAE: 0.721
+Epoch 2/3 | Train Loss: 0.8071 | Val Loss: 0.7911 | Val Acc: 70.16% | Score MAE: 0.681
+Epoch 3/3 | Train Loss: 0.7134 | Val Loss: 0.7682 | Val Acc: 70.80% | Score MAE: 0.719
+Finished MLM frac=100% in 1751.6s | Best Val Acc: 70.80%
+Saved run metrics to /tmp/atdl_phase2_remaining/robustness/seed123_2026/runs/mlm_frac100_seed2026/metrics/mlm_frac100_seed2026_train_metrics.json
+============================================================
+OFFICIAL TEST SPLIT EVALUATION: mlm_frac100_seed2026_best.pt
+============================================================
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 3620.40it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+findfont: Failed to find font weight medium for DejaVu Sans, now using 400.
+findfont: Failed to find font weight medium for DejaVu Sans, now using 400.
+Overall Test Accuracy: 70.24% | Overall Macro-F1: 62.11%
+  - NOUL: Acc=86.00%, Macro-F1=84.42% (Count: 16,175)
+  - CHOICE: Acc=63.60%, Macro-F1=53.33% (Count: 18,554)
+  - SCORE: Acc=56.27%, Macro-F1=48.59% (Count: 9,433)
+  - SCORE MAE: 0.759
+  - Evaluation Throughput: 1305.0 samples/s (33.84s)
+
+======================================================================
+EXPERIMENT SUITE FINISHED IN 356.0 MINUTES
+======================================================================
+Saved CSV summary to /tmp/atdl_phase2_remaining/robustness/seed123_2026/metrics/label_efficiency_summary.csv
+Generated comparison plots in /tmp/atdl_phase2_remaining/robustness/seed123_2026/plots

@@ -1,0 +1,71 @@
+{
+  "checkpoint": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/checkpoints/jepa_best.pt",
+  "checkpoint_epoch": 20,
+  "checkpoint_global_step": 50500,
+  "validation_metrics": {
+    "val_loss": 0.00016861473428660543,
+    "representation_dimensions": 768,
+    "mean_latent_norm": 1.0,
+    "mean_standard_deviation_across_dimensions": 0.03255663812160492,
+    "mean_representation_variance": 0.001080427668057382,
+    "minimum_dimension_standard_deviation": 0.023085543885827065,
+    "maximum_dimension_standard_deviation": 0.09400638937950134,
+    "collapsed_dimension_fraction": 0.0,
+    "mean_pairwise_cosine_similarity": 0.16860777139663696,
+    "effective_rank": 89.6756820678711,
+    "effective_rank_fraction": 0.11676521102587382,
+    "diagnostic_sample_count": 512,
+    "collapse_warning": false,
+    "collapse_warning_reasons": []
+  },
+  "dataset_manifest": {
+    "protocol": "clean downstream-validation-covariate exclusion",
+    "train_parquet": "data/bev-decision/train.parquet",
+    "train_parquet_sha256": "1b163182db155ba986c8ab8d3d582ac09ec1b1dcbc13c65d048e61379be9fe5b",
+    "official_test_parquet_read": false,
+    "filtering": {
+      "minimum_whitespace_words": 8,
+      "deduplicated_by_stripped_state_md5": true,
+      "raw_eligible_records_before_deduplication": 105994,
+      "original_unique_groups": 99732
+    },
+    "original_pretraining_split": {
+      "seed": 42,
+      "ratio": 0.1,
+      "train_groups": 89759,
+      "validation_groups": 9973,
+      "train_group_sha256": "55407a3f56b4c478b6c99acb7ad6cb02d2377ddae304d74a63caa5696a84432d",
+      "validation_group_sha256": "13dbff30fdb284d637c09269b909d5948dc6dc2d850a0d95ed248529abf9074c"
+    },
+    "downstream_validation_exclusion": {
+      "seed": 42,
+      "ratio": 0.1,
+      "unique_groups": 10896,
+      "group_sha256": "4332a70fca4cd816265f51dc3be65ecd400c023a3477ea9c17aba3cb534865a0",
+      "removed_from_pretraining_train": 8987,
+      "removed_from_pretraining_validation": 1017,
+      "removed_total": 10004
+    },
+    "clean_pretraining_split": {
+      "train_groups": 80772,
+      "validation_groups": 8956,
+      "train_group_sha256": "55ecb3e5a99e7ab476e75cb594078b8e094ad1a580f8c604e9e63c516073b1ee",
+      "validation_group_sha256": "90ae25a4fe4f9a8b74e3c6afe1e0fee16f20f06448dfaf82cac8d9e20a4488a0",
+      "train_validation_overlap": 0,
+      "downstream_validation_overlap": 0
+    },
+    "generated_views": {
+      "train_pairs": 80772,
+      "train_rejected": 0,
+      "validation_pairs": 8956,
+      "validation_rejected": 0,
+      "train_average_context_words": 97.2380651710989,
+      "train_average_target_words": 113.74582776209577,
+      "strategy": "span_mask",
+      "mask_ratio": 0.25,
+      "maximum_contiguous_span_words": 4,
+      "target": "complete uncorrupted state"
+    }
+  },
+  "official_test_read_or_evaluated": false
+}

@@ -1,0 +1,60 @@
+{
+  "train": {
+    "unique_state_groups": 80772,
+    "word_count_min": 8,
+    "word_count_max": 3847,
+    "word_count_mean": 113.74582776209577,
+    "word_count_median": 44.0,
+    "word_count_q25": 19.0,
+    "word_count_q75": 118.0,
+    "domains": {
+      "Browser interaction": 1132,
+      "Civic and safety operations": 248,
+      "Contract evidence": 1352,
+      "Engagement and ranking": 755,
+      "Financial reporting and banking": 4076,
+      "Game-state decisions": 1376,
+      "Reading comprehension": 1733,
+      "Response preference and quality": 5478,
+      "Retail, product, and shopping": 8775,
+      "Scientific and paper understanding": 6971,
+      "Sensory quality rating": 845,
+      "Sentiment, emotion, and moderation": 15119,
+      "Software engineering and code": 4934,
+      "Software security": 4771,
+      "Spam detection": 757,
+      "Spatial and logical reasoning": 11095,
+      "Support and intent routing": 4639,
+      "Tool and workflow decisions": 6716
+    }
+  },
+  "validation": {
+    "unique_state_groups": 8956,
+    "word_count_min": 8,
+    "word_count_max": 3798,
+    "word_count_mean": 117.74050915587316,
+    "word_count_median": 45.0,
+    "word_count_q25": 19.0,
+    "word_count_q75": 118.0,
+    "domains": {
+      "Browser interaction": 131,
+      "Civic and safety operations": 18,
+      "Contract evidence": 158,
+      "Engagement and ranking": 98,
+      "Financial reporting and banking": 446,
+      "Game-state decisions": 141,
+      "Reading comprehension": 193,
+      "Response preference and quality": 606,
+      "Retail, product, and shopping": 972,
+      "Scientific and paper understanding": 790,
+      "Sensory quality rating": 93,
+      "Sentiment, emotion, and moderation": 1631,
+      "Software engineering and code": 584,
+      "Software security": 559,
+      "Spam detection": 83,
+      "Spatial and logical reasoning": 1221,
+      "Support and intent routing": 479,
+      "Tool and workflow decisions": 753
+    }
+  }
+}

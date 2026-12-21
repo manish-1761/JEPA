@@ -1,0 +1,45 @@
+{
+  "model_type": "supervised",
+  "encoder_source": "standard_pretrained:distilbert-base-uncased",
+  "label_fraction": 0.5,
+  "seed": 2026,
+  "epochs_trained": 3,
+  "best_epoch": 3,
+  "best_val_loss": 0.9627365818864021,
+  "best_val_acc": 0.6519712857518698,
+  "duration_sec": 908.4678342342377,
+  "checkpoint_path": "/tmp/atdl_phase2_remaining/robustness/seed123_2026/runs/supervised_frac50_seed2026/checkpoints/supervised_frac50_seed2026_best.pt",
+  "output_dir": "/tmp/atdl_phase2_remaining/robustness/seed123_2026/runs/supervised_frac50_seed2026",
+  "epoch_history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.2351898350730257,
+      "val_loss": 1.1038104440849879,
+      "val_accuracy": 0.5862742887210133,
+      "val_choice_acc": 0.4240992794235388,
+      "val_noul_acc": 0.8302337662337662,
+      "val_score_acc": 0.5144701691896705,
+      "val_score_mae": 0.9289848619768477
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.9971255285171352,
+      "val_loss": 0.9877800308390553,
+      "val_accuracy": 0.6368624797985493,
+      "val_choice_acc": 0.49863891112890313,
+      "val_noul_acc": 0.8527792207792207,
+      "val_score_acc": 0.5585485307212823,
+      "val_score_mae": 0.693900267141585
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.9111756872802756,
+      "val_loss": 0.9627365818864021,
+      "val_accuracy": 0.6519712857518698,
+      "val_choice_acc": 0.5242594075260208,
+      "val_noul_acc": 0.8566233766233766,
+      "val_score_acc": 0.568566340160285,
+      "val_score_mae": 0.7780498664292075
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "improvement": "data2vec-inspired average of individually layer-normalized top-four target hidden states",
+  "control": "original normalized pooled final-layer EMA target",
+  "seed": 2026,
+  "pretraining_train_state_groups": 800,
+  "pretraining_validation_state_groups": 128,
+  "downstream_train_examples": 850,
+  "downstream_validation_examples": 405,
+  "max_sequence_length": 128,
+  "pretraining_epochs": 1,
+  "downstream_epochs": 3,
+  "pretraining_encoder_lr": 3e-06,
+  "predictor_lr": 1e-05,
+  "downstream_lr": 3e-05,
+  "ema_momentum": 0.996,
+  "official_test_used": false,
+  "source_encoder": "/home/mml_project/Desktop/ATDL Project/JEPA/experiments/phase2_seed123_2026/backups/pretrained_encoders/jepa"
+}

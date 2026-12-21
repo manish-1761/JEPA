@@ -1,0 +1,45 @@
+{
+  "model_type": "mlm",
+  "encoder_source": "/tmp/mlm_full_run_20261030_134221/checkpoints/reusable_encoder/context_encoder.pt",
+  "label_fraction": 0.25,
+  "seed": 123,
+  "epochs_trained": 3,
+  "best_epoch": 3,
+  "best_val_loss": 1.107231532227618,
+  "best_val_acc": 0.6455444056075469,
+  "duration_sec": 484.27236795425415,
+  "checkpoint_path": "/tmp/atdl_phase2_remaining/robustness/seed123_2026/runs/mlm_frac25_seed123/checkpoints/mlm_frac25_seed123_best.pt",
+  "output_dir": "/tmp/atdl_phase2_remaining/robustness/seed123_2026/runs/mlm_frac25_seed123",
+  "epoch_history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.3453779316947512,
+      "val_loss": 1.254952952585526,
+      "val_accuracy": 0.5780057879505394,
+      "val_choice_acc": 0.4708566853482786,
+      "val_noul_acc": 0.7903376623376623,
+      "val_score_acc": 0.4209706144256456,
+      "val_score_mae": 1.0244879786286731
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.1399968597742651,
+      "val_loss": 1.1293821805278053,
+      "val_accuracy": 0.6410718983726087,
+      "val_choice_acc": 0.5425940752602082,
+      "val_noul_acc": 0.8325194805194805,
+      "val_score_acc": 0.5046749777382012,
+      "val_score_mae": 0.8564113980409617
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.0591919927156157,
+      "val_loss": 1.107231532227618,
+      "val_accuracy": 0.6455444056075469,
+      "val_choice_acc": 0.5432345876701361,
+      "val_noul_acc": 0.8349090909090909,
+      "val_score_acc": 0.5242653606411398,
+      "val_score_mae": 0.8290293855743545
+    }
+  ]
+}

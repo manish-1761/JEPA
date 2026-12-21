@@ -1,0 +1,5 @@
+scope,majority_class,training_proportion,test_accuracy,test_macro_f1,test_weighted_f1,test_support
+choice,0,0.3597307083050464,0.36272501886385683,0.05323524758740705,not_calculated_no_predictions,18554
+noul,0,0.7027155279797848,0.6615146831530139,0.39813953488372095,not_calculated_no_predictions,16175
+score,0,0.2277411223960264,0.20693310717693206,0.048986762030240286,not_calculated_no_predictions,9433
+overall_mixture,0,0.4703152857276907,0.4388841085095784,task-aware_mixture_not_valid,,44162

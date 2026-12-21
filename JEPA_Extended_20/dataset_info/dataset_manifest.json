@@ -1,0 +1,49 @@
+{
+  "clean_pretraining_split": {
+    "downstream_validation_overlap": 0,
+    "train_group_sha256": "55ecb3e5a99e7ab476e75cb594078b8e094ad1a580f8c604e9e63c516073b1ee",
+    "train_groups": 80772,
+    "train_validation_overlap": 0,
+    "validation_group_sha256": "90ae25a4fe4f9a8b74e3c6afe1e0fee16f20f06448dfaf82cac8d9e20a4488a0",
+    "validation_groups": 8956
+  },
+  "downstream_validation_exclusion": {
+    "group_sha256": "4332a70fca4cd816265f51dc3be65ecd400c023a3477ea9c17aba3cb534865a0",
+    "ratio": 0.1,
+    "removed_from_pretraining_train": 8987,
+    "removed_from_pretraining_validation": 1017,
+    "removed_total": 10004,
+    "seed": 42,
+    "unique_groups": 10896
+  },
+  "filtering": {
+    "deduplicated_by_stripped_state_md5": true,
+    "minimum_whitespace_words": 8,
+    "original_unique_groups": 99732,
+    "raw_eligible_records_before_deduplication": 105994
+  },
+  "generated_views": {
+    "mask_ratio": 0.25,
+    "maximum_contiguous_span_words": 4,
+    "strategy": "span_mask",
+    "target": "complete uncorrupted state",
+    "train_average_context_words": 97.2380651710989,
+    "train_average_target_words": 113.74582776209577,
+    "train_pairs": 80772,
+    "train_rejected": 0,
+    "validation_pairs": 8956,
+    "validation_rejected": 0
+  },
+  "official_test_parquet_read": false,
+  "original_pretraining_split": {
+    "ratio": 0.1,
+    "seed": 42,
+    "train_group_sha256": "55407a3f56b4c478b6c99acb7ad6cb02d2377ddae304d74a63caa5696a84432d",
+    "train_groups": 89759,
+    "validation_group_sha256": "13dbff30fdb284d637c09269b909d5948dc6dc2d850a0d95ed248529abf9074c",
+    "validation_groups": 9973
+  },
+  "protocol": "clean downstream-validation-covariate exclusion",
+  "train_parquet": "data/bev-decision/train.parquet",
+  "train_parquet_sha256": "1b163182db155ba986c8ab8d3d582ac09ec1b1dcbc13c65d048e61379be9fe5b"
+}

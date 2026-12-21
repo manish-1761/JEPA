@@ -1,0 +1,26 @@
+{
+  "checkpoint_save_load": "passed; strict model keys, optimizer, scheduler, and RNG payload present",
+  "device": "cuda",
+  "ema_target_updated": true,
+  "official_test_read": false,
+  "one_step_loss": 0.0026625588070601225,
+  "status": "passed",
+  "training_pairs": 80772,
+  "validation_diagnostics": {
+    "collapse_warning": false,
+    "collapse_warning_reasons": [],
+    "collapsed_dimension_fraction": 0.0,
+    "diagnostic_sample_count": 512,
+    "effective_rank": 37.77341842651367,
+    "effective_rank_fraction": 0.049184138576189675,
+    "maximum_dimension_standard_deviation": 0.04873646795749664,
+    "mean_latent_norm": 1.0,
+    "mean_pairwise_cosine_similarity": 0.7814592123031616,
+    "mean_representation_variance": 0.0002840025699697435,
+    "mean_standard_deviation_across_dimensions": 0.01643805019557476,
+    "minimum_dimension_standard_deviation": 0.008969013579189777,
+    "representation_dimensions": 768,
+    "val_loss": 0.0023869487896641486
+  },
+  "validation_pairs": 8956
+}

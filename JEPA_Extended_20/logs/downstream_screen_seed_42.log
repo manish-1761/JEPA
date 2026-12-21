@@ -1,0 +1,1646 @@
+Baseline provenance caveat: supplied historical encoder artifact is used read-only; its metadata config says 5 epochs while the project manifest records 3 completed epochs. Encoder SHA-256=1c3db2331cb4f1ead2acb01ebca41a032379166c86a800232d4a73d7c02a4c49; exact epoch provenance is not independently resolved.
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 2263.06it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1459.82it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1797.48it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1853.00it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1823.02it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=10% | Seed=42
+============================================================
+Active training instances: 21,215 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /home/mml_project/Desktop/ATDL Project/JEPA/experiments/phase2_seed123_2026/backups/pretrained_encoders/jepa
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1499.18it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.4181 | Val Loss: 1.3976 | Val Acc: 52.73% | Score MAE: 1.137
+Epoch 2/3 | Train Loss: 1.3119 | Val Loss: 1.3268 | Val Acc: 55.87% | Score MAE: 1.056
+Epoch 3/3 | Train Loss: 1.2584 | Val Loss: 1.3093 | Val Acc: 56.96% | Score MAE: 0.998
+Finished JEPA frac=10% in 242.1s | Best Val Acc: 56.96%
+Saved run metrics to /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/historical_original/runs/jepa_frac10_seed42/metrics/jepa_frac10_seed42_train_metrics.json
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1568.06it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{
+  "model": "historical_original_jepa_encoder",
+  "label_fraction": 0.1,
+  "seed": 42,
+  "pretraining_encoder": "/home/mml_project/Desktop/ATDL Project/JEPA/experiments/phase2_seed123_2026/backups/pretrained_encoders/jepa",
+  "pretraining_encoder_sha256": "1c3db2331cb4f1ead2acb01ebca41a032379166c86a800232d4a73d7c02a4c49",
+  "pretraining_epoch": null,
+  "downstream_epochs_trained": 3,
+  "downstream_best_epoch": 3,
+  "downstream_best_validation_loss": 1.3093010209192484,
+  "downstream_best_validation_accuracy": 0.5696245348968316,
+  "downstream_training_duration_sec": 242.11425232887268,
+  "best_checkpoint": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/historical_original/runs/jepa_frac10_seed42/checkpoints/jepa_frac10_seed42_best.pt",
+  "validation_split_sha256": "4332a70fca4cd816265f51dc3be65ecd400c023a3477ea9c17aba3cb534865a0",
+  "validation_loss": 1.3093010209192484,
+  "overall_accuracy": 0.5696245348968316,
+  "overall_macro_f1": 0.4407085943869394,
+  "task_accuracy": {
+    "choice": 0.44003202562049637,
+    "noul": 0.7951168831168831,
+    "score": 0.44679430097951917
+  },
+  "task_macro_f1": {
+    "choice": 0.20270627603869412,
+    "noul": 0.72896847949325,
+    "score": 0.390451027628874
+  },
+  "score_mae": 0.9982190560997328,
+  "validation_examples": 26607,
+  "official_test_read_or_evaluated": false
+}
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=25% | Seed=42
+============================================================
+Active training instances: 53,504 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /home/mml_project/Desktop/ATDL Project/JEPA/experiments/phase2_seed123_2026/backups/pretrained_encoders/jepa
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1893.05it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.3310 | Val Loss: 1.2450 | Val Acc: 56.45% | Score MAE: 0.990
+Epoch 2/3 | Train Loss: 1.1486 | Val Loss: 1.1504 | Val Acc: 59.41% | Score MAE: 0.889
+Epoch 3/3 | Train Loss: 1.0853 | Val Loss: 1.1326 | Val Acc: 59.70% | Score MAE: 0.890
+Finished JEPA frac=25% in 505.0s | Best Val Acc: 59.70%
+Saved run metrics to /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/historical_original/runs/jepa_frac25_seed42/metrics/jepa_frac25_seed42_train_metrics.json
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1544.53it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{
+  "model": "historical_original_jepa_encoder",
+  "label_fraction": 0.25,
+  "seed": 42,
+  "pretraining_encoder": "/home/mml_project/Desktop/ATDL Project/JEPA/experiments/phase2_seed123_2026/backups/pretrained_encoders/jepa",
+  "pretraining_encoder_sha256": "1c3db2331cb4f1ead2acb01ebca41a032379166c86a800232d4a73d7c02a4c49",
+  "pretraining_epoch": null,
+  "downstream_epochs_trained": 3,
+  "downstream_best_epoch": 3,
+  "downstream_best_validation_loss": 1.132551980801785,
+  "downstream_best_validation_accuracy": 0.5970233397226293,
+  "downstream_training_duration_sec": 505.04301857948303,
+  "best_checkpoint": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/historical_original/runs/jepa_frac25_seed42/checkpoints/jepa_frac25_seed42_best.pt",
+  "validation_split_sha256": "4332a70fca4cd816265f51dc3be65ecd400c023a3477ea9c17aba3cb534865a0",
+  "validation_loss": 1.132551980801785,
+  "overall_accuracy": 0.5970233397226293,
+  "overall_macro_f1": 0.49776313329299154,
+  "task_accuracy": {
+    "choice": 0.4600480384307446,
+    "noul": 0.825038961038961,
+    "score": 0.4893143365983971
+  },
+  "task_macro_f1": {
+    "choice": 0.28935515921916155,
+    "noul": 0.774887497219513,
+    "score": 0.42904674344029997
+  },
+  "score_mae": 0.8902493321460374,
+  "validation_examples": 26607,
+  "official_test_read_or_evaluated": false
+}
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=50% | Seed=42
+============================================================
+Active training instances: 106,685 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /home/mml_project/Desktop/ATDL Project/JEPA/experiments/phase2_seed123_2026/backups/pretrained_encoders/jepa
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1407.48it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.2314 | Val Loss: 1.1069 | Val Acc: 59.06% | Score MAE: 0.888
+Epoch 2/3 | Train Loss: 1.0039 | Val Loss: 0.9941 | Val Acc: 61.79% | Score MAE: 0.859
+Epoch 3/3 | Train Loss: 0.9257 | Val Loss: 0.9744 | Val Acc: 62.58% | Score MAE: 0.778
+Finished JEPA frac=50% in 937.3s | Best Val Acc: 62.58%
+Saved run metrics to /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/historical_original/runs/jepa_frac50_seed42/metrics/jepa_frac50_seed42_train_metrics.json
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1446.74it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{
+  "model": "historical_original_jepa_encoder",
+  "label_fraction": 0.5,
+  "seed": 42,
+  "pretraining_encoder": "/home/mml_project/Desktop/ATDL Project/JEPA/experiments/phase2_seed123_2026/backups/pretrained_encoders/jepa",
+  "pretraining_encoder_sha256": "1c3db2331cb4f1ead2acb01ebca41a032379166c86a800232d4a73d7c02a4c49",
+  "pretraining_epoch": null,
+  "downstream_epochs_trained": 3,
+  "downstream_best_epoch": 3,
+  "downstream_best_validation_loss": 0.9743647122569501,
+  "downstream_best_validation_accuracy": 0.625775171947232,
+  "downstream_training_duration_sec": 937.32958984375,
+  "best_checkpoint": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/historical_original/runs/jepa_frac50_seed42/checkpoints/jepa_frac50_seed42_best.pt",
+  "validation_split_sha256": "4332a70fca4cd816265f51dc3be65ecd400c023a3477ea9c17aba3cb534865a0",
+  "validation_loss": 0.9743647122569501,
+  "overall_accuracy": 0.625775171947232,
+  "overall_macro_f1": 0.5549498974586733,
+  "task_accuracy": {
+    "choice": 0.48414731785428344,
+    "noul": 0.848,
+    "score": 0.5434105075690115
+  },
+  "task_macro_f1": {
+    "choice": 0.4035467505114595,
+    "noul": 0.8065811852720626,
+    "score": 0.4547217565924977
+  },
+  "score_mae": 0.7778272484416741,
+  "validation_examples": 26607,
+  "official_test_read_or_evaluated": false
+}
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=100% | Seed=42
+============================================================
+Active training instances: 213,140 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /home/mml_project/Desktop/ATDL Project/JEPA/experiments/phase2_seed123_2026/backups/pretrained_encoders/jepa
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1568.29it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.1155 | Val Loss: 0.9582 | Val Acc: 61.64% | Score MAE: 0.753
+Epoch 2/3 | Train Loss: 0.8622 | Val Loss: 0.8525 | Val Acc: 64.39% | Score MAE: 0.731
+Epoch 3/3 | Train Loss: 0.7825 | Val Loss: 0.8340 | Val Acc: 65.10% | Score MAE: 0.735
+Finished JEPA frac=100% in 1803.4s | Best Val Acc: 65.10%
+Saved run metrics to /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/historical_original/runs/jepa_frac100_seed42/metrics/jepa_frac100_seed42_train_metrics.json
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1596.60it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{
+  "model": "historical_original_jepa_encoder",
+  "label_fraction": 1.0,
+  "seed": 42,
+  "pretraining_encoder": "/home/mml_project/Desktop/ATDL Project/JEPA/experiments/phase2_seed123_2026/backups/pretrained_encoders/jepa",
+  "pretraining_encoder_sha256": "1c3db2331cb4f1ead2acb01ebca41a032379166c86a800232d4a73d7c02a4c49",
+  "pretraining_epoch": null,
+  "downstream_epochs_trained": 3,
+  "downstream_best_epoch": 3,
+  "downstream_best_validation_loss": 0.834042039923206,
+  "downstream_best_validation_accuracy": 0.6509940992971774,
+  "downstream_training_duration_sec": 1803.4329419136047,
+  "best_checkpoint": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/historical_original/runs/jepa_frac100_seed42/checkpoints/jepa_frac100_seed42_best.pt",
+  "validation_split_sha256": "4332a70fca4cd816265f51dc3be65ecd400c023a3477ea9c17aba3cb534865a0",
+  "validation_loss": 0.834042039923206,
+  "overall_accuracy": 0.6509940992971774,
+  "overall_macro_f1": 0.6236327678386081,
+  "task_accuracy": {
+    "choice": 0.5156925540432346,
+    "noul": 0.8580779220779221,
+    "score": 0.5834817453250223
+  },
+  "task_macro_f1": {
+    "choice": 0.5584190147133289,
+    "noul": 0.822626878426248,
+    "score": 0.4898524103762477
+  },
+  "score_mae": 0.7353072128227961,
+  "validation_examples": 26607,
+  "official_test_read_or_evaluated": false
+}
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=10% | Seed=42
+============================================================
+Active training instances: 21,215 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_05
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1444.59it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.4223 | Val Loss: 1.3981 | Val Acc: 53.03% | Score MAE: 1.216
+Epoch 2/3 | Train Loss: 1.3160 | Val Loss: 1.3328 | Val Acc: 54.95% | Score MAE: 1.164
+Epoch 3/3 | Train Loss: 1.2656 | Val Loss: 1.3151 | Val Acc: 56.29% | Score MAE: 1.063
+Finished JEPA frac=10% in 242.7s | Best Val Acc: 56.29%
+Saved run metrics to /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_05/runs/jepa_frac10_seed42/metrics/jepa_frac10_seed42_train_metrics.json
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 2079.94it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{
+  "model": "extended_jepa_epoch_5",
+  "label_fraction": 0.1,
+  "seed": 42,
+  "pretraining_encoder": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_05",
+  "pretraining_encoder_sha256": "56fe96415d8a8629e6d55bf63c8a67686c350fd0f9f1e09c203d43e5169500da",
+  "pretraining_epoch": 5,
+  "downstream_epochs_trained": 3,
+  "downstream_best_epoch": 3,
+  "downstream_best_validation_loss": 1.3151106264060113,
+  "downstream_best_validation_accuracy": 0.5628969819972188,
+  "downstream_training_duration_sec": 242.67820358276367,
+  "best_checkpoint": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_05/runs/jepa_frac10_seed42/checkpoints/jepa_frac10_seed42_best.pt",
+  "validation_split_sha256": "4332a70fca4cd816265f51dc3be65ecd400c023a3477ea9c17aba3cb534865a0",
+  "validation_loss": 1.3151106264060113,
+  "overall_accuracy": 0.5628969819972188,
+  "overall_macro_f1": 0.42147322634093193,
+  "task_accuracy": {
+    "choice": 0.43514811849479584,
+    "noul": 0.787948051948052,
+    "score": 0.4358860195903829
+  },
+  "task_macro_f1": {
+    "choice": 0.19691362279626984,
+    "noul": 0.7097451501950877,
+    "score": 0.3577609060314381
+  },
+  "score_mae": 1.063446126447017,
+  "validation_examples": 26607,
+  "official_test_read_or_evaluated": false
+}
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=25% | Seed=42
+============================================================
+Active training instances: 53,504 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_05
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1875.76it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.3342 | Val Loss: 1.2573 | Val Acc: 55.96% | Score MAE: 0.960
+Epoch 2/3 | Train Loss: 1.1520 | Val Loss: 1.1532 | Val Acc: 58.83% | Score MAE: 0.855
+Epoch 3/3 | Train Loss: 1.0884 | Val Loss: 1.1352 | Val Acc: 59.19% | Score MAE: 0.871
+Finished JEPA frac=25% in 502.6s | Best Val Acc: 59.19%
+Saved run metrics to /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_05/runs/jepa_frac25_seed42/metrics/jepa_frac25_seed42_train_metrics.json
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1557.10it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{
+  "model": "extended_jepa_epoch_5",
+  "label_fraction": 0.25,
+  "seed": 42,
+  "pretraining_encoder": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_05",
+  "pretraining_encoder_sha256": "56fe96415d8a8629e6d55bf63c8a67686c350fd0f9f1e09c203d43e5169500da",
+  "pretraining_epoch": 5,
+  "downstream_epochs_trained": 3,
+  "downstream_best_epoch": 3,
+  "downstream_best_validation_loss": 1.135226213699506,
+  "downstream_best_validation_accuracy": 0.5919494869771112,
+  "downstream_training_duration_sec": 502.6277232170105,
+  "best_checkpoint": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_05/runs/jepa_frac25_seed42/checkpoints/jepa_frac25_seed42_best.pt",
+  "validation_split_sha256": "4332a70fca4cd816265f51dc3be65ecd400c023a3477ea9c17aba3cb534865a0",
+  "validation_loss": 1.135226213699506,
+  "overall_accuracy": 0.5919494869771112,
+  "overall_macro_f1": 0.47780510399034987,
+  "task_accuracy": {
+    "choice": 0.4510808646917534,
+    "noul": 0.8126753246753247,
+    "score": 0.5106856634016028
+  },
+  "task_macro_f1": {
+    "choice": 0.2361932169770332,
+    "noul": 0.7483584198285598,
+    "score": 0.4488636751654566
+  },
+  "score_mae": 0.8711041852181657,
+  "validation_examples": 26607,
+  "official_test_read_or_evaluated": false
+}
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=50% | Seed=42
+============================================================
+Active training instances: 106,685 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_05
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1495.19it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.2438 | Val Loss: 1.1066 | Val Acc: 58.73% | Score MAE: 0.857
+Epoch 2/3 | Train Loss: 1.0092 | Val Loss: 0.9983 | Val Acc: 61.48% | Score MAE: 0.795
+Epoch 3/3 | Train Loss: 0.9332 | Val Loss: 0.9820 | Val Acc: 61.94% | Score MAE: 0.772
+Finished JEPA frac=50% in 934.1s | Best Val Acc: 61.94%
+Saved run metrics to /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_05/runs/jepa_frac50_seed42/metrics/jepa_frac50_seed42_train_metrics.json
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1761.49it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{
+  "model": "extended_jepa_epoch_5",
+  "label_fraction": 0.5,
+  "seed": 42,
+  "pretraining_encoder": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_05",
+  "pretraining_encoder_sha256": "56fe96415d8a8629e6d55bf63c8a67686c350fd0f9f1e09c203d43e5169500da",
+  "pretraining_epoch": 5,
+  "downstream_epochs_trained": 3,
+  "downstream_best_epoch": 3,
+  "downstream_best_validation_loss": 0.9819549371165981,
+  "downstream_best_validation_accuracy": 0.6193858758973203,
+  "downstream_training_duration_sec": 934.1107034683228,
+  "best_checkpoint": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_05/runs/jepa_frac50_seed42/checkpoints/jepa_frac50_seed42_best.pt",
+  "validation_split_sha256": "4332a70fca4cd816265f51dc3be65ecd400c023a3477ea9c17aba3cb534865a0",
+  "validation_loss": 0.9819549371165981,
+  "overall_accuracy": 0.6193858758973203,
+  "overall_macro_f1": 0.5494254333618738,
+  "task_accuracy": {
+    "choice": 0.46685348278622896,
+    "noul": 0.8442597402597403,
+    "score": 0.5616651825467498
+  },
+  "task_macro_f1": {
+    "choice": 0.39182837872790804,
+    "noul": 0.8007931725755655,
+    "score": 0.45565474878214773
+  },
+  "score_mae": 0.7720391807658059,
+  "validation_examples": 26607,
+  "official_test_read_or_evaluated": false
+}
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=100% | Seed=42
+============================================================
+Active training instances: 213,140 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_05
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1824.53it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.1209 | Val Loss: 0.9631 | Val Acc: 61.23% | Score MAE: 0.749
+Epoch 2/3 | Train Loss: 0.8662 | Val Loss: 0.8556 | Val Acc: 64.07% | Score MAE: 0.735
+Epoch 3/3 | Train Loss: 0.7848 | Val Loss: 0.8369 | Val Acc: 64.99% | Score MAE: 0.737
+Finished JEPA frac=100% in 1799.0s | Best Val Acc: 64.99%
+Saved run metrics to /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_05/runs/jepa_frac100_seed42/metrics/jepa_frac100_seed42_train_metrics.json
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1744.21it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{
+  "model": "extended_jepa_epoch_5",
+  "label_fraction": 1.0,
+  "seed": 42,
+  "pretraining_encoder": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_05",
+  "pretraining_encoder_sha256": "56fe96415d8a8629e6d55bf63c8a67686c350fd0f9f1e09c203d43e5169500da",
+  "pretraining_epoch": 5,
+  "downstream_epochs_trained": 3,
+  "downstream_best_epoch": 3,
+  "downstream_best_validation_loss": 0.8368629002739568,
+  "downstream_best_validation_accuracy": 0.6499041605592514,
+  "downstream_training_duration_sec": 1799.0246074199677,
+  "best_checkpoint": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_05/runs/jepa_frac100_seed42/checkpoints/jepa_frac100_seed42_best.pt",
+  "validation_split_sha256": "4332a70fca4cd816265f51dc3be65ecd400c023a3477ea9c17aba3cb534865a0",
+  "validation_loss": 0.8368629002739568,
+  "overall_accuracy": 0.6499041605592514,
+  "overall_macro_f1": 0.6128737657778885,
+  "task_accuracy": {
+    "choice": 0.5172137710168134,
+    "noul": 0.8528831168831169,
+    "score": 0.583926981300089
+  },
+  "task_macro_f1": {
+    "choice": 0.5358355451805008,
+    "noul": 0.8108561177533287,
+    "score": 0.4919296343998362
+  },
+  "score_mae": 0.7368655387355298,
+  "validation_examples": 26607,
+  "official_test_read_or_evaluated": false
+}
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=10% | Seed=42
+============================================================
+Active training instances: 21,215 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_08
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 2584.77it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.4220 | Val Loss: 1.3983 | Val Acc: 53.29% | Score MAE: 1.292
+Epoch 2/3 | Train Loss: 1.3118 | Val Loss: 1.3284 | Val Acc: 55.53% | Score MAE: 1.182
+Epoch 3/3 | Train Loss: 1.2586 | Val Loss: 1.3132 | Val Acc: 56.46% | Score MAE: 1.059
+Finished JEPA frac=10% in 241.6s | Best Val Acc: 56.46%
+Saved run metrics to /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_08/runs/jepa_frac10_seed42/metrics/jepa_frac10_seed42_train_metrics.json
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1480.67it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{
+  "model": "extended_jepa_epoch_8",
+  "label_fraction": 0.1,
+  "seed": 42,
+  "pretraining_encoder": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_08",
+  "pretraining_encoder_sha256": "514d03baaeac88892188ec4f485198ff4328e9882a11de2083f9df8b652196d4",
+  "pretraining_epoch": 8,
+  "downstream_epochs_trained": 3,
+  "downstream_best_epoch": 3,
+  "downstream_best_validation_loss": 1.3131939109257862,
+  "downstream_best_validation_accuracy": 0.564625850340136,
+  "downstream_training_duration_sec": 241.5579755306244,
+  "best_checkpoint": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_08/runs/jepa_frac10_seed42/checkpoints/jepa_frac10_seed42_best.pt",
+  "validation_split_sha256": "4332a70fca4cd816265f51dc3be65ecd400c023a3477ea9c17aba3cb534865a0",
+  "validation_loss": 1.3131939109257862,
+  "overall_accuracy": 0.564625850340136,
+  "overall_macro_f1": 0.43640980380925987,
+  "task_accuracy": {
+    "choice": 0.4403522818254604,
+    "noul": 0.7881558441558442,
+    "score": 0.4312110418521817
+  },
+  "task_macro_f1": {
+    "choice": 0.22421902909846744,
+    "noul": 0.7176388875400559,
+    "score": 0.36737149478925624
+  },
+  "score_mae": 1.0589937666963491,
+  "validation_examples": 26607,
+  "official_test_read_or_evaluated": false
+}
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=25% | Seed=42
+============================================================
+Active training instances: 53,504 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_08
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 2072.20it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.3382 | Val Loss: 1.2565 | Val Acc: 55.95% | Score MAE: 0.959
+Epoch 2/3 | Train Loss: 1.1544 | Val Loss: 1.1541 | Val Acc: 58.65% | Score MAE: 0.902
+Epoch 3/3 | Train Loss: 1.0869 | Val Loss: 1.1347 | Val Acc: 59.49% | Score MAE: 0.889
+Finished JEPA frac=25% in 502.6s | Best Val Acc: 59.49%
+Saved run metrics to /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_08/runs/jepa_frac25_seed42/metrics/jepa_frac25_seed42_train_metrics.json
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1981.64it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{
+  "model": "extended_jepa_epoch_8",
+  "label_fraction": 0.25,
+  "seed": 42,
+  "pretraining_encoder": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_08",
+  "pretraining_encoder_sha256": "514d03baaeac88892188ec4f485198ff4328e9882a11de2083f9df8b652196d4",
+  "pretraining_epoch": 8,
+  "downstream_epochs_trained": 3,
+  "downstream_best_epoch": 3,
+  "downstream_best_validation_loss": 1.1346612410458072,
+  "downstream_best_validation_accuracy": 0.5948810463411884,
+  "downstream_training_duration_sec": 502.6059856414795,
+  "best_checkpoint": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_08/runs/jepa_frac25_seed42/checkpoints/jepa_frac25_seed42_best.pt",
+  "validation_split_sha256": "4332a70fca4cd816265f51dc3be65ecd400c023a3477ea9c17aba3cb534865a0",
+  "validation_loss": 1.1346612410458072,
+  "overall_accuracy": 0.5948810463411884,
+  "overall_macro_f1": 0.4924471780774724,
+  "task_accuracy": {
+    "choice": 0.4542834267413931,
+    "noul": 0.816,
+    "score": 0.5120213713268033
+  },
+  "task_macro_f1": {
+    "choice": 0.2781403375779553,
+    "noul": 0.7607285824577729,
+    "score": 0.438472614196689
+  },
+  "score_mae": 0.8893588601959038,
+  "validation_examples": 26607,
+  "official_test_read_or_evaluated": false
+}
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=50% | Seed=42
+============================================================
+Active training instances: 106,685 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_08
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1759.79it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.2476 | Val Loss: 1.1080 | Val Acc: 58.86% | Score MAE: 0.827
+Epoch 2/3 | Train Loss: 1.0119 | Val Loss: 1.0034 | Val Acc: 61.18% | Score MAE: 0.816
+Epoch 3/3 | Train Loss: 0.9350 | Val Loss: 0.9862 | Val Acc: 61.90% | Score MAE: 0.774
+Finished JEPA frac=50% in 932.5s | Best Val Acc: 61.90%
+Saved run metrics to /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_08/runs/jepa_frac50_seed42/metrics/jepa_frac50_seed42_train_metrics.json
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1771.62it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{
+  "model": "extended_jepa_epoch_8",
+  "label_fraction": 0.5,
+  "seed": 42,
+  "pretraining_encoder": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_08",
+  "pretraining_encoder_sha256": "514d03baaeac88892188ec4f485198ff4328e9882a11de2083f9df8b652196d4",
+  "pretraining_epoch": 8,
+  "downstream_epochs_trained": 3,
+  "downstream_best_epoch": 3,
+  "downstream_best_validation_loss": 0.9862297972603402,
+  "downstream_best_validation_accuracy": 0.6190100349532078,
+  "downstream_training_duration_sec": 932.5131464004517,
+  "best_checkpoint": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_08/runs/jepa_frac50_seed42/checkpoints/jepa_frac50_seed42_best.pt",
+  "validation_split_sha256": "4332a70fca4cd816265f51dc3be65ecd400c023a3477ea9c17aba3cb534865a0",
+  "validation_loss": 0.9862297972603402,
+  "overall_accuracy": 0.6190100349532078,
+  "overall_macro_f1": 0.5453680299062831,
+  "task_accuracy": {
+    "choice": 0.4733386709367494,
+    "noul": 0.837922077922078,
+    "score": 0.554986642920748
+  },
+  "task_macro_f1": {
+    "choice": 0.3862032765481266,
+    "noul": 0.7911996993609418,
+    "score": 0.4587011138097806
+  },
+  "score_mae": 0.7744879786286732,
+  "validation_examples": 26607,
+  "official_test_read_or_evaluated": false
+}
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=100% | Seed=42
+============================================================
+Active training instances: 213,140 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_08
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1833.85it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.1158 | Val Loss: 0.9534 | Val Acc: 61.70% | Score MAE: 0.772
+Epoch 2/3 | Train Loss: 0.8532 | Val Loss: 0.8350 | Val Acc: 66.56% | Score MAE: 0.740
+Epoch 3/3 | Train Loss: 0.7569 | Val Loss: 0.8027 | Val Acc: 68.16% | Score MAE: 0.738
+Finished JEPA frac=100% in 1792.1s | Best Val Acc: 68.16%
+Saved run metrics to /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_08/runs/jepa_frac100_seed42/metrics/jepa_frac100_seed42_train_metrics.json
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1600.48it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{
+  "model": "extended_jepa_epoch_8",
+  "label_fraction": 1.0,
+  "seed": 42,
+  "pretraining_encoder": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_08",
+  "pretraining_encoder_sha256": "514d03baaeac88892188ec4f485198ff4328e9882a11de2083f9df8b652196d4",
+  "pretraining_epoch": 8,
+  "downstream_epochs_trained": 3,
+  "downstream_best_epoch": 3,
+  "downstream_best_validation_loss": 0.8026764845975326,
+  "downstream_best_validation_accuracy": 0.681587552147931,
+  "downstream_training_duration_sec": 1792.053605556488,
+  "best_checkpoint": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_08/runs/jepa_frac100_seed42/checkpoints/jepa_frac100_seed42_best.pt",
+  "validation_split_sha256": "4332a70fca4cd816265f51dc3be65ecd400c023a3477ea9c17aba3cb534865a0",
+  "validation_loss": 0.8026764845975326,
+  "overall_accuracy": 0.681587552147931,
+  "overall_macro_f1": 0.6372931744991256,
+  "task_accuracy": {
+    "choice": 0.5807846277021618,
+    "noul": 0.8579740259740259,
+    "score": 0.583926981300089
+  },
+  "task_macro_f1": {
+    "choice": 0.5989487038006331,
+    "noul": 0.820322651008895,
+    "score": 0.49260816868784846
+  },
+  "score_mae": 0.7382012466607302,
+  "validation_examples": 26607,
+  "official_test_read_or_evaluated": false
+}
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=10% | Seed=42
+============================================================
+Active training instances: 21,215 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_10
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1820.37it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.4221 | Val Loss: 1.3989 | Val Acc: 53.19% | Score MAE: 1.250
+Epoch 2/3 | Train Loss: 1.3110 | Val Loss: 1.3286 | Val Acc: 55.50% | Score MAE: 1.164
+Epoch 3/3 | Train Loss: 1.2572 | Val Loss: 1.3134 | Val Acc: 56.29% | Score MAE: 1.062
+Finished JEPA frac=10% in 241.6s | Best Val Acc: 56.29%
+Saved run metrics to /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_10/runs/jepa_frac10_seed42/metrics/jepa_frac10_seed42_train_metrics.json
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1485.29it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{
+  "model": "extended_jepa_epoch_10",
+  "label_fraction": 0.1,
+  "seed": 42,
+  "pretraining_encoder": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_10",
+  "pretraining_encoder_sha256": "52709a9f710846fcba7da40858a2a2064aabd7f9e02679c3b46e50bfef111b94",
+  "pretraining_epoch": 10,
+  "downstream_epochs_trained": 3,
+  "downstream_best_epoch": 3,
+  "downstream_best_validation_loss": 1.3134414377810026,
+  "downstream_best_validation_accuracy": 0.5628969819972188,
+  "downstream_training_duration_sec": 241.55057501792908,
+  "best_checkpoint": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_10/runs/jepa_frac10_seed42/checkpoints/jepa_frac10_seed42_best.pt",
+  "validation_split_sha256": "4332a70fca4cd816265f51dc3be65ecd400c023a3477ea9c17aba3cb534865a0",
+  "validation_loss": 1.3134414377810026,
+  "overall_accuracy": 0.5628969819972188,
+  "overall_macro_f1": 0.4338578035111043,
+  "task_accuracy": {
+    "choice": 0.4404323458767014,
+    "noul": 0.787948051948052,
+    "score": 0.42119323241317896
+  },
+  "task_macro_f1": {
+    "choice": 0.22393845304579435,
+    "noul": 0.7157020460624735,
+    "score": 0.36193291142504525
+  },
+  "score_mae": 1.0616651825467498,
+  "validation_examples": 26607,
+  "official_test_read_or_evaluated": false
+}
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=25% | Seed=42
+============================================================
+Active training instances: 53,504 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_10
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1740.10it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.3401 | Val Loss: 1.2651 | Val Acc: 55.34% | Score MAE: 0.983
+Epoch 2/3 | Train Loss: 1.1545 | Val Loss: 1.1543 | Val Acc: 59.35% | Score MAE: 0.898
+Epoch 3/3 | Train Loss: 1.0837 | Val Loss: 1.1343 | Val Acc: 59.75% | Score MAE: 0.883
+Finished JEPA frac=25% in 502.4s | Best Val Acc: 59.75%
+Saved run metrics to /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_10/runs/jepa_frac25_seed42/metrics/jepa_frac25_seed42_train_metrics.json
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1575.79it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{
+  "model": "extended_jepa_epoch_10",
+  "label_fraction": 0.25,
+  "seed": 42,
+  "pretraining_encoder": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_10",
+  "pretraining_encoder_sha256": "52709a9f710846fcba7da40858a2a2064aabd7f9e02679c3b46e50bfef111b94",
+  "pretraining_epoch": 10,
+  "downstream_epochs_trained": 3,
+  "downstream_best_epoch": 3,
+  "downstream_best_validation_loss": 1.1343474287493376,
+  "downstream_best_validation_accuracy": 0.5975119329499756,
+  "downstream_training_duration_sec": 502.37477803230286,
+  "best_checkpoint": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_10/runs/jepa_frac25_seed42/checkpoints/jepa_frac25_seed42_best.pt",
+  "validation_split_sha256": "4332a70fca4cd816265f51dc3be65ecd400c023a3477ea9c17aba3cb534865a0",
+  "validation_loss": 1.1343474287493376,
+  "overall_accuracy": 0.5975119329499756,
+  "overall_macro_f1": 0.4925280531577103,
+  "task_accuracy": {
+    "choice": 0.455324259407526,
+    "noul": 0.8221298701298702,
+    "score": 0.5115761353517364
+  },
+  "task_macro_f1": {
+    "choice": 0.28798775606174143,
+    "noul": 0.7695649406216483,
+    "score": 0.4200314627897412
+  },
+  "score_mae": 0.8829029385574354,
+  "validation_examples": 26607,
+  "official_test_read_or_evaluated": false
+}
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=50% | Seed=42
+============================================================
+Active training instances: 106,685 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_10
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1707.51it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.2346 | Val Loss: 1.1084 | Val Acc: 58.44% | Score MAE: 0.846
+Epoch 2/3 | Train Loss: 1.0108 | Val Loss: 1.0056 | Val Acc: 60.78% | Score MAE: 0.822
+Epoch 3/3 | Train Loss: 0.9336 | Val Loss: 0.9861 | Val Acc: 61.66% | Score MAE: 0.790
+Finished JEPA frac=50% in 931.7s | Best Val Acc: 61.66%
+Saved run metrics to /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_10/runs/jepa_frac50_seed42/metrics/jepa_frac50_seed42_train_metrics.json
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1923.14it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{
+  "model": "extended_jepa_epoch_10",
+  "label_fraction": 0.5,
+  "seed": 42,
+  "pretraining_encoder": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_10",
+  "pretraining_encoder_sha256": "52709a9f710846fcba7da40858a2a2064aabd7f9e02679c3b46e50bfef111b94",
+  "pretraining_epoch": 10,
+  "downstream_epochs_trained": 3,
+  "downstream_best_epoch": 3,
+  "downstream_best_validation_loss": 0.9861382230201738,
+  "downstream_best_validation_accuracy": 0.6166422370052994,
+  "downstream_training_duration_sec": 931.6580626964569,
+  "best_checkpoint": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_10/runs/jepa_frac50_seed42/checkpoints/jepa_frac50_seed42_best.pt",
+  "validation_split_sha256": "4332a70fca4cd816265f51dc3be65ecd400c023a3477ea9c17aba3cb534865a0",
+  "validation_loss": 0.9861382230201738,
+  "overall_accuracy": 0.6166422370052994,
+  "overall_macro_f1": 0.5495614036609417,
+  "task_accuracy": {
+    "choice": 0.4767013610888711,
+    "noul": 0.8316883116883117,
+    "score": 0.5449688334817453
+  },
+  "task_macro_f1": {
+    "choice": 0.41816033643687944,
+    "noul": 0.7828384961853112,
+    "score": 0.44768537836063477
+  },
+  "score_mae": 0.790293855743544,
+  "validation_examples": 26607,
+  "official_test_read_or_evaluated": false
+}
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=100% | Seed=42
+============================================================
+Active training instances: 213,140 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_10
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1660.56it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.1204 | Val Loss: 0.9652 | Val Acc: 61.08% | Score MAE: 0.788
+Epoch 2/3 | Train Loss: 0.8683 | Val Loss: 0.8568 | Val Acc: 63.95% | Score MAE: 0.766
+Epoch 3/3 | Train Loss: 0.7887 | Val Loss: 0.8415 | Val Acc: 64.52% | Score MAE: 0.760
+Finished JEPA frac=100% in 1791.3s | Best Val Acc: 64.52%
+Saved run metrics to /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_10/runs/jepa_frac100_seed42/metrics/jepa_frac100_seed42_train_metrics.json
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1934.53it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{
+  "model": "extended_jepa_epoch_10",
+  "label_fraction": 1.0,
+  "seed": 42,
+  "pretraining_encoder": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_10",
+  "pretraining_encoder_sha256": "52709a9f710846fcba7da40858a2a2064aabd7f9e02679c3b46e50bfef111b94",
+  "pretraining_epoch": 10,
+  "downstream_epochs_trained": 3,
+  "downstream_best_epoch": 3,
+  "downstream_best_validation_loss": 0.8415352174420051,
+  "downstream_best_validation_accuracy": 0.6452061487578457,
+  "downstream_training_duration_sec": 1791.3241879940033,
+  "best_checkpoint": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_10/runs/jepa_frac100_seed42/checkpoints/jepa_frac100_seed42_best.pt",
+  "validation_split_sha256": "4332a70fca4cd816265f51dc3be65ecd400c023a3477ea9c17aba3cb534865a0",
+  "validation_loss": 0.8415352174420051,
+  "overall_accuracy": 0.6452061487578457,
+  "overall_macro_f1": 0.6122207845653177,
+  "task_accuracy": {
+    "choice": 0.5123298638911129,
+    "noul": 0.8499740259740259,
+    "score": 0.575912733748887
+  },
+  "task_macro_f1": {
+    "choice": 0.5439553684073235,
+    "noul": 0.8077916242978935,
+    "score": 0.48491536099073584
+  },
+  "score_mae": 0.7602404274265361,
+  "validation_examples": 26607,
+  "official_test_read_or_evaluated": false
+}
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=10% | Seed=42
+============================================================
+Active training instances: 21,215 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_15
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1674.18it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.4221 | Val Loss: 1.3988 | Val Acc: 53.35% | Score MAE: 1.218
+Epoch 2/3 | Train Loss: 1.3076 | Val Loss: 1.3265 | Val Acc: 56.06% | Score MAE: 1.077
+Epoch 3/3 | Train Loss: 1.2527 | Val Loss: 1.3134 | Val Acc: 56.53% | Score MAE: 1.052
+Finished JEPA frac=10% in 241.3s | Best Val Acc: 56.53%
+Saved run metrics to /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_15/runs/jepa_frac10_seed42/metrics/jepa_frac10_seed42_train_metrics.json
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1744.94it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{
+  "model": "extended_jepa_epoch_15",
+  "label_fraction": 0.1,
+  "seed": 42,
+  "pretraining_encoder": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_15",
+  "pretraining_encoder_sha256": "d0bfc34936119f6153fb511985eb20b5c1dcfc686ed71afcca385d48dba53318",
+  "pretraining_epoch": 15,
+  "downstream_epochs_trained": 3,
+  "downstream_best_epoch": 3,
+  "downstream_best_validation_loss": 1.3133551116528583,
+  "downstream_best_validation_accuracy": 0.5653399481339497,
+  "downstream_training_duration_sec": 241.3469774723053,
+  "best_checkpoint": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_15/runs/jepa_frac10_seed42/checkpoints/jepa_frac10_seed42_best.pt",
+  "validation_split_sha256": "4332a70fca4cd816265f51dc3be65ecd400c023a3477ea9c17aba3cb534865a0",
+  "validation_loss": 1.3133551116528583,
+  "overall_accuracy": 0.5653399481339497,
+  "overall_macro_f1": 0.43496280836269036,
+  "task_accuracy": {
+    "choice": 0.44179343474779825,
+    "noul": 0.7868051948051948,
+    "score": 0.4343276936776492
+  },
+  "task_macro_f1": {
+    "choice": 0.22573950934179896,
+    "noul": 0.7193401594141642,
+    "score": 0.3598087563321078
+  },
+  "score_mae": 1.0516473731077471,
+  "validation_examples": 26607,
+  "official_test_read_or_evaluated": false
+}
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=25% | Seed=42
+============================================================
+Active training instances: 53,504 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_15
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1689.12it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.3409 | Val Loss: 1.2638 | Val Acc: 54.84% | Score MAE: 1.004
+Epoch 2/3 | Train Loss: 1.1547 | Val Loss: 1.1575 | Val Acc: 58.77% | Score MAE: 0.894
+Epoch 3/3 | Train Loss: 1.0863 | Val Loss: 1.1365 | Val Acc: 59.27% | Score MAE: 0.880
+Finished JEPA frac=25% in 502.1s | Best Val Acc: 59.27%
+Saved run metrics to /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_15/runs/jepa_frac25_seed42/metrics/jepa_frac25_seed42_train_metrics.json
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1813.17it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{
+  "model": "extended_jepa_epoch_15",
+  "label_fraction": 0.25,
+  "seed": 42,
+  "pretraining_encoder": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_15",
+  "pretraining_encoder_sha256": "d0bfc34936119f6153fb511985eb20b5c1dcfc686ed71afcca385d48dba53318",
+  "pretraining_epoch": 15,
+  "downstream_epochs_trained": 3,
+  "downstream_best_epoch": 3,
+  "downstream_best_validation_loss": 1.1365085143123954,
+  "downstream_best_validation_accuracy": 0.5927387529597474,
+  "downstream_training_duration_sec": 502.06294083595276,
+  "best_checkpoint": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_15/runs/jepa_frac25_seed42/checkpoints/jepa_frac25_seed42_best.pt",
+  "validation_split_sha256": "4332a70fca4cd816265f51dc3be65ecd400c023a3477ea9c17aba3cb534865a0",
+  "validation_loss": 1.1365085143123954,
+  "overall_accuracy": 0.5927387529597474,
+  "overall_macro_f1": 0.4713444396959204,
+  "task_accuracy": {
+    "choice": 0.4543634907926341,
+    "noul": 0.8111168831168831,
+    "score": 0.5095725734639359
+  },
+  "task_macro_f1": {
+    "choice": 0.23558087523210475,
+    "noul": 0.7463006941907198,
+    "score": 0.4321517496649368
+  },
+  "score_mae": 0.8797862867319679,
+  "validation_examples": 26607,
+  "official_test_read_or_evaluated": false
+}
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=50% | Seed=42
+============================================================
+Active training instances: 106,685 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_15
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1777.47it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.2402 | Val Loss: 1.1055 | Val Acc: 58.90% | Score MAE: 0.839
+Epoch 2/3 | Train Loss: 1.0031 | Val Loss: 0.9950 | Val Acc: 61.72% | Score MAE: 0.820
+Epoch 3/3 | Train Loss: 0.9217 | Val Loss: 0.9757 | Val Acc: 62.52% | Score MAE: 0.766
+Finished JEPA frac=50% in 931.9s | Best Val Acc: 62.52%
+Saved run metrics to /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_15/runs/jepa_frac50_seed42/metrics/jepa_frac50_seed42_train_metrics.json
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1488.61it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{
+  "model": "extended_jepa_epoch_15",
+  "label_fraction": 0.5,
+  "seed": 42,
+  "pretraining_encoder": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_15",
+  "pretraining_encoder_sha256": "d0bfc34936119f6153fb511985eb20b5c1dcfc686ed71afcca385d48dba53318",
+  "pretraining_epoch": 15,
+  "downstream_epochs_trained": 3,
+  "downstream_best_epoch": 3,
+  "downstream_best_validation_loss": 0.9756756960935719,
+  "downstream_best_validation_accuracy": 0.6252114105310632,
+  "downstream_training_duration_sec": 931.8905417919159,
+  "best_checkpoint": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_15/runs/jepa_frac50_seed42/checkpoints/jepa_frac50_seed42_best.pt",
+  "validation_split_sha256": "4332a70fca4cd816265f51dc3be65ecd400c023a3477ea9c17aba3cb534865a0",
+  "validation_loss": 0.9756756960935719,
+  "overall_accuracy": 0.6252114105310632,
+  "overall_macro_f1": 0.5469630191937692,
+  "task_accuracy": {
+    "choice": 0.4811849479583667,
+    "noul": 0.844051948051948,
+    "score": 0.5567675868210151
+  },
+  "task_macro_f1": {
+    "choice": 0.36959819080605893,
+    "noul": 0.8093991740579203,
+    "score": 0.46189169271732833
+  },
+  "score_mae": 0.7658058771148709,
+  "validation_examples": 26607,
+  "official_test_read_or_evaluated": false
+}
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=100% | Seed=42
+============================================================
+Active training instances: 213,140 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_15
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1736.19it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.1182 | Val Loss: 0.9498 | Val Acc: 62.28% | Score MAE: 0.783
+Epoch 2/3 | Train Loss: 0.8523 | Val Loss: 0.8498 | Val Acc: 64.57% | Score MAE: 0.748
+Epoch 3/3 | Train Loss: 0.7723 | Val Loss: 0.8323 | Val Acc: 65.28% | Score MAE: 0.756
+Finished JEPA frac=100% in 1791.4s | Best Val Acc: 65.28%
+Saved run metrics to /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_15/runs/jepa_frac100_seed42/metrics/jepa_frac100_seed42_train_metrics.json
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1737.59it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{
+  "model": "extended_jepa_epoch_15",
+  "label_fraction": 1.0,
+  "seed": 42,
+  "pretraining_encoder": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_15",
+  "pretraining_encoder_sha256": "d0bfc34936119f6153fb511985eb20b5c1dcfc686ed71afcca385d48dba53318",
+  "pretraining_epoch": 15,
+  "downstream_epochs_trained": 3,
+  "downstream_best_epoch": 3,
+  "downstream_best_validation_loss": 0.8322684414183251,
+  "downstream_best_validation_accuracy": 0.6527981358289172,
+  "downstream_training_duration_sec": 1791.3695554733276,
+  "best_checkpoint": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_15/runs/jepa_frac100_seed42/checkpoints/jepa_frac100_seed42_best.pt",
+  "validation_split_sha256": "4332a70fca4cd816265f51dc3be65ecd400c023a3477ea9c17aba3cb534865a0",
+  "validation_loss": 0.8322684414183251,
+  "overall_accuracy": 0.6527981358289172,
+  "overall_macro_f1": 0.6187886110675329,
+  "task_accuracy": {
+    "choice": 0.5243394715772618,
+    "noul": 0.8556883116883117,
+    "score": 0.5752448797862867
+  },
+  "task_macro_f1": {
+    "choice": 0.5678867919499677,
+    "noul": 0.8175626231353785,
+    "score": 0.4709164181172526
+  },
+  "score_mae": 0.756233303650935,
+  "validation_examples": 26607,
+  "official_test_read_or_evaluated": false
+}
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=10% | Seed=42
+============================================================
+Active training instances: 21,215 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_20
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1780.30it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.4208 | Val Loss: 1.3979 | Val Acc: 53.49% | Score MAE: 1.228
+Epoch 2/3 | Train Loss: 1.3144 | Val Loss: 1.3404 | Val Acc: 54.47% | Score MAE: 1.187
+Epoch 3/3 | Train Loss: 1.2744 | Val Loss: 1.3288 | Val Acc: 55.31% | Score MAE: 1.107
+Finished JEPA frac=10% in 244.6s | Best Val Acc: 55.31%
+Saved run metrics to /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_20/runs/jepa_frac10_seed42/metrics/jepa_frac10_seed42_train_metrics.json
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1735.45it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{
+  "model": "extended_jepa_epoch_20",
+  "label_fraction": 0.1,
+  "seed": 42,
+  "pretraining_encoder": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_20",
+  "pretraining_encoder_sha256": "7b67818f8074594a95a41ce1b3b57397cea2c18d35cc0d89f9d4b511aa9ecdfe",
+  "pretraining_epoch": 20,
+  "downstream_epochs_trained": 3,
+  "downstream_best_epoch": 3,
+  "downstream_best_validation_loss": 1.328848420410982,
+  "downstream_best_validation_accuracy": 0.5530875333558838,
+  "downstream_training_duration_sec": 244.55880117416382,
+  "best_checkpoint": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_20/runs/jepa_frac10_seed42/checkpoints/jepa_frac10_seed42_best.pt",
+  "validation_split_sha256": "4332a70fca4cd816265f51dc3be65ecd400c023a3477ea9c17aba3cb534865a0",
+  "validation_loss": 1.328848420410982,
+  "overall_accuracy": 0.5530875333558838,
+  "overall_macro_f1": 0.40330300074691716,
+  "task_accuracy": {
+    "choice": 0.44283426741393117,
+    "noul": 0.7552207792207792,
+    "score": 0.42653606411398043
+  },
+  "task_macro_f1": {
+    "choice": 0.22701860643608027,
+    "noul": 0.6412513842746401,
+    "score": 0.34163901153003107
+  },
+  "score_mae": 1.1068566340160284,
+  "validation_examples": 26607,
+  "official_test_read_or_evaluated": false
+}
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=25% | Seed=42
+============================================================
+Active training instances: 53,504 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_20
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1627.19it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.3416 | Val Loss: 1.2556 | Val Acc: 55.52% | Score MAE: 0.995
+Epoch 2/3 | Train Loss: 1.1532 | Val Loss: 1.1564 | Val Acc: 58.73% | Score MAE: 0.896
+Epoch 3/3 | Train Loss: 1.0838 | Val Loss: 1.1350 | Val Acc: 59.34% | Score MAE: 0.881
+Finished JEPA frac=25% in 502.0s | Best Val Acc: 59.34%
+Saved run metrics to /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_20/runs/jepa_frac25_seed42/metrics/jepa_frac25_seed42_train_metrics.json
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1488.18it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{
+  "model": "extended_jepa_epoch_20",
+  "label_fraction": 0.25,
+  "seed": 42,
+  "pretraining_encoder": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_20",
+  "pretraining_encoder_sha256": "7b67818f8074594a95a41ce1b3b57397cea2c18d35cc0d89f9d4b511aa9ecdfe",
+  "pretraining_epoch": 20,
+  "downstream_epochs_trained": 3,
+  "downstream_best_epoch": 3,
+  "downstream_best_validation_loss": 1.1349604458964277,
+  "downstream_best_validation_accuracy": 0.5934152666591499,
+  "downstream_training_duration_sec": 501.95458006858826,
+  "best_checkpoint": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_20/runs/jepa_frac25_seed42/checkpoints/jepa_frac25_seed42_best.pt",
+  "validation_split_sha256": "4332a70fca4cd816265f51dc3be65ecd400c023a3477ea9c17aba3cb534865a0",
+  "validation_loss": 1.1349604458964277,
+  "overall_accuracy": 0.5934152666591499,
+  "overall_macro_f1": 0.48013236810494725,
+  "task_accuracy": {
+    "choice": 0.45380304243394715,
+    "noul": 0.8145454545454546,
+    "score": 0.5077916295636687
+  },
+  "task_macro_f1": {
+    "choice": 0.24591878946981272,
+    "noul": 0.75450296696949,
+    "score": 0.4399753478755391
+  },
+  "score_mae": 0.8806767586821015,
+  "validation_examples": 26607,
+  "official_test_read_or_evaluated": false
+}
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=50% | Seed=42
+============================================================
+Active training instances: 106,685 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_20
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 2148.51it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.2409 | Val Loss: 1.1083 | Val Acc: 58.79% | Score MAE: 0.827
+Epoch 2/3 | Train Loss: 1.0053 | Val Loss: 0.9991 | Val Acc: 61.66% | Score MAE: 0.815
+Epoch 3/3 | Train Loss: 0.9262 | Val Loss: 0.9800 | Val Acc: 62.15% | Score MAE: 0.788
+Finished JEPA frac=50% in 931.1s | Best Val Acc: 62.15%
+Saved run metrics to /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_20/runs/jepa_frac50_seed42/metrics/jepa_frac50_seed42_train_metrics.json
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1734.24it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{
+  "model": "extended_jepa_epoch_20",
+  "label_fraction": 0.5,
+  "seed": 42,
+  "pretraining_encoder": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_20",
+  "pretraining_encoder_sha256": "7b67818f8074594a95a41ce1b3b57397cea2c18d35cc0d89f9d4b511aa9ecdfe",
+  "pretraining_epoch": 20,
+  "downstream_epochs_trained": 3,
+  "downstream_best_epoch": 3,
+  "downstream_best_validation_loss": 0.9799570702832622,
+  "downstream_best_validation_accuracy": 0.6215281692787612,
+  "downstream_training_duration_sec": 931.1110188961029,
+  "best_checkpoint": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_20/runs/jepa_frac50_seed42/checkpoints/jepa_frac50_seed42_best.pt",
+  "validation_split_sha256": "4332a70fca4cd816265f51dc3be65ecd400c023a3477ea9c17aba3cb534865a0",
+  "validation_loss": 0.9799570702832622,
+  "overall_accuracy": 0.6215281692787612,
+  "overall_macro_f1": 0.5420073449965581,
+  "task_accuracy": {
+    "choice": 0.4823058446757406,
+    "noul": 0.8367792207792207,
+    "score": 0.5474176313446126
+  },
+  "task_macro_f1": {
+    "choice": 0.3923679453840867,
+    "noul": 0.7891116324159565,
+    "score": 0.4445424571896311
+  },
+  "score_mae": 0.7876224398931434,
+  "validation_examples": 26607,
+  "official_test_read_or_evaluated": false
+}
+============================================================
+DOWNSTREAM TRAINING: Model=JEPA | Frac=100% | Seed=42
+============================================================
+Active training instances: 213,140 (Validation: 26,607)
+Loading JEPA pretrained encoder from: /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_20
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1811.40it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Epoch 1/3 | Train Loss: 1.1227 | Val Loss: 0.9568 | Val Acc: 61.77% | Score MAE: 0.754
+Epoch 2/3 | Train Loss: 0.8593 | Val Loss: 0.8557 | Val Acc: 64.26% | Score MAE: 0.739
+Epoch 3/3 | Train Loss: 0.7804 | Val Loss: 0.8399 | Val Acc: 64.64% | Score MAE: 0.741
+Finished JEPA frac=100% in 1790.7s | Best Val Acc: 64.64%
+Saved run metrics to /home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_20/runs/jepa_frac100_seed42/metrics/jepa_frac100_seed42_train_metrics.json
+Initializing standard supervised encoder from distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1701.24it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{
+  "model": "extended_jepa_epoch_20",
+  "label_fraction": 1.0,
+  "seed": 42,
+  "pretraining_encoder": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/encoders/jepa_epoch_20",
+  "pretraining_encoder_sha256": "7b67818f8074594a95a41ce1b3b57397cea2c18d35cc0d89f9d4b511aa9ecdfe",
+  "pretraining_epoch": 20,
+  "downstream_epochs_trained": 3,
+  "downstream_best_epoch": 3,
+  "downstream_best_validation_loss": 0.8398976567816913,
+  "downstream_best_validation_accuracy": 0.6463712556845943,
+  "downstream_training_duration_sec": 1790.6887154579163,
+  "best_checkpoint": "/home/mml_project/Desktop/ATDL Project/JEPA/JEPA_Extended_20/downstream_screen/seed_42/epoch_20/runs/jepa_frac100_seed42/checkpoints/jepa_frac100_seed42_best.pt",
+  "validation_split_sha256": "4332a70fca4cd816265f51dc3be65ecd400c023a3477ea9c17aba3cb534865a0",
+  "validation_loss": 0.8398976567816913,
+  "overall_accuracy": 0.6463712556845943,
+  "overall_macro_f1": 0.59776808005567,
+  "task_accuracy": {
+    "choice": 0.5124099279423538,
+    "noul": 0.8521558441558441,
+    "score": 0.5779162956366874
+  },
+  "task_macro_f1": {
+    "choice": 0.5113308934886749,
+    "noul": 0.8095125249387327,
+    "score": 0.4724608217396022
+  },
+  "score_mae": 0.7413178984861977,
+  "validation_examples": 26607,
+  "official_test_read_or_evaluated": false
+}
+Completed downstream validation screening runs: 24

@@ -1,0 +1,84 @@
+experiment:
+  name: jepa_extended20_clean_seed42
+  seed: 42
+  max_epochs: 20
+  early_stopping_patience: 4
+  min_delta: 0.0
+  initialization: distilbert-base-uncased
+  resume_checkpoint: null
+  output_dir: JEPA_Extended_20
+
+data:
+  train_parquet: data/bev-decision/train.parquet
+  expected_train_sha256: 1b163182db155ba986c8ab8d3d582ac09ec1b1dcbc13c65d048e61379be9fe5b
+  minimum_state_words: 8
+  validation_fraction: 0.10
+  split_seed: 42
+  deduplicate_identical_states: true
+  exclude_downstream_validation_states: true
+  downstream_validation_fraction: 0.10
+  downstream_validation_seed: 42
+  expected_clean_training_states: 80772
+  expected_clean_validation_states: 8956
+  sequence_length: 256
+  num_workers: 4
+
+views:
+  strategy: span_mask
+  mask_ratio: 0.25
+  max_span_length_words: 4
+  minimum_context_words: 3
+  minimum_target_words: 3
+  target_view: complete_state_text
+  mask_token: "[MASK]"
+
+model:
+  backbone_name: distilbert-base-uncased
+  latent_dim: 768
+  pooling_type: masked_mean
+  normalize_latents: true
+  dropout: 0.10
+  predictor_hidden_dim: 768
+  predictor_num_layers: 2
+  predictor_use_residual: true
+  ema_momentum: 0.996
+
+training:
+  batch_size: 32
+  encoder_learning_rate: 0.00003
+  predictor_learning_rate: 0.0001
+  weight_decay: 0.01
+  scheduler: CosineAnnealingLR
+  scheduler_min_learning_rate: 0.000001
+  warmup_steps: 0
+  max_gradient_norm: 1.0
+  mixed_precision: bf16
+  checkpoint_every_epoch: true
+  log_every_steps: 100
+
+loss:
+  type: normalized_mse
+  variance_threshold: 0.001
+  similarity_threshold: 0.90
+  minimum_mean_dimension_std: 0.012
+
+diagnostics:
+  validation_sample_size: 512
+  effective_rank_method: entropy_of_covariance_eigenvalues
+  collapse_dimension_std_threshold: 0.001
+  collapse_dimension_fraction_threshold: 0.30
+
+downstream_screen:
+  fractions: [0.10, 0.25, 0.50, 1.00]
+  seed: 42
+  epochs: 3
+  early_stopping_patience: 2
+  learning_rate: 0.00003
+  batch_size: 64
+  max_sequence_length: 256
+  validation_split_seed: 42
+  original_encoder_dir: experiments/phase2_seed123_2026/backups/pretrained_encoders/jepa
+  comparison_checkpoints: [3, 5, 8, 10, 15, 20]
+  downstream_checkpoints: [5, 8, 10, 15, 20]
+  run_original_three_epoch_baseline: true
+  official_test_evaluation: false

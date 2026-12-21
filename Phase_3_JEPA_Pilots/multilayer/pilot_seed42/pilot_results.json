@@ -1,0 +1,290 @@
+{
+  "pilot": {
+    "seed": 42,
+    "device": "NVIDIA RTX 4000 Ada Generation",
+    "encoder_initialization": "/home/mml_project/Desktop/ATDL Project/JEPA/experiments/phase2_seed123_2026/backups/pretrained_encoders/jepa",
+    "pretraining_train_states": 800,
+    "pretraining_state_groups": 800,
+    "pretraining_validation_states": 128,
+    "downstream_train_examples": 852,
+    "downstream_train_state_groups": 361,
+    "downstream_validation_examples": 400,
+    "downstream_validation_state_groups": 184,
+    "task_counts_train": {
+      "score": 147,
+      "noul": 322,
+      "choice": 383
+    },
+    "task_counts_validation": {
+      "score": 78,
+      "noul": 175,
+      "choice": 147
+    },
+    "official_test_used": false,
+    "pretraining_epochs": 1,
+    "downstream_epochs": 3,
+    "top_k_teacher_layers": 4,
+    "max_sequence_length": 128,
+    "overall_peak_vram_mb": 2151.72802734375
+  },
+  "conditions": {
+    "last_layer_control": {
+      "pretraining_epochs": [
+        {
+          "epoch": 1,
+          "train_loss": 0.0023684384813532234,
+          "validation_loss": 0.0021759582741651684,
+          "validation_context_mean_norm": 1.0,
+          "validation_context_mean_dimension_std": 0.0327625572681427,
+          "validation_context_mean_pairwise_cosine": 0.1557733714580536,
+          "collapse_warning": false,
+          "collapse_warning_reason": "Healthy representation diversity"
+        }
+      ],
+      "downstream_epochs": [
+        {
+          "epoch": 1,
+          "train_loss": 1.5749041776701878,
+          "validation": {
+            "n": 400,
+            "loss": 1.4369287109375,
+            "accuracy": 0.515,
+            "macro_f1_mean_of_tasks": 0.2235309573202573,
+            "task_metrics": {
+              "choice": {
+                "n": 147,
+                "accuracy": 0.3741496598639456,
+                "macro_f1": 0.0777934936350778
+              },
+              "noul": {
+                "n": 175,
+                "accuracy": 0.6914285714285714,
+                "macro_f1": 0.40878378378378377
+              },
+              "score": {
+                "n": 78,
+                "accuracy": 0.38461538461538464,
+                "macro_f1": 0.18401559454191033
+              }
+            }
+          }
+        },
+        {
+          "epoch": 2,
+          "train_loss": 1.5075053183685445,
+          "validation": {
+            "n": 400,
+            "loss": 1.4188623094558717,
+            "accuracy": 0.495,
+            "macro_f1_mean_of_tasks": 0.2214329705384819,
+            "task_metrics": {
+              "choice": {
+                "n": 147,
+                "accuracy": 0.3741496598639456,
+                "macro_f1": 0.10310374149659864
+              },
+              "noul": {
+                "n": 175,
+                "accuracy": 0.6914285714285714,
+                "macro_f1": 0.40878378378378377
+              },
+              "score": {
+                "n": 78,
+                "accuracy": 0.28205128205128205,
+                "macro_f1": 0.15241138633506332
+              }
+            }
+          }
+        },
+        {
+          "epoch": 3,
+          "train_loss": 1.4897048350231188,
+          "validation": {
+            "n": 400,
+            "loss": 1.415029296875,
+            "accuracy": 0.485,
+            "macro_f1_mean_of_tasks": 0.21322105420017853,
+            "task_metrics": {
+              "choice": {
+                "n": 147,
+                "accuracy": 0.3673469387755102,
+                "macro_f1": 0.12074865986250341
+              },
+              "noul": {
+                "n": 175,
+                "accuracy": 0.6914285714285714,
+                "macro_f1": 0.40878378378378377
+              },
+              "score": {
+                "n": 78,
+                "accuracy": 0.24358974358974358,
+                "macro_f1": 0.11013071895424836
+              }
+            }
+          }
+        }
+      ],
+      "representation_before": {
+        "n": 128,
+        "mean_norm": 1.0,
+        "mean_dimension_std": 0.03298603370785713,
+        "collapsed_dimension_fraction_std_lt_0.001": 0.0,
+        "mean_pairwise_cosine": 0.14747896790504456,
+        "effective_rank": 72.16429574956895,
+        "effective_rank_fraction_of_dimension": 0.09396392675725124
+      },
+      "representation_after": {
+        "n": 128,
+        "mean_norm": 1.0,
+        "mean_dimension_std": 0.03271566703915596,
+        "collapsed_dimension_fraction_std_lt_0.001": 0.0,
+        "mean_pairwise_cosine": 0.1587047129869461,
+        "effective_rank": 70.42771893780498,
+        "effective_rank_fraction_of_dimension": 0.09170275903360024
+      },
+      "pretraining_duration_sec": 8.263208263999786,
+      "pretraining_peak_vram_mb": 1587.06591796875,
+      "downstream_duration_sec": 17.433743981000134,
+      "total_duration_sec": 25.696955133999836,
+      "peak_vram_mb": 1587.06591796875
+    },
+    "top4_layer_target": {
+      "pretraining_epochs": [
+        {
+          "epoch": 1,
+          "train_loss": 0.0023081719921901824,
+          "validation_loss": 0.0020534481736831367,
+          "validation_context_mean_norm": 1.0,
+          "validation_context_mean_dimension_std": 0.03256865218281746,
+          "validation_context_mean_pairwise_cosine": 0.16647349298000336,
+          "collapse_warning": false,
+          "collapse_warning_reason": "Healthy representation diversity"
+        }
+      ],
+      "downstream_epochs": [
+        {
+          "epoch": 1,
+          "train_loss": 1.5751609242578068,
+          "validation": {
+            "n": 400,
+            "loss": 1.4366357469558715,
+            "accuracy": 0.5125,
+            "macro_f1_mean_of_tasks": 0.22156926296090215,
+            "task_metrics": {
+              "choice": {
+                "n": 147,
+                "accuracy": 0.3741496598639456,
+                "macro_f1": 0.0777934936350778
+              },
+              "noul": {
+                "n": 175,
+                "accuracy": 0.6914285714285714,
+                "macro_f1": 0.40878378378378377
+              },
+              "score": {
+                "n": 78,
+                "accuracy": 0.3717948717948718,
+                "macro_f1": 0.17813051146384482
+              }
+            }
+          }
+        },
+        {
+          "epoch": 2,
+          "train_loss": 1.507438834284393,
+          "validation": {
+            "n": 400,
+            "loss": 1.4189794969558716,
+            "accuracy": 0.49,
+            "macro_f1_mean_of_tasks": 0.21448257155612158,
+            "task_metrics": {
+              "choice": {
+                "n": 147,
+                "accuracy": 0.3673469387755102,
+                "macro_f1": 0.10200519998575346
+              },
+              "noul": {
+                "n": 175,
+                "accuracy": 0.6914285714285714,
+                "macro_f1": 0.40878378378378377
+              },
+              "score": {
+                "n": 78,
+                "accuracy": 0.2692307692307692,
+                "macro_f1": 0.13265873089882751
+              }
+            }
+          }
+        },
+        {
+          "epoch": 3,
+          "train_loss": 1.4897254599092151,
+          "validation": {
+            "n": 400,
+            "loss": 1.4150683641433717,
+            "accuracy": 0.4875,
+            "macro_f1_mean_of_tasks": 0.21691787581917868,
+            "task_metrics": {
+              "choice": {
+                "n": 147,
+                "accuracy": 0.3741496598639456,
+                "macro_f1": 0.13183912471950393
+              },
+              "noul": {
+                "n": 175,
+                "accuracy": 0.6914285714285714,
+                "macro_f1": 0.40878378378378377
+              },
+              "score": {
+                "n": 78,
+                "accuracy": 0.24358974358974358,
+                "macro_f1": 0.11013071895424836
+              }
+            }
+          }
+        }
+      ],
+      "representation_before": {
+        "n": 128,
+        "mean_norm": 1.0,
+        "mean_dimension_std": 0.03298603370785713,
+        "collapsed_dimension_fraction_std_lt_0.001": 0.0,
+        "mean_pairwise_cosine": 0.14747896790504456,
+        "effective_rank": 72.16429574956895,
+        "effective_rank_fraction_of_dimension": 0.09396392675725124
+      },
+      "representation_after": {
+        "n": 128,
+        "mean_norm": 1.0,
+        "mean_dimension_std": 0.032513875514268875,
+        "collapsed_dimension_fraction_std_lt_0.001": 0.0,
+        "mean_pairwise_cosine": 0.16966445744037628,
+        "effective_rank": 70.68159817499377,
+        "effective_rank_fraction_of_dimension": 0.09203333095702314
+      },
+      "pretraining_duration_sec": 6.511672394000016,
+      "pretraining_peak_vram_mb": 2151.72802734375,
+      "downstream_duration_sec": 17.107891782000024,
+      "total_duration_sec": 23.619566631999987,
+      "peak_vram_mb": 2151.72802734375
+    }
+  },
+  "comparison": {
+    "delta_total_accuracy": 0.0025000000000000022,
+    "delta_macro_f1_mean_of_tasks": 0.0036968216190001457,
+    "per_task_deltas": {
+      "choice": {
+        "accuracy": 0.006802721088435382,
+        "macro_f1": 0.01109046485700052
+      },
+      "noul": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0
+      },
+      "score": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0
+      }
+    }
+  }
+}

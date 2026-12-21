@@ -1,0 +1,10 @@
+{
+  "deduplicated": true,
+  "overlap_count": 0,
+  "seed": 42,
+  "total_input_records": 105994,
+  "total_unique_groups": 99732,
+  "train_records": 89759,
+  "val_ratio": 0.1,
+  "val_records": 9973
+}

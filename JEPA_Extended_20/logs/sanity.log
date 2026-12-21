@@ -1,0 +1,50 @@
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 3922.18it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1351.48it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{
+  "status": "passed",
+  "training_pairs": 80772,
+  "validation_pairs": 8956,
+  "one_step_loss": 0.0026625588070601225,
+  "ema_target_updated": true,
+  "checkpoint_save_load": "passed; strict model keys, optimizer, scheduler, and RNG payload present",
+  "validation_diagnostics": {
+    "val_loss": 0.0023869487896641486,
+    "representation_dimensions": 768,
+    "mean_latent_norm": 1.0,
+    "mean_standard_deviation_across_dimensions": 0.01643805019557476,
+    "mean_representation_variance": 0.0002840025699697435,
+    "minimum_dimension_standard_deviation": 0.008969013579189777,
+    "maximum_dimension_standard_deviation": 0.04873646795749664,
+    "collapsed_dimension_fraction": 0.0,
+    "mean_pairwise_cosine_similarity": 0.7814592123031616,
+    "effective_rank": 37.77341842651367,
+    "effective_rank_fraction": 0.049184138576189675,
+    "diagnostic_sample_count": 512,
+    "collapse_warning": false,
+    "collapse_warning_reasons": []
+  },
+  "device": "cuda",
+  "official_test_read": false
+}

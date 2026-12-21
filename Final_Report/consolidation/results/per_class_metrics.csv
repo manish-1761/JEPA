@@ -1,0 +1,2 @@
+method,label_fraction,task,metric,status,reason
+all,all,all,per_class_metrics,NOT AVAILABLE,No official downstream prediction files were found in the repository; saved aggregate metrics cannot support independent per-class precision/recall/F1.

@@ -1,0 +1,115 @@
+{
+  "checkpoint": "supervised_frac25_seed2026_best.pt",
+  "model_type": "supervised",
+  "encoder_source": "standard_pretrained:distilbert-base-uncased",
+  "label_fraction": 0.25,
+  "seed": 2026,
+  "total_test_evaluated": 44162,
+  "overall_accuracy": 0.591096417734704,
+  "overall_macro_f1": 0.48613619113350753,
+  "task_accuracies": {
+    "noul": 0.8217001545595054,
+    "choice": 0.4415759404980058,
+    "score": 0.48976995653556665
+  },
+  "task_macro_f1s": {
+    "noul": 0.7963479351872972,
+    "choice": 0.2310126434779713,
+    "score": 0.4310479947352541
+  },
+  "score_mae": 0.8964274355984311,
+  "domain_breakdown": {
+    "Browser interaction": {
+      "accuracy": 0.35664335664335667,
+      "macro_f1": 0.30306959037024295,
+      "sample_count": 286
+    },
+    "Civic and safety operations": {
+      "accuracy": 0.4720812182741117,
+      "macro_f1": 0.14615549368173056,
+      "sample_count": 197
+    },
+    "Contract evidence": {
+      "accuracy": 0.334375,
+      "macro_f1": 0.1784660766961652,
+      "sample_count": 320
+    },
+    "Engagement and ranking": {
+      "accuracy": 0.48,
+      "macro_f1": 0.32432432432432434,
+      "sample_count": 75
+    },
+    "Financial reporting and banking": {
+      "accuracy": 0.346031746031746,
+      "macro_f1": 0.2552417228276526,
+      "sample_count": 1260
+    },
+    "Game-state decisions": {
+      "accuracy": 0.7150564001961746,
+      "macro_f1": 0.48262051736147626,
+      "sample_count": 2039
+    },
+    "Reading comprehension": {
+      "accuracy": 0.5829817158931083,
+      "macro_f1": 0.5296074009158545,
+      "sample_count": 1422
+    },
+    "Response preference and quality": {
+      "accuracy": 0.3730684326710817,
+      "macro_f1": 0.324344484897699,
+      "sample_count": 3171
+    },
+    "Retail, product, and shopping": {
+      "accuracy": 0.5869607274134262,
+      "macro_f1": 0.17971522523461947,
+      "sample_count": 5169
+    },
+    "Scientific and paper understanding": {
+      "accuracy": 0.5866141732283464,
+      "macro_f1": 0.370618047931153,
+      "sample_count": 508
+    },
+    "Sensory quality rating": {
+      "accuracy": 0.28076923076923077,
+      "macro_f1": 0.10017528483786153,
+      "sample_count": 260
+    },
+    "Sentiment, emotion, and moderation": {
+      "accuracy": 0.769096768574166,
+      "macro_f1": 0.5149910024971402,
+      "sample_count": 11481
+    },
+    "Software engineering and code": {
+      "accuracy": 0.2545365375183914,
+      "macro_f1": 0.19151075983962254,
+      "sample_count": 2039
+    },
+    "Software security": {
+      "accuracy": 0.6116071428571429,
+      "macro_f1": 0.39831382524552483,
+      "sample_count": 2240
+    },
+    "Spam detection": {
+      "accuracy": 0.974169741697417,
+      "macro_f1": 0.973965552734509,
+      "sample_count": 271
+    },
+    "Spatial and logical reasoning": {
+      "accuracy": 0.4543177480916031,
+      "macro_f1": 0.20318453412309193,
+      "sample_count": 8384
+    },
+    "Support and intent routing": {
+      "accuracy": 0.6915477497255763,
+      "macro_f1": 0.32651201874992486,
+      "sample_count": 2733
+    },
+    "Tool and workflow decisions": {
+      "accuracy": 0.7685305591677504,
+      "macro_f1": 0.7426378325984672,
+      "sample_count": 2307
+    }
+  },
+  "eval_duration_sec": 33.837010622024536,
+  "throughput_samples_per_sec": 1305.1389347986585
+}
